@@ -662063,5 +662063,2510 @@
     "imageOriginal": "https://cdn.dudooeat.com/bbc6fb40-5b99-40ae-b9df-358a996b5410",
     "imageCheckedAt": "2026-11-28",
     "imageKind": "brand"
+  },
+  {
+    "id": "tpb-songyan-xy",
+    "source": "https://order.ocard.co/theproteinbox/wdOdqK；Checked: 2026-11-29",
+    "checkedAt": "2026-11-29",
+    "chain": true,
+    "featured": false,
+    "origin": "ocard-daily-20261129",
+    "confidence": "high",
+    "orderUrl": "https://order.ocard.co/theproteinbox/wdOdqK",
+    "deliverySource": "https://order.ocard.co/theproteinbox/wdOdqK",
+    "deliveryCheckedAt": "2026-11-29",
+    "menuSource": "https://order.ocard.co/theproteinbox/wdOdqK",
+    "menuCheckedAt": "2026-11-29",
+    "city": "台北市",
+    "district": "信義區",
+    "deliverAreas": [
+      "台北市信義區"
+    ],
+    "slug": "蛋白盒子-忠孝東路四段559巷",
+    "name": "蛋白盒子（市府松菸店）",
+    "address": "忠孝東路四段559巷12號",
+    "cuisine": "健康低卡餐盒",
+    "cuisineTags": [
+      "健康低卡餐盒"
+    ],
+    "phone": "02-8768-2713",
+    "officialUrl": "https://order.ocard.co/theproteinbox/wdOdqK",
+    "evidence": "蛋白盒子品牌官方 Ocard 線上點餐頁（市府松菸店，台北市信義區新仁里忠孝東路四段559巷12號，電話 02-8768-2713）外送說明：「運送距離上限為 3 公里」，運費規則：0–1 公里運費 $85、滿 $800 免運；1–2 公里運費 $95、滿 $1,000 免運；2–3 公里運費 $105、滿 $1,500 免運。下單前請先確認地址在外送範圍內。",
+    "deliveryMinType": "amount",
+    "deliveryMinValue": 800,
+    "deliveryMinLabel": "滿 $800 免運",
+    "deliverySummary": "官方訂餐頁：外送 3 公里內；0–1 公里運費 $85、滿 $800 免運；1–2 公里運費 $95、滿 $1,000 免運；2–3 公里運費 $105、滿 $1,500 免運",
+    "hours": "週一～週五 11:00–20:00（官方訂餐頁外送時段；週六、週日不開放預約）",
+    "menu": {
+      "items": [
+        {
+          "name": "麻油雞腿排餐盒",
+          "price": 145,
+          "category": "本月有購划算特餐"
+        },
+        {
+          "name": "日式鹽味雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "乾碟香辣雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "板腱牛排餐盒",
+          "price": 230,
+          "category": "本季推薦"
+        },
+        {
+          "name": "醬濃香烤雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "紐奧良雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "打拋豬餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "減鹽味噌烤鱸魚餐盒",
+          "price": 165,
+          "category": "餐盒"
+        },
+        {
+          "name": "檸檬雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "青花椒雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "薄鹽烤鮭魚餐盒",
+          "price": 180,
+          "category": "餐盒"
+        },
+        {
+          "name": "無肉餐盒",
+          "price": 95,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎黑胡椒雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "四川麻辣雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎蒙特婁雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎海苔雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "素排骨餐盒",
+          "price": 130,
+          "category": "餐盒"
+        },
+        {
+          "name": "壽喜牛五花餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "青蔥海鹽雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "(單)日式鹽味雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)乾碟香辣雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)菲力豬排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)板腱牛排",
+          "price": 170,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)醬濃香烤雞腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)紐奧良腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎蒙特婁雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎黑胡椒雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)檸檬雞腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎海苔雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青蔥海鹽雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)四川麻辣雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)味噌烤鱸魚",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)薄鹽烤鮭魚",
+          "price": 120,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)素排骨",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)壽喜牛五花",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青花椒腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)水煮蛋（半顆）",
+          "price": 8,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)水煮蛋（一顆）",
+          "price": 16,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)黑米飯",
+          "price": 10,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)蒸地瓜",
+          "price": 30,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)青花菜",
+          "price": 30,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)玉米筍",
+          "price": 35,
+          "category": "單點配餐"
+        },
+        {
+          "name": "微糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "冷泡烏龍茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "無糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        }
+      ]
+    },
+    "imageDish": "減鹽味噌烤鱸魚",
+    "imageUrl": "https://zisong.tw/assets/shops/tpb-songyan-xy.webp",
+    "imageSource": "https://order.ocard.co/theproteinbox/wdOdqK",
+    "imageOriginal": "https://cdn.dudooeat.com/eeecd881-1863-4cfc-9654-d0499bdffe40",
+    "imageCheckedAt": "2026-11-29",
+    "imageKind": "brand"
+  },
+  {
+    "id": "tpb-techbldg-da",
+    "source": "https://order.ocard.co/theproteinbox/Qp6PJK；Checked: 2026-11-29",
+    "checkedAt": "2026-11-29",
+    "chain": true,
+    "featured": false,
+    "origin": "ocard-daily-20261129",
+    "confidence": "high",
+    "orderUrl": "https://order.ocard.co/theproteinbox/Qp6PJK",
+    "deliverySource": "https://order.ocard.co/theproteinbox/Qp6PJK",
+    "deliveryCheckedAt": "2026-11-29",
+    "menuSource": "https://order.ocard.co/theproteinbox/Qp6PJK",
+    "menuCheckedAt": "2026-11-29",
+    "city": "台北市",
+    "district": "大安區",
+    "deliverAreas": [
+      "台北市大安區"
+    ],
+    "slug": "蛋白盒子-和平東路二段",
+    "name": "蛋白盒子（科技大樓店）",
+    "address": "和平東路二段285號1樓",
+    "cuisine": "健康低卡餐盒",
+    "cuisineTags": [
+      "健康低卡餐盒"
+    ],
+    "phone": "02-2709-2655",
+    "officialUrl": "https://order.ocard.co/theproteinbox/Qp6PJK",
+    "evidence": "蛋白盒子品牌官方 Ocard 線上點餐頁（科技大樓店，台北市大安區和平東路二段285號1樓，電話 02-2709-2655）外送說明：「運送距離上限為 3.5 公里」，運費規則：0–1 公里運費 $80、滿 $650 免運；1–3 公里運費 $80、滿 $1,100 免運。下單前請先確認地址在外送範圍內。",
+    "deliveryMinType": "amount",
+    "deliveryMinValue": 650,
+    "deliveryMinLabel": "滿 $650 免運",
+    "deliverySummary": "官方訂餐頁：外送 3.5 公里內；0–1 公里運費 $80、滿 $650 免運；1–3 公里運費 $80、滿 $1,100 免運",
+    "hours": "每天 11:00–14:00（官方訂餐頁外送時段）",
+    "menu": {
+      "items": [
+        {
+          "name": "日式鹽味豬排餐盒",
+          "price": 150,
+          "category": "本季推薦"
+        },
+        {
+          "name": "日式鹽味雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "乾碟香辣豬排餐盒",
+          "price": 150,
+          "category": "本季推薦"
+        },
+        {
+          "name": "乾碟香辣雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "菲力豬排餐盒",
+          "price": 145,
+          "category": "本季推薦"
+        },
+        {
+          "name": "板腱牛排餐盒",
+          "price": 230,
+          "category": "本季推薦"
+        },
+        {
+          "name": "炭火燒肉雞胸餐盒",
+          "price": 135,
+          "category": "本季推薦"
+        },
+        {
+          "name": "醬濃香烤雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "紐奧良雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "打拋豬餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "檸檬雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "青花椒雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "無肉餐盒",
+          "price": 95,
+          "category": "餐盒"
+        },
+        {
+          "name": "漢方藥膳嫩雞腿餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎黑胡椒雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "四川麻辣雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎蒙特婁雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎海苔雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "素排骨餐盒",
+          "price": 130,
+          "category": "餐盒"
+        },
+        {
+          "name": "壽喜牛五花餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "青蔥海鹽雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "(單)日式鹽味豬排",
+          "price": 90,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)日式鹽味雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)乾碟香辣豬排",
+          "price": 90,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)乾碟香辣雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)菲力豬排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)板腱牛排",
+          "price": 170,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)醬濃香烤雞腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)紐奧良腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎蒙特婁雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎黑胡椒雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)檸檬雞腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎海苔雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青蔥海鹽雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)四川麻辣雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)味噌烤鱸魚",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)素排骨",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)漢方藥膳雞腿",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)炭火燒肉雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)壽喜牛五花",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青花椒腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎松阪豬",
+          "price": 120,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)水煮蛋（半顆）",
+          "price": 8,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)水煮蛋（一顆）",
+          "price": 16,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)黑米飯",
+          "price": 10,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)蒸地瓜",
+          "price": 30,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)青花菜",
+          "price": 30,
+          "category": "單點配餐"
+        },
+        {
+          "name": "微糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "冷泡玄米茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "冷泡烏龍茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "無糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "莊園紅茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "復刻紅茶豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        }
+      ]
+    },
+    "imageDish": "紐奧良雞腿排",
+    "imageUrl": "https://zisong.tw/assets/shops/tpb-techbldg-da.webp",
+    "imageSource": "https://order.ocard.co/theproteinbox/Qp6PJK",
+    "imageOriginal": "https://cdn.dudooeat.com/6356827a-0faa-4169-805c-9f6ab2be8f6e",
+    "imageCheckedAt": "2026-11-29",
+    "imageKind": "brand"
+  },
+  {
+    "id": "tpb-yanji-da",
+    "source": "https://order.ocard.co/theproteinbox/Q9Vgrm；Checked: 2026-11-29",
+    "checkedAt": "2026-11-29",
+    "chain": true,
+    "featured": false,
+    "origin": "ocard-daily-20261129",
+    "confidence": "high",
+    "orderUrl": "https://order.ocard.co/theproteinbox/Q9Vgrm",
+    "deliverySource": "https://order.ocard.co/theproteinbox/Q9Vgrm",
+    "deliveryCheckedAt": "2026-11-29",
+    "menuSource": "https://order.ocard.co/theproteinbox/Q9Vgrm",
+    "menuCheckedAt": "2026-11-29",
+    "city": "台北市",
+    "district": "大安區",
+    "deliverAreas": [
+      "台北市大安區"
+    ],
+    "slug": "蛋白盒子-延吉街",
+    "name": "蛋白盒子（延吉店）",
+    "address": "延吉街153-5號",
+    "cuisine": "健康低卡餐盒",
+    "cuisineTags": [
+      "健康低卡餐盒"
+    ],
+    "phone": "02-2776-6798",
+    "officialUrl": "https://order.ocard.co/theproteinbox/Q9Vgrm",
+    "evidence": "蛋白盒子品牌官方 Ocard 線上點餐頁（延吉店，台北市大安區延吉街153-5號，電話 02-2776-6798）外送說明：「大量訂單可客製餐盒，歡迎洽詢」；「運送距離上限為 6 公里」，運費規則：0–1 公里運費 $70、滿 $500 免運；1–2 公里運費 $85、滿 $900 免運；2–3 公里運費 $105、滿 $1,200 免運；3–4 公里運費 $150、滿 $1,500 免運；4–6 公里運費 $200、滿 $2,000 免運。下單前請先確認地址在外送範圍內。",
+    "deliveryMinType": "amount",
+    "deliveryMinValue": 500,
+    "deliveryMinLabel": "滿 $500 免運",
+    "deliverySummary": "官方訂餐頁：外送 6 公里內；0–1 公里運費 $70、滿 $500 免運；1–2 公里運費 $85、滿 $900 免運；2–3 公里運費 $105、滿 $1,200 免運；3–4 公里運費 $150、滿 $1,500 免運；4–6 公里運費 $200、滿 $2,000 免運；店家寫「大量訂單可客製餐盒，歡迎洽詢」",
+    "hours": "週一～週五 10:30–19:30（官方訂餐頁外送時段；週六、週日不開放預約）",
+    "menu": {
+      "items": [
+        {
+          "name": "麻油雞腿排餐盒",
+          "price": 145,
+          "category": "本月有購划算特餐"
+        },
+        {
+          "name": "日式鹽味雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "乾碟香辣雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "板腱牛排餐盒",
+          "price": 230,
+          "category": "本季推薦"
+        },
+        {
+          "name": "炭火燒肉雞胸餐盒",
+          "price": 135,
+          "category": "本季推薦"
+        },
+        {
+          "name": "醬濃香烤雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "紐奧良雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "打拋豬餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "減鹽味噌烤鱸魚餐盒",
+          "price": 165,
+          "category": "餐盒"
+        },
+        {
+          "name": "檸檬雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "青花椒雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "薄鹽烤鮭魚餐盒",
+          "price": 180,
+          "category": "餐盒"
+        },
+        {
+          "name": "無肉餐盒",
+          "price": 95,
+          "category": "餐盒"
+        },
+        {
+          "name": "漢方藥膳嫩雞腿餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎黑胡椒雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "四川麻辣雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎蒙特婁雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎海苔雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "素排骨餐盒",
+          "price": 130,
+          "category": "餐盒"
+        },
+        {
+          "name": "壽喜牛五花餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "青蔥海鹽雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "(單)日式鹽味雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)乾碟香辣雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)板腱牛排",
+          "price": 170,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)醬濃香烤雞腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)紐奧良腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎蒙特婁雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎黑胡椒雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)檸檬雞腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎海苔雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青蔥海鹽雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)四川麻辣雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)味噌烤鱸魚",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)薄鹽烤鮭魚",
+          "price": 120,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)素排骨",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)漢方藥膳雞腿",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)炭火燒肉雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)壽喜牛五花",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青花椒腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)水煮蛋（半顆）",
+          "price": 8,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)水煮蛋（一顆）",
+          "price": 16,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)黑米飯",
+          "price": 10,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)蒸地瓜",
+          "price": 30,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)青花菜",
+          "price": 30,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)玉米筍",
+          "price": 35,
+          "category": "單點配餐"
+        },
+        {
+          "name": "微糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "冷泡玄米茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "冷泡烏龍茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "無糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "虱目魚丸湯",
+          "price": 35,
+          "category": "單點湯品"
+        }
+      ]
+    },
+    "imageDish": "青花椒雞腿排",
+    "imageUrl": "https://zisong.tw/assets/shops/tpb-yanji-da.webp",
+    "imageSource": "https://order.ocard.co/theproteinbox/Q9Vgrm",
+    "imageOriginal": "https://cdn.dudooeat.com/be82a62e-ac8e-4a43-a518-113419f969f9",
+    "imageCheckedAt": "2026-11-29",
+    "imageKind": "brand"
+  },
+  {
+    "id": "tpb-nanjingfx-zs",
+    "source": "https://order.ocard.co/theproteinbox/wdenWQ；Checked: 2026-11-29",
+    "checkedAt": "2026-11-29",
+    "chain": true,
+    "featured": false,
+    "origin": "ocard-daily-20261129",
+    "confidence": "high",
+    "orderUrl": "https://order.ocard.co/theproteinbox/wdenWQ",
+    "deliverySource": "https://order.ocard.co/theproteinbox/wdenWQ",
+    "deliveryCheckedAt": "2026-11-29",
+    "menuSource": "https://order.ocard.co/theproteinbox/wdenWQ",
+    "menuCheckedAt": "2026-11-29",
+    "city": "台北市",
+    "district": "中山區",
+    "deliverAreas": [
+      "台北市中山區"
+    ],
+    "slug": "蛋白盒子-遼寧街",
+    "name": "蛋白盒子（南京復興店）",
+    "address": "遼寧街149號",
+    "cuisine": "健康低卡餐盒",
+    "cuisineTags": [
+      "健康低卡餐盒"
+    ],
+    "phone": "02-2715-0020",
+    "officialUrl": "https://order.ocard.co/theproteinbox/wdenWQ",
+    "evidence": "蛋白盒子品牌官方 Ocard 線上點餐頁（南京復興店，台北市中山區遼寧街149號，電話 02-2715-0020）外送說明：「1-2公里內5個即可送，2公里以上或大量客製餐盒請來電洽詢喔～」；「運送距離上限為 2 公里」，運費規則：0–2 公里運費 $80、低消 $600、滿 $600 免運。下單前請先確認地址在外送範圍內。",
+    "deliveryMinType": "amount",
+    "deliveryMinValue": 600,
+    "deliveryMinLabel": "滿 $600 外送",
+    "deliverySummary": "官方訂餐頁：外送 2 公里內；0–2 公里運費 $80、低消 $600、滿 $600 免運；店家寫「1-2公里內5個即可送，2公里以上或大量客製餐盒請來電洽詢喔～」",
+    "hours": "週一～週五 11:00–19:30（官方訂餐頁外送時段；週六、週日不開放預約）",
+    "menu": {
+      "items": [
+        {
+          "name": "麻油雞腿排餐盒",
+          "price": 145,
+          "category": "本月有購划算特餐"
+        },
+        {
+          "name": "日式鹽味豬排餐盒",
+          "price": 150,
+          "category": "本季推薦"
+        },
+        {
+          "name": "日式鹽味雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "乾碟香辣豬排餐盒",
+          "price": 150,
+          "category": "本季推薦"
+        },
+        {
+          "name": "乾碟香辣雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "菲力豬排餐盒",
+          "price": 145,
+          "category": "本季推薦"
+        },
+        {
+          "name": "炭火燒肉雞胸餐盒",
+          "price": 135,
+          "category": "本季推薦"
+        },
+        {
+          "name": "醬濃香烤雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "正韓泡菜豬餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "紐奧良雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "打拋豬餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "減鹽味噌烤鱸魚餐盒",
+          "price": 165,
+          "category": "餐盒"
+        },
+        {
+          "name": "檸檬雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "青花椒雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "薄鹽烤鮭魚餐盒",
+          "price": 180,
+          "category": "餐盒"
+        },
+        {
+          "name": "無肉餐盒",
+          "price": 95,
+          "category": "餐盒"
+        },
+        {
+          "name": "漢方藥膳嫩雞腿餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "私房滷牛腱餐盒",
+          "price": 165,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎黑胡椒雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "四川麻辣雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎蒙特婁雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎海苔雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "壽喜牛五花餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "青蔥海鹽雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "(單)日式鹽味豬排",
+          "price": 90,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)日式鹽味雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)乾碟香辣豬排",
+          "price": 90,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)乾碟香辣雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)私房滷牛腱",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)菲力豬排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)醬濃香烤雞腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)正韓泡菜豬",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)紐奧良腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎蒙特婁雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎黑胡椒雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)檸檬雞腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎海苔雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青蔥海鹽雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)四川麻辣雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)味噌烤鱸魚",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)薄鹽烤鮭魚",
+          "price": 120,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)漢方藥膳雞腿",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)炭火燒肉雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)壽喜牛五花",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青花椒腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)水煮蛋（半顆）",
+          "price": 8,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)水煮蛋（一顆）",
+          "price": 16,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)黑米飯",
+          "price": 10,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)蒸地瓜",
+          "price": 30,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)青花菜",
+          "price": 30,
+          "category": "單點配餐"
+        },
+        {
+          "name": "冷泡玄米茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "冷泡烏龍茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "黑芝麻堅果",
+          "price": 35,
+          "category": "單點飲品"
+        },
+        {
+          "name": "無糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "復刻紅茶豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "復刻紅茶拿鐵",
+          "price": 40,
+          "category": "單點飲品"
+        }
+      ]
+    },
+    "imageDish": "四川麻辣雞胸",
+    "imageUrl": "https://zisong.tw/assets/shops/tpb-nanjingfx-zs.webp",
+    "imageSource": "https://order.ocard.co/theproteinbox/wdenWQ",
+    "imageOriginal": "https://cdn.dudooeat.com/7f97508b-d163-445b-be1f-7b9af30a4a07",
+    "imageCheckedAt": "2026-11-29",
+    "imageKind": "brand"
+  },
+  {
+    "id": "tpb-hejiang-zs",
+    "source": "https://order.ocard.co/theproteinbox/wJoWlQ；Checked: 2026-11-29",
+    "checkedAt": "2026-11-29",
+    "chain": true,
+    "featured": false,
+    "origin": "ocard-daily-20261129",
+    "confidence": "high",
+    "orderUrl": "https://order.ocard.co/theproteinbox/wJoWlQ",
+    "deliverySource": "https://order.ocard.co/theproteinbox/wJoWlQ",
+    "deliveryCheckedAt": "2026-11-29",
+    "menuSource": "https://order.ocard.co/theproteinbox/wJoWlQ",
+    "menuCheckedAt": "2026-11-29",
+    "city": "台北市",
+    "district": "中山區",
+    "deliverAreas": [
+      "台北市中山區"
+    ],
+    "slug": "蛋白盒子-合江街",
+    "name": "蛋白盒子（中山合江店）",
+    "address": "合江街166號1樓",
+    "cuisine": "健康低卡餐盒",
+    "cuisineTags": [
+      "健康低卡餐盒"
+    ],
+    "phone": "02-2502-1298",
+    "officialUrl": "https://order.ocard.co/theproteinbox/wJoWlQ",
+    "evidence": "蛋白盒子品牌官方 Ocard 線上點餐頁（中山合江店，台北市中山區合江街166號1樓，電話 02-2502-1298）外送說明：「2公里以上，請來電洽詢～ 02-2502-1298」；「運送距離上限為 2 公里」，運費規則：0–1 公里運費 $85、滿 $800 免運；1–2 公里運費 $85、滿 $1,000 免運。下單前請先確認地址在外送範圍內。",
+    "deliveryMinType": "amount",
+    "deliveryMinValue": 800,
+    "deliveryMinLabel": "滿 $800 免運",
+    "deliverySummary": "官方訂餐頁：外送 2 公里內；0–1 公里運費 $85、滿 $800 免運；1–2 公里運費 $85、滿 $1,000 免運；店家寫「2公里以上，請來電洽詢～ 02-2502-1298」",
+    "hours": "11:00–20:00（官方訂餐頁外送時段；可選日期以訂餐頁為準）",
+    "menu": {
+      "items": [
+        {
+          "name": "麻油雞腿排餐盒",
+          "price": 145,
+          "category": "本月有購划算特餐"
+        },
+        {
+          "name": "(兒童餐)壽喜牛五花套餐",
+          "price": 125,
+          "category": "兒童餐"
+        },
+        {
+          "name": "(兒童餐)香煎雞胸套餐",
+          "price": 125,
+          "category": "兒童餐"
+        },
+        {
+          "name": "日式鹽味豬排餐盒",
+          "price": 150,
+          "category": "本季推薦"
+        },
+        {
+          "name": "日式鹽味雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "乾碟香辣豬排餐盒",
+          "price": 150,
+          "category": "本季推薦"
+        },
+        {
+          "name": "乾碟香辣雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "菲力豬排餐盒",
+          "price": 145,
+          "category": "本季推薦"
+        },
+        {
+          "name": "板腱牛排餐盒",
+          "price": 230,
+          "category": "本季推薦"
+        },
+        {
+          "name": "炭火燒肉雞胸餐盒",
+          "price": 135,
+          "category": "本季推薦"
+        },
+        {
+          "name": "醬濃香烤雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "紐奧良雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "漢方藥膳嫩雞腿餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "減鹽味噌烤鱸魚餐盒",
+          "price": 165,
+          "category": "餐盒"
+        },
+        {
+          "name": "檸檬雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "無肉餐盒",
+          "price": 95,
+          "category": "餐盒"
+        },
+        {
+          "name": "青花椒雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "薄鹽烤鮭魚餐盒",
+          "price": 180,
+          "category": "餐盒"
+        },
+        {
+          "name": "私房滷牛腱餐盒",
+          "price": 165,
+          "category": "餐盒"
+        },
+        {
+          "name": "打拋豬餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎海苔雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "壽喜牛五花餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎蒙特婁雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "素排骨餐盒",
+          "price": 130,
+          "category": "餐盒"
+        },
+        {
+          "name": "四川麻辣雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎黑胡椒雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "青蔥海鹽雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "(單)日式鹽味豬排",
+          "price": 90,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)日式鹽味雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)乾碟香辣豬排",
+          "price": 90,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)乾碟香辣雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)私房滷牛腱",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)菲力豬排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)板腱牛排",
+          "price": 170,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)醬濃香烤雞腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)紐奧良腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎蒙特婁雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎黑胡椒雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青蔥海鹽雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎海苔雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)四川麻辣雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)檸檬雞腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)薄鹽烤鮭魚",
+          "price": 120,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)炭火燒肉雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)素排骨",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)漢方藥膳雞腿",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)壽喜牛五花",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)味噌烤鱸魚",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青花椒腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)韓式泡菜",
+          "price": 40,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)黑米飯",
+          "price": 10,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)水煮蛋（半顆）",
+          "price": 8,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)青花菜",
+          "price": 30,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)蒸地瓜",
+          "price": 30,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)水煮蛋（一顆）",
+          "price": 16,
+          "category": "單點配餐"
+        },
+        {
+          "name": "冷泡玄米茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "冷泡烏龍茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "無糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "復刻紅茶拿鐵",
+          "price": 40,
+          "category": "單點飲品"
+        },
+        {
+          "name": "復刻紅茶豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "莊園紅茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "虱目魚丸湯",
+          "price": 35,
+          "category": "單點湯品"
+        }
+      ]
+    },
+    "imageDish": "素排骨",
+    "imageUrl": "https://zisong.tw/assets/shops/tpb-hejiang-zs.webp",
+    "imageSource": "https://order.ocard.co/theproteinbox/wJoWlQ",
+    "imageOriginal": "https://cdn.dudooeat.com/813c28ef-95dd-4697-93f8-8b543dafe627",
+    "imageCheckedAt": "2026-11-29",
+    "imageKind": "brand"
+  },
+  {
+    "id": "tpb-zhishan-sl",
+    "source": "https://order.ocard.co/theproteinbox/mOvOMQ；Checked: 2026-11-29",
+    "checkedAt": "2026-11-29",
+    "chain": true,
+    "featured": false,
+    "origin": "ocard-daily-20261129",
+    "confidence": "high",
+    "orderUrl": "https://order.ocard.co/theproteinbox/mOvOMQ",
+    "deliverySource": "https://order.ocard.co/theproteinbox/mOvOMQ",
+    "deliveryCheckedAt": "2026-11-29",
+    "menuSource": "https://order.ocard.co/theproteinbox/mOvOMQ",
+    "menuCheckedAt": "2026-11-29",
+    "city": "台北市",
+    "district": "士林區",
+    "deliverAreas": [
+      "台北市士林區"
+    ],
+    "slug": "蛋白盒子-福華路",
+    "name": "蛋白盒子（士林芝山店）",
+    "address": "福華路164巷13號1樓",
+    "cuisine": "健康低卡餐盒",
+    "cuisineTags": [
+      "健康低卡餐盒"
+    ],
+    "phone": "02-2833-3005",
+    "officialUrl": "https://order.ocard.co/theproteinbox/mOvOMQ",
+    "evidence": "蛋白盒子品牌官方 Ocard 線上點餐頁（士林芝山店，臺北市士林區福華路164巷13號1樓，電話 02-2833-3005）外送說明：「運費100元，1公里內滿600元、1-2公里內滿800元、2-3公里內滿1200元則免運費，3公里以上或大量客製餐盒請來電洽詢喔～」；「運送距離上限為 3 公里」，運費規則：0–1 公里運費 $100、滿 $600 免運；1–2 公里運費 $100、滿 $800 免運；2–3 公里運費 $100、滿 $1,200 免運。下單前請先確認地址在外送範圍內。",
+    "deliveryMinType": "amount",
+    "deliveryMinValue": 600,
+    "deliveryMinLabel": "滿 $600 免運",
+    "deliverySummary": "官方訂餐頁：外送 3 公里內；0–1 公里運費 $100、滿 $600 免運；1–2 公里運費 $100、滿 $800 免運；2–3 公里運費 $100、滿 $1,200 免運；3 公里以上或大量客製餐盒請來電",
+    "hours": "每天 11:00–14:00、16:00–20:30（官方訂餐頁外送時段）",
+    "menu": {
+      "items": [
+        {
+          "name": "麻油雞腿排餐盒",
+          "price": 145,
+          "category": "本月有購划算特餐"
+        },
+        {
+          "name": "乾碟香辣雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "乾碟香辣豬排餐盒",
+          "price": 150,
+          "category": "本季推薦"
+        },
+        {
+          "name": "日式鹽味雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "日式鹽味豬排餐盒",
+          "price": 150,
+          "category": "本季推薦"
+        },
+        {
+          "name": "菲力豬排餐盒",
+          "price": 145,
+          "category": "本季推薦"
+        },
+        {
+          "name": "板腱牛排餐盒",
+          "price": 230,
+          "category": "本季推薦"
+        },
+        {
+          "name": "醬濃香烤雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "紐奧良雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "私房滷牛腱餐盒",
+          "price": 165,
+          "category": "餐盒"
+        },
+        {
+          "name": "檸檬雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "漢方藥膳嫩雞腿餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "無肉餐盒",
+          "price": 95,
+          "category": "餐盒"
+        },
+        {
+          "name": "減鹽味噌烤鱸魚餐盒",
+          "price": 165,
+          "category": "餐盒"
+        },
+        {
+          "name": "薄鹽烤鮭魚餐盒",
+          "price": 180,
+          "category": "餐盒"
+        },
+        {
+          "name": "打拋豬餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "青蔥海鹽雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "四川麻辣雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "素排骨餐盒",
+          "price": 130,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎海苔雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎蒙特婁雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "壽喜牛五花餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎黑胡椒雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "(單)乾碟香辣雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)乾碟香辣豬排",
+          "price": 90,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)日式鹽味豬排",
+          "price": 90,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)日式鹽味雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)私房滷牛腱",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)菲力豬排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)板腱牛排",
+          "price": 170,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)醬濃香烤雞腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)正韓泡菜豬",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)紐奧良腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎蒙特婁雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎黑胡椒雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)四川麻辣雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)檸檬雞腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎海苔雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青蔥海鹽雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)素排骨",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)薄鹽烤鮭魚",
+          "price": 120,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)味噌烤鱸魚",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)壽喜牛五花",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)漢方藥膳雞腿",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)水煮蛋（一顆）",
+          "price": 16,
+          "category": "配餐加點"
+        },
+        {
+          "name": "(單)水煮蛋（半顆）",
+          "price": 8,
+          "category": "配餐加點"
+        },
+        {
+          "name": "(單)蒸地瓜",
+          "price": 30,
+          "category": "配餐加點"
+        },
+        {
+          "name": "(單)玉米筍",
+          "price": 35,
+          "category": "配餐加點"
+        },
+        {
+          "name": "(單)青花菜",
+          "price": 30,
+          "category": "配餐加點"
+        },
+        {
+          "name": "(單)黑米飯",
+          "price": 10,
+          "category": "配餐加點"
+        },
+        {
+          "name": "莊園紅茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "無糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "復刻紅茶豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "虱目魚丸湯",
+          "price": 35,
+          "category": "單點湯品"
+        }
+      ]
+    },
+    "imageDish": "青蔥海鹽雞胸",
+    "imageUrl": "https://zisong.tw/assets/shops/tpb-zhishan-sl.webp",
+    "imageSource": "https://order.ocard.co/theproteinbox/mOvOMQ",
+    "imageOriginal": "https://cdn.dudooeat.com/c27af84f-9aa2-4037-9a31-ca21a2925df3",
+    "imageCheckedAt": "2026-11-29",
+    "imageKind": "brand"
+  },
+  {
+    "id": "tpb-bade-gf-ss",
+    "source": "https://order.ocard.co/theproteinbox/mMk25w；Checked: 2026-11-29",
+    "checkedAt": "2026-11-29",
+    "chain": true,
+    "featured": false,
+    "origin": "ocard-daily-20261129",
+    "confidence": "high",
+    "orderUrl": "https://order.ocard.co/theproteinbox/mMk25w",
+    "deliverySource": "https://order.ocard.co/theproteinbox/mMk25w",
+    "deliveryCheckedAt": "2026-11-29",
+    "menuSource": "https://order.ocard.co/theproteinbox/mMk25w",
+    "menuCheckedAt": "2026-11-29",
+    "city": "台北市",
+    "district": "松山區",
+    "deliverAreas": [
+      "台北市松山區"
+    ],
+    "slug": "蛋白盒子-八德路四段",
+    "name": "蛋白盒子（八德光復店）",
+    "address": "八德路四段11號",
+    "cuisine": "健康低卡餐盒",
+    "cuisineTags": [
+      "健康低卡餐盒"
+    ],
+    "phone": "02-2742-2778",
+    "officialUrl": "https://order.ocard.co/theproteinbox/mMk25w",
+    "evidence": "蛋白盒子品牌官方 Ocard 線上點餐頁（八德光復店，台北市松山區八德路四段11號，電話 02-2742-2778）外送說明：「運送距離上限為 2 公里」，運費規則：2 公里內免運費、低消 $800。下單前請先確認地址在外送範圍內。",
+    "deliveryMinType": "amount",
+    "deliveryMinValue": 800,
+    "deliveryMinLabel": "滿 $800 外送",
+    "deliverySummary": "官方訂餐頁：外送 2 公里內；2 公里內免運費、低消 $800",
+    "hours": "11:00–14:00、16:30–19:30（官方訂餐頁外送時段；可選日期以訂餐頁為準）",
+    "menu": {
+      "items": [
+        {
+          "name": "麻油雞腿排餐盒",
+          "price": 145,
+          "category": "本月有購划算特餐"
+        },
+        {
+          "name": "日式鹽味豬排餐盒",
+          "price": 150,
+          "category": "本季推薦"
+        },
+        {
+          "name": "日式鹽味雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "乾碟香辣豬排餐盒",
+          "price": 150,
+          "category": "本季推薦"
+        },
+        {
+          "name": "乾碟香辣雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "菲力豬排餐盒",
+          "price": 145,
+          "category": "本季推薦"
+        },
+        {
+          "name": "板腱牛排餐盒",
+          "price": 230,
+          "category": "本季推薦"
+        },
+        {
+          "name": "炭火燒肉雞胸餐盒",
+          "price": 135,
+          "category": "本季推薦"
+        },
+        {
+          "name": "紐奧良雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "打拋豬餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "減鹽味噌烤鱸魚餐盒",
+          "price": 165,
+          "category": "餐盒"
+        },
+        {
+          "name": "檸檬雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "青花椒雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "薄鹽烤鮭魚餐盒",
+          "price": 180,
+          "category": "餐盒"
+        },
+        {
+          "name": "無肉餐盒",
+          "price": 95,
+          "category": "餐盒"
+        },
+        {
+          "name": "漢方藥膳嫩雞腿餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "私房滷牛腱餐盒",
+          "price": 165,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎黑胡椒雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "四川麻辣雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎蒙特婁雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎海苔雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "素排骨餐盒",
+          "price": 130,
+          "category": "餐盒"
+        },
+        {
+          "name": "壽喜牛五花餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "青蔥海鹽雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "(單)日式鹽味豬排",
+          "price": 90,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)日式鹽味雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)乾碟香辣豬排",
+          "price": 90,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)乾碟香辣雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)私房滷牛腱",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)菲力豬排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)紐奧良腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎蒙特婁雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎黑胡椒雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)檸檬雞腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎海苔雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青蔥海鹽雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)四川麻辣雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)味噌烤鱸魚",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)薄鹽烤鮭魚",
+          "price": 120,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)炭火燒肉雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)壽喜牛五花",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青花椒腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)韓式泡菜",
+          "price": 40,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)水煮蛋（半顆）",
+          "price": 8,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)水煮蛋（一顆）",
+          "price": 16,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)黑米飯",
+          "price": 10,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)蒸地瓜",
+          "price": 30,
+          "category": "單點配餐"
+        },
+        {
+          "name": "(單)青花菜",
+          "price": 30,
+          "category": "單點配餐"
+        },
+        {
+          "name": "微糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "冷泡玄米茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "冷泡烏龍茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "無糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "莊園紅茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "復刻紅茶豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "復刻紅茶拿鐵",
+          "price": 40,
+          "category": "單點飲品"
+        },
+        {
+          "name": "虱目魚丸湯",
+          "price": 35,
+          "category": "單點湯品"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tpb-yuanshan-zh",
+    "source": "https://order.ocard.co/theproteinbox/mkb2nQ；Checked: 2026-11-29",
+    "checkedAt": "2026-11-29",
+    "chain": true,
+    "featured": false,
+    "origin": "ocard-daily-20261129",
+    "confidence": "high",
+    "orderUrl": "https://order.ocard.co/theproteinbox/mkb2nQ",
+    "deliverySource": "https://order.ocard.co/theproteinbox/mkb2nQ",
+    "deliveryCheckedAt": "2026-11-29",
+    "menuSource": "https://order.ocard.co/theproteinbox/mkb2nQ",
+    "menuCheckedAt": "2026-11-29",
+    "city": "新北市",
+    "district": "中和區",
+    "deliverAreas": [
+      "新北市中和區"
+    ],
+    "slug": "蛋白盒子-員山路",
+    "name": "蛋白盒子（中和員山店）",
+    "address": "員山路250號1樓",
+    "cuisine": "健康低卡餐盒",
+    "cuisineTags": [
+      "健康低卡餐盒"
+    ],
+    "phone": "02-8228-6499",
+    "officialUrl": "https://order.ocard.co/theproteinbox/mkb2nQ",
+    "evidence": "蛋白盒子品牌官方 Ocard 線上點餐頁（中和員山店，新北市中和區員山路250號1樓，電話 02-8228-6499）外送說明：「運費100元，1公里內滿600元、1-2公里內滿800元、2-3公里內滿1200元則免運費，3公里以上或大量客製餐盒 請電洽」；「運送距離上限為 3 公里」，運費規則：0–1 公里運費 $100、滿 $600 免運；1–2 公里運費 $100、滿 $800 免運；2–3 公里運費 $100、滿 $1,200 免運。下單前請先確認地址在外送範圍內。",
+    "deliveryMinType": "amount",
+    "deliveryMinValue": 600,
+    "deliveryMinLabel": "滿 $600 免運",
+    "deliverySummary": "官方訂餐頁：外送 3 公里內；0–1 公里運費 $100、滿 $600 免運；1–2 公里運費 $100、滿 $800 免運；2–3 公里運費 $100、滿 $1,200 免運；3 公里以上或大量客製餐盒請來電",
+    "hours": "每天 11:00–14:00、16:00–20:30（官方訂餐頁外送時段）",
+    "menu": {
+      "items": [
+        {
+          "name": "麻油雞腿排餐盒",
+          "price": 145,
+          "category": "本月有購划算特餐"
+        },
+        {
+          "name": "乾碟香辣雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "乾碟香辣豬排餐盒",
+          "price": 150,
+          "category": "本季推薦"
+        },
+        {
+          "name": "日式鹽味雞胸餐盒",
+          "price": 130,
+          "category": "本季推薦"
+        },
+        {
+          "name": "日式鹽味豬排餐盒",
+          "price": 150,
+          "category": "本季推薦"
+        },
+        {
+          "name": "菲力豬排餐盒",
+          "price": 145,
+          "category": "本季推薦"
+        },
+        {
+          "name": "板腱牛排餐盒",
+          "price": 230,
+          "category": "本季推薦"
+        },
+        {
+          "name": "醬濃香烤雞腿排餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "紐奧良雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "私房滷牛腱餐盒",
+          "price": 165,
+          "category": "餐盒"
+        },
+        {
+          "name": "檸檬雞腿排餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "漢方藥膳嫩雞腿餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "無肉餐盒",
+          "price": 95,
+          "category": "餐盒"
+        },
+        {
+          "name": "減鹽味噌烤鱸魚餐盒",
+          "price": 165,
+          "category": "餐盒"
+        },
+        {
+          "name": "薄鹽烤鮭魚餐盒",
+          "price": 180,
+          "category": "餐盒"
+        },
+        {
+          "name": "打拋豬餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "青蔥海鹽雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "四川麻辣雞胸餐盒",
+          "price": 135,
+          "category": "餐盒"
+        },
+        {
+          "name": "素排骨餐盒",
+          "price": 130,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎海苔雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎蒙特婁雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "壽喜牛五花餐盒",
+          "price": 145,
+          "category": "餐盒"
+        },
+        {
+          "name": "香煎黑胡椒雞胸餐盒",
+          "price": 125,
+          "category": "餐盒"
+        },
+        {
+          "name": "(單)乾碟香辣雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)乾碟香辣豬排",
+          "price": 90,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)日式鹽味豬排",
+          "price": 90,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)日式鹽味雞胸",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)私房滷牛腱",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)菲力豬排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)板腱牛排",
+          "price": 170,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)醬濃香烤雞腿排",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)紐奧良腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎蒙特婁雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎黑胡椒雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)四川麻辣雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)檸檬雞腿排",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)香煎海苔雞胸",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)青蔥海鹽雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)素排骨",
+          "price": 70,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)炭火燒肉雞胸",
+          "price": 75,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)薄鹽烤鮭魚",
+          "price": 120,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)味噌烤鱸魚",
+          "price": 105,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)壽喜牛五花",
+          "price": 85,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)漢方藥膳雞腿",
+          "price": 65,
+          "category": "單點肉品"
+        },
+        {
+          "name": "(單)水煮蛋（一顆）",
+          "price": 16,
+          "category": "配餐加點"
+        },
+        {
+          "name": "(單)水煮蛋（半顆）",
+          "price": 8,
+          "category": "配餐加點"
+        },
+        {
+          "name": "(單)蒸地瓜",
+          "price": 30,
+          "category": "配餐加點"
+        },
+        {
+          "name": "(單)玉米筍",
+          "price": 35,
+          "category": "配餐加點"
+        },
+        {
+          "name": "(單)青花菜",
+          "price": 30,
+          "category": "配餐加點"
+        },
+        {
+          "name": "(單)黑米飯",
+          "price": 10,
+          "category": "配餐加點"
+        },
+        {
+          "name": "微糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "冷泡玄米茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "冷泡烏龍茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "莊園紅茶",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "無糖白豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "復刻紅茶豆漿",
+          "price": 30,
+          "category": "單點飲品"
+        },
+        {
+          "name": "虱目魚丸湯",
+          "price": 35,
+          "category": "單點湯品"
+        }
+      ]
+    }
   }
 ]
