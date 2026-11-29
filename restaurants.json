@@ -251,9 +251,10 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
-    "imageUrl": "https://img.shoplineapp.com/media/image_clips/654997a48c0428001d83a09b/original.jpg?1699321764"
+    "imageUrl": "https://img.shoplineapp.com/media/image_clips/654997a48c0428001d83a09b/original.jpg?1699321764",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（低溫宅配送到指定地址）"
   },
   {
     "id": "cg-4",
@@ -505,13 +506,13 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://zisong.tw/assets/shops/cg-6.webp",
     "imageSource": "https://www.facebook.com/DadaochengBraisedporkonrice/posts/%E7%8F%BE%E5%A0%B4%E5%A4%96%E5%B8%B6%E5%85%88%E6%89%93%E9%9B%BB%E8%A9%B1%E8%A8%82%E8%B3%BC-%E5%B0%B1%E4%B8%8D%E7%94%A8%E7%AD%89%E5%9B%89%E6%BB%BF350%E5%85%83%E5%8D%B3%E5%8F%AF%E5%A4%96%E9%80%81%E5%A5%BD%E6%B6%88%E6%81%AF%E5%A4%96%E9%80%81%E7%AF%84%E5%9C%8D%E5%8A%A0%E5%A4%A7%E7%8F%BE%E5%A0%B4%E5%A4%96%E5%B8%B6%E4%B9%9F%E5%8F%AF%E4%BB%A5%E5%85%88%E8%A8%82%E9%A4%90%E5%91%A6%E5%AF%A6%E9%9A%9B%E8%B1%AC%E8%85%B3%E8%88%87%E4%BE%BF%E7%95%B6%E5%88%86%E9%96%8B%E6%94%BE-%E5%9B%A0%E7%82%BA%E5%A4%AA%E5%A4%A7%E5%A1%9E%E4%B8%8D%E4%B8%8B%E4%BE%BF%E7%95%B6%E5%85%A7%E5%AE%B9%E7%89%A9%E6%9C%89%E7%99%BD%E8%8F%9C%E6%BB%B7-%E7%AD%8D%E7%B5%B2-%E6%B2%B9%E8%B1%86%E8%85%90-/686729641785456/",
     "imageOriginal": "https://external-sea5-1.xx.fbcdn.net/emg1/v/t13/2768945914425083148?url=https%3A%2F%2Fjerrynest.io%2Fwp-content%2Fuploads%2F2018%2F11%2Fbporice-1.jpg&fb_obo=1&utld=jerrynest.io&dfr=1&_nc_sid=867500&_nc_ht=external-sea5-1.xx.fbcdn.net&stp=dst-jpg_p600x600_tt6&ccb=18-1&_nc_gid=trxMZ7KJZ-jE99-kORfnTw&_nc_zt=3&oh=06_Q3_EASLUZDGjxn3GQZM1IIVy94Lol7cjU4M0_E7vmb3a0jpq&oe=6ADA7BC3",
     "imageCheckedAt": "2026-10-21",
-    "deliverySummary": "冷凍熟食宅配：黑貓低溫到府運費 $200；全家冷凍取貨 $190；7-ELEVEN 冷凍取貨 $170",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（黑貓低溫宅配到府，黑貓低溫到府運費 $200）",
     "menu": {
       "items": [
         {
@@ -777,7 +778,7 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://cdn.chunsun-cake.com/2025/02/1-500x500.png",
     "menu": {
@@ -819,7 +820,8 @@
       "fetchedOn": "2026-10-28"
     },
     "menuSource": "https://www.chunsun-cake.com/",
-    "menuCheckedAt": "2026-10-28"
+    "menuCheckedAt": "2026-10-28",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（宅配）"
   },
   {
     "id": "cg-9",
@@ -846,9 +848,9 @@
     "origin": "chatgpt",
     "deliveryMinType": "amount",
     "deliveryMinValue": 3000,
-    "deliveryMinLabel": "滿 $3000 免運",
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
-    "deliverySummary": "滿 $3000 免運"
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（大榮宅配，滿 $3000 免運）"
   },
   {
     "id": "cg-10",
@@ -914,9 +916,9 @@
     "origin": "chatgpt",
     "deliveryMinType": "amount",
     "deliveryMinValue": 1499,
-    "deliveryMinLabel": "滿 $1499 免運",
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
-    "deliverySummary": "滿 $1499 免運",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（宅配或郵寄，滿 $1499 免運）",
     "imageUrl": "https://zisong.tw/assets/shops/cg-11.webp",
     "imageSource": "https://www.chengtai-food.com/product",
     "imageOriginal": "https://www.chengtai-food.com/storage/system/banner/TOP.jpg",
@@ -980,10 +982,10 @@
     "origin": "chatgpt",
     "deliveryMinType": "amount",
     "deliveryMinValue": 1000,
-    "deliveryMinLabel": "滿 $1000 免運",
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://irp.cdn-website.com/20cd0846/dms3rep/multi/opt/L1080736-1920w.JPG",
-    "deliverySummary": "滿 $1000 免運"
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（全台宅配，滿 $1000 免運）"
   },
   {
     "id": "cg-14",
@@ -1011,12 +1013,13 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://zisong.tw/assets/shops/cg-14.webp",
     "imageSource": "https://vege.shop.landyoungfood.com/",
     "imageOriginal": "https://shoplineimg.com/61920519597289005ab400ac/6aa2538ba47be86326552460/375x.webp?source_format=jpg",
-    "imageCheckedAt": "2026-10-21"
+    "imageCheckedAt": "2026-10-21",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（宅配限台灣本島）"
   },
   {
     "id": "cg-15",
@@ -1046,12 +1049,13 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://zisong.tw/assets/shops/cg-15.webp",
     "imageSource": "https://myship.7-11.com.tw/general/detail?id=GM2012193246684",
     "imageOriginal": "https://myship.7-11.com.tw/i/cgdm/GM2012193246684/2012190012857414.jpg",
-    "imageCheckedAt": "2026-10-24"
+    "imageCheckedAt": "2026-10-24",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（7-ELEVEN賣貨便配送）"
   },
   {
     "id": "cg-16",
@@ -1081,12 +1085,13 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://zisong.tw/assets/shops/cg-16.webp",
     "imageOriginal": "https://chickenchickenlee.weebly.com/uploads/1/4/2/1/142146610/chickenchickenlee-220712-fd-4.jpg",
     "imageSource": "https://chickenchickenlee.weebly.com/",
-    "imageCheckedAt": "2026-10-22"
+    "imageCheckedAt": "2026-10-22",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（真空宅配）"
   },
   {
     "id": "cg-17",
@@ -1301,12 +1306,13 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://zisong.tw/assets/shops/cg-19.webp",
     "imageSource": "https://www.kt-bakery.com.tw/",
     "imageOriginal": "https://img.gogoshop.cloud/cdn-cgi/image/f=auto,q=auto,width=480/9f42c7e5/g9FBM7YZcta.png",
-    "imageCheckedAt": "2026-10-21"
+    "imageCheckedAt": "2026-10-21",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（超商取貨或宅配）"
   },
   {
     "id": "cg-20",
@@ -1528,9 +1534,10 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
-    "imageUrl": "https://shoplineimg.com/66127c3603821e003c446df8/67b435b0351b71000bef7f58/750x.jpg"
+    "imageUrl": "https://shoplineimg.com/66127c3603821e003c446df8/67b435b0351b71000bef7f58/750x.jpg",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（黑貓宅配僅限台灣本島）"
   },
   {
     "id": "cg-23",
@@ -1771,12 +1778,13 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://zisong.tw/assets/shops/cg-25.webp",
     "imageSource": "https://billiecafe.com/",
     "imageOriginal": "https://billiecafe.com/cdn/shop/products/green.jpg?v=1593863787&width=1200",
-    "imageCheckedAt": "2026-10-24"
+    "imageCheckedAt": "2026-10-24",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（官方商城寄送）"
   },
   {
     "id": "cg-26",
@@ -1868,10 +1876,10 @@
     "origin": "chatgpt",
     "deliveryMinType": "amount",
     "deliveryMinValue": 3500,
-    "deliveryMinLabel": "滿 $3500 免運",
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://cdn-general.cybassets.com/media/W1siZiIsIjMxODg1L3Byb2R1Y3RzLzUzMDM5MDY4LzE3MzcyNzcwMjZfMmJiODliNDg5YmIyYTAyNDNlZmQuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=eeff6ac8f3731a55",
-    "deliverySummary": "滿 $3500 免運",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（宅配配送，滿 $3500 免運）",
     "menu": {
       "items": [
         {
@@ -1985,9 +1993,9 @@
     "origin": "chatgpt",
     "deliveryMinType": "amount",
     "deliveryMinValue": 800,
-    "deliveryMinLabel": "滿 $800 免運",
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
-    "deliverySummary": "滿 $800 免運",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（官方商城宅配配送，滿 $800 免運）",
     "menu": {
       "items": [
         {
@@ -2056,8 +2064,9 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
-    "city": "台北市"
+    "deliveryMinLabel": "宅配寄送・非當天外送",
+    "city": "台北市",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（由7-ELEVEN賣貨便寄送至結帳可選收件門市）"
   },
   {
     "id": "cg-31",
@@ -2121,7 +2130,7 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "menu": {
       "items": [
@@ -2222,7 +2231,8 @@
       "fetchedOn": "2026-10-28"
     },
     "menuSource": "https://cofe.cyberbiz.co/",
-    "menuCheckedAt": "2026-10-28"
+    "menuCheckedAt": "2026-10-28",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（黑貓冷藏宅配，臺灣本島與離島）"
   },
   {
     "id": "cg-33",
@@ -2287,10 +2297,10 @@
     "origin": "chatgpt",
     "deliveryMinType": "amount",
     "deliveryMinValue": 2000,
-    "deliveryMinLabel": "滿 $2000 免運",
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://cdn-general.cybassets.com/media/W1siZiIsIjMyNDE3L3Byb2R1Y3RzLzU1MDIzNDk1LzE3NjQxMzU2NDRfNmEzYWYzNGE2MWViYTYzODM0Y2UuanBlZyJdLFsicCIsInRodW1iIiwiNDgweDQ4MCJdXQ.jpeg?sha=d5c30df624e73b44",
-    "deliverySummary": "滿 $2000 免運"
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（黑貓冷凍宅配，滿 $2000 免運）"
   },
   {
     "id": "cg-35",
@@ -2319,10 +2329,10 @@
     "origin": "chatgpt",
     "deliveryMinType": "amount",
     "deliveryMinValue": 3000,
-    "deliveryMinLabel": "滿 $3000 免運",
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://shoplineimg.com/6177cc7976be20004d2e1f13/6a61e763b6daf6e33c0bf024/400x.png",
-    "deliverySummary": "滿 $3000 免運"
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（台灣本島黑貓冷凍宅配，滿 $3000 免運）"
   },
   {
     "id": "cg-36",
@@ -2519,9 +2529,10 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
-    "imageUrl": "https://shop1688.com.tw/aom20200623025/img/pic02.jpg"
+    "imageUrl": "https://shop1688.com.tw/aom20200623025/img/pic02.jpg",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（店家沒寫範圍）"
   },
   {
     "id": "cg-41",
@@ -2550,7 +2561,7 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://zisong.tw/assets/shops/cg-41.webp",
     "imageSource": "https://missvbakery.cyberbiz.co/",
@@ -2627,7 +2638,8 @@
       "fetchedOn": "2026-10-28"
     },
     "menuSource": "https://missvbakery.cyberbiz.co/",
-    "menuCheckedAt": "2026-10-28"
+    "menuCheckedAt": "2026-10-28",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（店家沒寫範圍）"
   },
   {
     "id": "cg-42",
@@ -2686,7 +2698,7 @@
     "origin": "chatgpt",
     "deliveryMinType": null,
     "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "deliveryMinLabel": "宅配寄送・非當天外送",
     "city": "台北市",
     "imageUrl": "https://shoplineimg.com/5fa276f5cfd4860039ba5eb7/68624921f996f10010658660/750x.jpg",
     "menu": {
@@ -2817,7 +2829,8 @@
       "total": 32
     },
     "menuSource": "https://www.crewsdessert.com/",
-    "menuCheckedAt": "2026-10-28"
+    "menuCheckedAt": "2026-10-28",
+    "deliverySummary": "只有宅配寄送，不是店家當天外送（全台黑貓低溫宅配）"
   },
   {
     "id": "cg-44",
