@@ -597328,58 +597328,147 @@
       "東南亞"
     ],
     "phone": "02-2794-2178",
-    "orderUrl": "https://dinbendon.net/do/idine?shop=647208",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送相關文字：「滿800外送」；店家頁地址 台北市內湖區星雲街72號、電話 02-27942178；店家資料最後更新 2026/08/30。下單前請先來電確認。",
-    "source": "https://dinbendon.net/do/idine?shop=647208；Checked: 2026-10-31",
-    "checkedAt": "2026-10-31",
+    "orderUrl": "https://shop.ichefpos.com/store/rRrFlDRw/ordering",
+    "evidence": "店家自薦（2026-11-30）提供外送條件「滿800元外送」、電話 0227942178、地址 台北市內湖區星雲街72號，以及官方 iCHEF 訂餐連結。官方 iCHEF 訂餐頁（店名日禾，地址台北市內湖區星雲街72號，電話 0227942178）公告：「單筆消費超過800元，可提供外送服務。服務範圍『內湖區不含偏僻地段、南港軟體園區周遭、大直』其餘大台北地區皆可詢問外送門檻。」菜單與餐點照取自同一官方訂餐頁。本站未在官方訂餐頁見到具體營業時段，故不刊登營業時間。下單前請先確認地址在外送範圍內。",
+    "source": "https://shop.ichefpos.com/store/rRrFlDRw/ordering；Checked: 2026-11-30",
+    "checkedAt": "2026-11-30",
     "chain": false,
     "featured": false,
     "origin": "dbd-daily-20261031",
-    "confidence": "medium",
+    "confidence": "high",
     "deliveryMinType": "amount",
     "deliveryMinValue": 800,
-    "deliveryMinLabel": "滿800外送",
+    "deliveryMinLabel": "滿 $800 可外送",
     "city": "台北市",
-    "orderChannel": "dinbendon",
     "menu": {
       "items": [
         {
-          "name": "私房爌肉（便當／不含菜／單點）",
-          "price": "140／110／100",
-          "category": "私房菜"
+          "name": "私房爌肉套餐",
+          "price": 189,
+          "category": "雲端外帶專屬套餐"
         },
         {
-          "name": "蔥鹽嫩煮雞腿（便當／不含菜／單點）",
-          "price": "140／110／100",
-          "category": "私房菜"
+          "name": "蔥鹽嫩煮雞腿套餐",
+          "price": 189,
+          "category": "雲端外帶專屬套餐"
         },
         {
-          "name": "塔塔炸魚排（便當／單點）",
-          "price": "150／110",
-          "category": "私房菜"
+          "name": "魯肉飯套餐",
+          "price": 135,
+          "category": "雲端外帶專屬套餐"
         },
         {
-          "name": "泰式酸辣炸雞腿（便當／單點）",
-          "price": "160／120",
-          "category": "私房菜"
+          "name": "雞肉飯套餐",
+          "price": 135,
+          "category": "雲端外帶專屬套餐"
         },
         {
-          "name": "雞肉飯（便當／小／大）",
-          "price": "115／55／75",
+          "name": "私房爌肉雙拼便當",
+          "price": 250,
+          "category": "雲端外帶專屬套餐"
+        },
+        {
+          "name": "蔥鹽嫩煮雞腿雙拼便當",
+          "price": 250,
+          "category": "雲端外帶專屬套餐"
+        },
+        {
+          "name": "私房爌肉便當",
+          "price": 140,
+          "category": "私房菜-便當"
+        },
+        {
+          "name": "蔥鹽嫩煮雞腿便當",
+          "price": 140,
+          "category": "私房菜-便當"
+        },
+        {
+          "name": "塔塔炸魚排便當",
+          "price": 150,
+          "category": "私房菜-便當"
+        },
+        {
+          "name": "泰式酸辣炸雞腿便當",
+          "price": 160,
+          "category": "私房菜-便當"
+        },
+        {
+          "name": "私房爌肉飯",
+          "price": 110,
+          "category": "私房菜-不含菜"
+        },
+        {
+          "name": "蔥鹽嫩煮雞腿飯",
+          "price": 110,
+          "category": "私房菜-不含菜"
+        },
+        {
+          "name": "單點私房爌肉",
+          "price": 100,
+          "category": "私房菜-單點"
+        },
+        {
+          "name": "單點蔥鹽嫩煮雞腿",
+          "price": 100,
+          "category": "私房菜-單點"
+        },
+        {
+          "name": "單點塔塔炸魚排",
+          "price": 110,
+          "category": "私房菜-單點"
+        },
+        {
+          "name": "單點泰式酸辣炸雞腿",
+          "price": 120,
+          "category": "私房菜-單點"
+        },
+        {
+          "name": "雞肉飯(小)",
+          "price": 55,
           "category": "飯類"
         },
         {
-          "name": "魯肉飯（便當／小／大）",
-          "price": "115／55／75",
+          "name": "雞肉飯(大)",
+          "price": 75,
           "category": "飯類"
         },
         {
-          "name": "雞魯飯（便當／小／大）",
-          "price": "125／65／85",
+          "name": "雞肉飯(便當)",
+          "price": 115,
           "category": "飯類"
         },
         {
-          "name": "川燙時蔬",
+          "name": "魯肉飯(小)",
+          "price": 55,
+          "category": "飯類"
+        },
+        {
+          "name": "魯肉飯(大)",
+          "price": 75,
+          "category": "飯類"
+        },
+        {
+          "name": "魯肉飯(便當)",
+          "price": 115,
+          "category": "飯類"
+        },
+        {
+          "name": "雞魯飯(小)",
+          "price": 65,
+          "category": "飯類"
+        },
+        {
+          "name": "雞魯飯(大)",
+          "price": 85,
+          "category": "飯類"
+        },
+        {
+          "name": "雞魯飯(便當)",
+          "price": 125,
+          "category": "飯類"
+        },
+        {
+          "name": "川燙青蔬",
           "price": 50,
           "category": "小菜"
         },
@@ -597394,7 +597483,7 @@
           "category": "小菜"
         },
         {
-          "name": "祕製滷豆皮",
+          "name": "秘製滷豆皮",
           "price": 60,
           "category": "小菜"
         },
@@ -597429,6 +597518,21 @@
           "category": "炸物"
         },
         {
+          "name": "蘿蔔湯",
+          "price": 40,
+          "category": "湯品"
+        },
+        {
+          "name": "貢丸蘿蔔",
+          "price": 60,
+          "category": "湯品"
+        },
+        {
+          "name": "魚丸蘿蔔",
+          "price": 60,
+          "category": "湯品"
+        },
+        {
           "name": "白米飯",
           "price": 15,
           "category": "單點"
@@ -597444,19 +597548,9 @@
           "category": "單點"
         },
         {
-          "name": "蘿蔔湯",
-          "price": 40,
-          "category": "湯品"
-        },
-        {
-          "name": "魚丸蘿蔔湯",
-          "price": 60,
-          "category": "湯品"
-        },
-        {
-          "name": "貢丸蘿蔔湯",
-          "price": 60,
-          "category": "湯品"
+          "name": "蔥鹽醬200g（冷藏14天保存）",
+          "price": 180,
+          "category": "單點"
         },
         {
           "name": "青檸冬瓜茶",
@@ -597464,19 +597558,31 @@
           "category": "飲品"
         },
         {
-          "name": "晨露冷萃茶",
+          "name": "晨露冷翠茶",
           "price": 60,
           "category": "飲品"
         }
       ],
-      "source": "https://dinbendon.net/do/idine?shop=647208",
-      "fetchedOn": "2026-10-31",
-      "total": 25,
-      "sourceUpdated": "2026-08-30"
+      "source": "https://shop.ichefpos.com/store/rRrFlDRw/ordering",
+      "fetchedOn": "2026-11-30",
+      "total": 44
     },
-    "menuSource": "https://dinbendon.net/do/idine?shop=647208",
-    "menuCheckedAt": "2026-10-31",
-    "deliverySummary": "滿800外送"
+    "menuSource": "https://shop.ichefpos.com/store/rRrFlDRw/ordering",
+    "menuCheckedAt": "2026-11-30",
+    "deliverySummary": "店家自薦與官方訂餐頁：滿 800 元可外送。官方訂餐頁並寫明服務範圍為內湖區不含偏僻地段、南港軟體園區周遭、大直；其餘大台北地區可詢問外送門檻。",
+    "officialUrl": "https://shop.ichefpos.com/store/rRrFlDRw/ordering",
+    "deliverAreas": [
+      "內湖區（不含偏僻地段）",
+      "南港軟體園區周遭",
+      "大直"
+    ],
+    "deliverySource": "https://shop.ichefpos.com/store/rRrFlDRw/ordering",
+    "deliveryCheckedAt": "2026-11-30",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-647208.webp",
+    "imageSource": "https://shop.ichefpos.com/store/rRrFlDRw/ordering",
+    "imageOriginal": "https://s3-ap-northeast-1.amazonaws.com/ichef-images/7daa8073-1ecf-4618-904e-2e57a9455a4f/9f259034-b069-11f1-a5ac-0242ac110002.jpeg?channel=online-restaurant",
+    "imageCheckedAt": "2026-11-30",
+    "imageDish": "蔥鹽嫩煮雞腿便當"
   },
   {
     "id": "dbd-293126",
