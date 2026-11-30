@@ -64685,10 +64685,10 @@
     "confidence": "high",
     "checkedAt": "2026-10-22",
     "hours": "約 10:00–14:00／16:30–21:00",
-    "evidence": "Google 地圖商家頁：龍華燒腊，106台灣臺北市大安區住安里信義路四段30巷32號，電話 +886 2 2708 5028",
+    "evidence": "Google 地圖商家頁：龍華燒腊，106台灣臺北市大安區住安里信義路四段30巷32號，電話 +886 2 2708 5028；2026-11-30 改用 Google 地圖與 2025 食記（龍記小吃店，原龍華燒臘，同電話 02-2708-5028）的現址 信義路四段30巷32號（舊資料寫信義路四段54號1樓）",
     "source": "https://www.google.com/maps/place/%E9%BE%8D%E8%8F%AF%E7%87%92%E8%85%8A/data=!4m7!3m6!1s0x3442abd3169bcea7:0x9a84849cc981c0c4!8m2!3d25.0322235!4d121.5445448!16s%2Fg%2F11bz0yynk6",
     "phone": "02-2708-5028",
-    "address": "信義路四段54號1樓",
+    "address": "信義路四段30巷32號",
     "deliveryMinType": null,
     "deliveryMinValue": null,
     "deliveryMinLabel": null,
@@ -332256,7 +332256,13 @@
     "deliveryFee": null,
     "chain": true,
     "slug": "dominos-82969",
-    "deliverySummary": "滿 $399 免外送費"
+    "deliverySummary": "滿 $399 免外送費",
+    "imageUrl": "https://zisong.tw/assets/shops/dominos-82969.webp",
+    "imageSource": "https://www.dominos.com.tw/menu-appetizer",
+    "imageOriginal": "https://www.dominos.com.tw/ManagedAssets/TW/product/PTYK/TW_PTYK_zh_menu_15816.jpg（裁掉 HOT／NEW 標籤）",
+    "imageCheckedAt": "2026-11-30",
+    "imageKind": "brand",
+    "imageDish": "日式章魚燒"
   },
   {
     "id": "dominos-82970",
@@ -334654,7 +334660,13 @@
     "deliveryFee": null,
     "chain": true,
     "slug": "dominos-83045",
-    "deliverySummary": "滿 $399 免外送費"
+    "deliverySummary": "滿 $399 免外送費",
+    "imageUrl": "https://zisong.tw/assets/shops/dominos-83045.webp",
+    "imageSource": "https://www.dominos.com.tw/menu-appetizer",
+    "imageOriginal": "https://www.dominos.com.tw/ManagedAssets/TW/product/PCGS/TW_PCGS_zh_menu_17382.jpg",
+    "imageCheckedAt": "2026-11-30",
+    "imageKind": "brand",
+    "imageDish": "炭燒鮭魚"
   },
   {
     "id": "dominos-83046",
@@ -335661,7 +335673,13 @@
     "deliveryFee": null,
     "chain": true,
     "slug": "dominos-83115",
-    "deliverySummary": "滿 $399 免外送費"
+    "deliverySummary": "滿 $399 免外送費",
+    "imageUrl": "https://zisong.tw/assets/shops/dominos-83115.webp",
+    "imageSource": "https://www.dominos.com.tw/menu-appetizer",
+    "imageOriginal": "https://www.dominos.com.tw/ManagedAssets/TW/product/PKMP/TW_PKMP_zh_menu_14822.jpg（裁掉 HOT／NEW 標籤）",
+    "imageCheckedAt": "2026-11-30",
+    "imageKind": "brand",
+    "imageDish": "韓風泡菜豬肉"
   },
   {
     "id": "dominos-83116",
@@ -336706,7 +336724,13 @@
     "deliveryFee": null,
     "chain": true,
     "slug": "dominos-83158",
-    "deliverySummary": "滿 $399 免外送費"
+    "deliverySummary": "滿 $399 免外送費",
+    "imageUrl": "https://zisong.tw/assets/shops/dominos-83158.webp",
+    "imageSource": "https://www.dominos.com.tw/menu-appetizer",
+    "imageOriginal": "https://www.dominos.com.tw/ManagedAssets/TW/product/PGSA/TW_PGSA_zh_menu_17382.jpg",
+    "imageCheckedAt": "2026-11-30",
+    "imageKind": "brand",
+    "imageDish": "蒜香鮭魚"
   },
   {
     "id": "dominos-83161",
