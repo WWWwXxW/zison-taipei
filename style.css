@@ -1061,3 +1061,25 @@ a.cta-tel{white-space:nowrap}
 .detail-menu .menu-cta-q{flex:1 1 100%;margin:0;font-weight:700;color:#3d2a1c}
 .detail-menu .menu-cta .btn{flex:0 1 auto}
 @media (max-width:480px){.detail-menu .menu-cta .btn{flex:1 1 100%;text-align:center}}
+
+/* 2026-11-30 精選曝光：獨立區塊，清楚標示「精選」，不是一般排序或門檻排名 */
+.featured-slot{margin:8px 0 20px;padding:16px 16px 18px;background:#fff7e8;border:2px solid var(--accent,#bf3b20);border-radius:16px}
+.featured-slot[hidden],.card-featured[hidden]{display:none!important}
+.featured-kicker{display:inline-block;margin:0 0 8px;padding:4px 12px;background:var(--accent,#bf3b20);color:#fffdf7;font-weight:800;font-size:15px;letter-spacing:.14em;border-radius:999px;line-height:1.3}
+.featured-note{margin:0 0 14px;font-size:13px;color:#725139;line-height:1.65}
+.featured-slot .card-featured{display:grid;grid-template-columns:1fr;gap:0;margin:0;padding:0;max-width:none;background:#fffdf8;border:1px solid #e0b56a;box-shadow:0 8px 24px #98501a18;overflow:hidden}
+.featured-slot .card-featured .card-media{width:100%;margin:0;border-radius:0;aspect-ratio:16/9}
+.featured-slot .card-featured .card-media>img{width:100%;height:100%;object-fit:cover}
+.featured-slot .card-featured .card-body{padding:16px 18px 18px;gap:10px}
+.featured-slot .card-featured h2{font-size:clamp(22px,3vw,28px);margin:0;line-height:1.35}
+.featured-slot .featured-dish{margin:0;font-size:16px;font-weight:700;color:#3d2a1c;line-height:1.6}
+.featured-slot .featured-cond{margin:0;font-size:15px;color:#3d2a1c;line-height:1.7}
+.featured-slot .card-featured .addr{font-size:14px}
+.badge.featured{background:var(--accent,#bf3b20);color:#fffdf7;border:0;font-weight:800;letter-spacing:.08em;font-size:13px;padding:5px 10px}
+.featured-slot .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.featured-slot .btn-featured-order{flex:1 1 100%;width:100%;min-height:52px;font-size:18px;font-weight:800}
+.featured-slot .actions .btn-ghost{flex:1 1 auto;min-height:44px;font-size:14px}
+@media (min-width:700px){
+  .featured-slot .card-featured{grid-template-columns:minmax(240px,40%) 1fr;align-items:stretch}
+  .featured-slot .card-featured .card-media{aspect-ratio:auto;min-height:280px;height:100%;border-radius:0}
+}
