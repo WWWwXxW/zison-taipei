@@ -19,7 +19,7 @@ REPO = Path(sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith('-')
 WRITE = '--write' in sys.argv
 START_MARK = '<!-- featured-slot:start -->'
 END_MARK = '<!-- featured-slot:end -->'
-ASSET_V = '20261130-featured22'
+ASSET_V = '20261130-delist'
 
 
 def esc(s):
@@ -153,14 +153,26 @@ def card_html(r, item):
 def slot_html(cards):
     if not cards:
         return ''
-    multi = ' featured-multi' if len(cards) > 1 else ''
-    inner = '\n    '.join(cards)
+    hero = cards[0]
+    rail = cards[1:]
+    multi = ' featured-has-rail' if rail else ' featured-solo'
+    rail_inner = '\n      '.join(rail)
+    rail_block = ''
+    if rail:
+        rail_block = (
+            '  <div class="featured-rail" data-featured-rail>\n'
+            f'      {rail_inner}\n'
+            '  </div>\n'
+        )
+    else:
+        rail_block = '  <div class="featured-rail" data-featured-rail hidden></div>\n'
     return (
         f'{START_MARK}\n'
-        f'<section class="featured-slot{multi}" data-featured-slot aria-labelledby="featured-kicker">\n'
+        f'<section class="featured-slot{multi}" data-featured-slot data-featured-rotate aria-labelledby="featured-kicker">\n'
         '  <p class="featured-kicker" id="featured-kicker">精選</p>\n'
-        '  <p class="featured-note">這是本期精選介紹，不是依點擊、搜尋或門檻排出的名次。</p>\n'
-        f'  <div class="featured-cards">\n    {inner}\n  </div>\n'
+        '  <p class="featured-note">本期精選介紹，不是依點擊或門檻排出的名次。</p>\n'
+        f'  <div class="featured-hero" data-featured-hero>\n    {hero}\n  </div>\n'
+        f'{rail_block}'
         '</section>\n'
         f'{END_MARK}'
     )

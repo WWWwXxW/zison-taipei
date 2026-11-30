@@ -1,6 +1,6 @@
-/* 精選曝光：依 featured card 上的 start／end（台北時間、含當天）顯示或隱藏。
-   過期後即使還沒下次發佈，卡片也會收起來。名單來源是 featured.json，由
-   scripts/render_featured.py 寫進各頁。 */
+/* 精選曝光：依 start／end（台北時間、含當天）顯示或隱藏；同一頁有多家時，
+   每次載入把其中一張輪到大卡，其餘進橫滑列。名單來自 featured.json，
+   由 scripts/render_featured.py 寫進各頁。無 JS 時靜態 HTML 顯示第一張為大卡。 */
 (function () {
   function todayTW() {
     try {
@@ -12,14 +12,33 @@
   }
   var today = todayTW();
   document.querySelectorAll('[data-featured-slot]').forEach(function (slot) {
-    var any = false;
-    slot.querySelectorAll('.card-featured[data-featured-start], .card-featured[data-featured-end]').forEach(function (card) {
+    var cards = [];
+    slot.querySelectorAll('.card-featured').forEach(function (card) {
       var start = card.getAttribute('data-featured-start') || '';
       var end = card.getAttribute('data-featured-end') || '';
       var on = (!start || today >= start) && (!end || today <= end);
       card.hidden = !on;
-      if (on) any = true;
+      if (on) cards.push(card);
     });
-    if (!any) slot.hidden = true;
+    if (!cards.length) {
+      slot.hidden = true;
+      return;
+    }
+    var hero = slot.querySelector('[data-featured-hero]');
+    var rail = slot.querySelector('[data-featured-rail]');
+    if (!hero || !rail) return;
+    var pick = cards.length === 1 ? 0 : Math.floor(Math.random() * cards.length);
+    cards.forEach(function (card, i) {
+      if (i === pick) hero.appendChild(card);
+      else rail.appendChild(card);
+    });
+    rail.hidden = cards.length < 2;
+    if (cards.length >= 2) {
+      slot.classList.add('featured-has-rail');
+      slot.classList.remove('featured-solo');
+    } else {
+      slot.classList.add('featured-solo');
+      slot.classList.remove('featured-has-rail');
+    }
   });
 })();

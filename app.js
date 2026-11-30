@@ -840,6 +840,29 @@
 
   /** Shops removed on 2026-10-22 (no verifiable source, or closed) -> their district listing. */
   var HIDDEN_SHOPS = {
+    /* 2026-11-30 courier-only (宅配/寄送，非當天外送) */
+    'cg-11': 'district/datong.html',
+    'cg-13': 'district/zhongshan.html',
+    'cg-14': 'district/datong.html',
+    'cg-15': 'district/datong.html',
+    'cg-16': 'district/datong.html',
+    'cg-19': 'district/datong.html',
+    'cg-22': 'district/datong.html',
+    'cg-25': 'district/zhongshan.html',
+    'cg-28': 'district/datong.html',
+    'cg-29': 'district/datong.html',
+    'cg-3': 'district/zhongshan.html',
+    'cg-30': 'district/datong.html',
+    'cg-32': 'district/datong.html',
+    'cg-33': 'district/datong.html',
+    'cg-34': 'district/datong.html',
+    'cg-35': 'district/datong.html',
+    'cg-40': 'district/datong.html',
+    'cg-41': 'district/datong.html',
+    'cg-43': 'district/datong.html',
+    'cg-6': 'district/datong.html',
+    'cg-8': 'district/datong.html',
+    'cg-9': 'district/datong.html',
     /* 2026-11-12 pickup-only (iCHEF: 僅提供門店自取，無提供外送服務) */
     'kh-scout-lead-71': 'district/qianzhen.html',
     /* 2026-11-07 hidden pickup-only */
