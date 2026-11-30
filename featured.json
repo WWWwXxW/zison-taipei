@@ -1,12 +1,145 @@
 {
-  "note": "精選曝光名單（試營運）。start／end 是台北時間的日期，含當天。公開頁只標示「精選」，不是一般排序，也不寫價格或付費。新增店家時在 items 加一筆，再執行 scripts/render_featured.py。",
+  "note": "精選曝光名單（試營運）。start／end 是台北時間的日期，含當天。公開頁只標示「精選」，不是一般排序，也不寫價格或付費。新增店家時在 items 加一筆，再執行 scripts/render_featured.py --write。同一行政區有多家時，日禾等 pin 的店在最前，其餘依「有官方訂餐連結且有官方照片」優先。",
   "items": [
     {
       "id": "dbd-647208",
       "start": "2026-11-30",
       "end": "2026-12-14",
+      "pin": true,
       "pages": ["guide/neihu-delivery.html", "district/neihu.html"],
       "dish": "蔥鹽嫩煮雞腿便當"
+    },
+    {
+      "id": "dbd-7584",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["guide/neihu-delivery.html", "district/neihu.html"]
+    },
+    {
+      "id": "cg-79",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["guide/datong-delivery.html", "district/datong.html"]
+    },
+    {
+      "id": "cg-33",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["guide/datong-delivery.html", "district/datong.html"]
+    },
+    {
+      "id": "cg-6",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["guide/datong-delivery.html", "district/datong.html"]
+    },
+    {
+      "id": "hc-scout-lead-81",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["district/xiangshan.html"]
+    },
+    {
+      "id": "ch-scout-lead-2",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["district/lukang.html"]
+    },
+    {
+      "id": "nt-scout-lead-245",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["guide/xinzhuang-delivery.html", "district/xinzhuang.html"]
+    },
+    {
+      "id": "dbd-219387",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["guide/xinzhuang-delivery.html", "district/xinzhuang.html"]
+    },
+    {
+      "id": "kh-freeze-ch-20260929-002",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["guide/lingya-delivery.html", "district/lingya.html"]
+    },
+    {
+      "id": "kh-scout-lead-2",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["guide/lingya-delivery.html", "district/lingya.html"]
+    },
+    {
+      "id": "tn-scout-lead-40",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["district/tainan-south.html"]
+    },
+    {
+      "id": "oddle-pizzadoppio-yonghe",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["guide/yonghe-delivery.html", "district/yonghe.html"]
+    },
+    {
+      "id": "dbd-112082",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["district/zuoying.html"]
+    },
+    {
+      "id": "scout-b10-207",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["guide/beitou-delivery.html", "district/beitou.html"]
+    },
+    {
+      "id": "scout-b7-151",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["guide/songshan-delivery.html", "district/songshan.html"]
+    },
+    {
+      "id": "cy-scout-lead-28",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["district/chiayi-west.html"]
+    },
+    {
+      "id": "cy-scout-lead-40",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["district/chiayi-east.html"]
+    },
+    {
+      "id": "dbd-376948",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["guide/qianzhen-delivery.html", "district/qianzhen.html"]
+    },
+    {
+      "id": "yln-scout-lead-48",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["district/yilan-city.html"]
+    },
+    {
+      "id": "dbd-593157",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["district/zhongxi.html"]
+    },
+    {
+      "id": "nto-scout-lead-12",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["district/nantou-city.html"]
+    },
+    {
+      "id": "hl-scout-lead-36",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": ["district/hualien-city.html"]
     }
   ]
 }
