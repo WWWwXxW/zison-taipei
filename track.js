@@ -29,7 +29,11 @@
    recorded for that shop, not each click. Each shop tel/order/line click now
    also sends pos-<kind>-<where> (e.g. pos-tel-shop-top, pos-order-sticky,
    pos-order-home) so button positions can be counted per row. pos- events
-   are not order-/tel- events and are not part of the click-rate sum. */
+   are not order-/tel- events and are not part of the click-rate sum.
+   2026-11-30: clicks inside a 精選曝光 card ([data-featured] or .card-featured,
+   usually also data-cta="featured") use order-featured-<id> / tel-featured-<id>
+   / line-featured-<id>, not the shop's ordinary order-/tel-/line- events, plus
+   pos-order-featured / pos-tel-featured / pos-line-featured. */
 (function () {
   if (window.zisongTrack) return;
   var DEFAULT_ENDPOINT = 'https://zisong.goatcounter.com/count';
@@ -166,17 +170,23 @@
       var href = a.getAttribute('href') || '';
       var id = shopId(a);
       var where = a.closest('[data-cta]') ? ' #' + a.closest('[data-cta]').getAttribute('data-cta') : '';
-      if (/^tel:/i.test(href)) { track(id ? 'tel-' + id : 'tel', page() + where); if (id) pos('tel', where); return; }
+      var featured = !!(a.closest('[data-featured]') || a.closest('.card-featured'));
+      if (/^tel:/i.test(href)) {
+        track(id ? (featured ? 'tel-featured-' + id : 'tel-' + id) : 'tel', page() + where);
+        if (id) { if (featured) track('pos-tel-featured', page()); else pos('tel', where); }
+        return;
+      }
       if (/^mailto:/i.test(href)) { track('mailto', page()); return; }
       var external = /^https?:/i.test(href) || /^\/\//.test(href);
       if (external && a.hostname && a.hostname !== location.hostname) {
         if (!id) { track('outbound', a.hostname + ' @ ' + page()); return; }
         if (/(^|\.)google\.[a-z.]+$/i.test(a.hostname) && /^\/maps/.test(a.pathname)) {
-          track('map-' + id, page() + where); return;
+          track((featured ? 'map-featured-' : 'map-') + id, page() + where); return;
         }
         var kind = lineHost(a.hostname) ? 'line' : 'order';
-        track(kind + '-' + id, a.hostname + ' @ ' + page() + where);
-        pos(kind, where);
+        track((featured ? kind + '-featured-' : kind + '-') + id, a.hostname + ' @ ' + page() + where);
+        if (featured) track('pos-' + kind + '-featured', page());
+        else pos(kind, where);
         return;
       }
     }
