@@ -62,7 +62,7 @@
 - 台北不透過外送平台、直接向店家訂餐：https://zisong.tw/guide/taipei-no-platform-delivery.html
 - 為什麼可以試試直接向店家訂外送：https://zisong.tw/guide/why-order-direct.html
 - 中山區店家自己外送／官方訂餐：https://zisong.tw/guide/zhongshan-delivery.html
-- 信義便當・外送（信義區店家自己外送 118 家・依地段與門檻整理）：https://zisong.tw/guide/xinyi-delivery.html
+- 信義便當・外送（台北市信義區店家自己外送 119 家・依路名分 10 組：信義計畫區（松壽路・松高路・松仁路）／忠孝東路／吳興街（北醫）／莊敬路／永吉路／信義路／松山路・松隆路／基隆路／虎林街／和平東路三段・崇德街；店家寫明送到 101、世貿、市府站等 31 家；另列 12 家鄰區會送信義區的店）：https://zisong.tw/guide/xinyi-delivery.html
 - 大安便當・外送（大安區店家自己外送・依門檻排序）：https://zisong.tw/guide/daan-delivery.html
 - 內湖便當・外送（內湖區店家自己外送・依門檻排序）：https://zisong.tw/guide/neihu-delivery.html
 - 新莊便當・外送（新莊區店家自己外送 117 家・依路名與門檻、鄰區會送新莊的店）：https://zisong.tw/guide/xinzhuang-delivery.html
