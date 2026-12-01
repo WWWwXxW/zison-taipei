@@ -178101,7 +178101,7 @@
     "deliveryMinLabel": null,
     "freeDeliveryThreshold": null,
     "deliveryFee": null,
-    "evidence": "2021 園區秘書懶人包：園區外送滿800元（另有目錄寫市區滿500／園區滿1000）",
+    "evidence": "2021 園區秘書懶人包：園區外送滿800元",
     "source": "timmyblog.cc/convenient",
     "phone": "03-666-9310",
     "address": "光復路一段463號",
@@ -178109,7 +178109,7 @@
     "imageSource": "https://www.facebook.com/p/%E9%8C%A2%E9%BE%8D%E7%82%92%E9%A3%AF%E5%B0%88%E8%B3%A3%E5%BA%97-100064069952201",
     "imageOriginal": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/301214562_440884208057241_3621485368942348599_n.jpg?stp=dst-jpg_tt6&cstp=mx1063x1046&ctp=s720x720&_nc_cat=102&ccb=1-7&_nc_sid=3ab345&_nc_ohc=EX0zvnWCxv4Q7kNvwECOTRb&_nc_oc=AdrDCN_7EKtHCxcbBkwq3oufKzJCUa3jY9MYjAf05djZHUWwYzQ7PUTJ_sUIyZiqeVnkcrlkUpa3Cww_q0kscKcP&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=peonqmDbL7zjvmfu4K1-_A&_nc_ss=7b20f&oh=00_AQMSpTC1pphhEbPYJA-hLKzEyRRFlfjgftV369-VNdhQNg&oe=6ADE5C71",
     "imageCheckedAt": "2026-10-21",
-    "deliverySummary": "園區外送滿800元（另有目錄寫市區滿500／園區滿1000）"
+    "deliverySummary": "園區外送滿800元"
   },
   {
     "id": "hc-scout-lead-34",
@@ -191025,11 +191025,11 @@
     "freeDeliveryThreshold": null,
     "deliveryFee": null,
     "hours": "約 11:00–22:00；週二公休",
-    "evidence": "目錄明示：「員林市區滿300元」可外送（建議電話確認範圍）",
+    "evidence": "目錄明示：員林市區滿300元可外送",
     "source": "txg.taiwaneast 旺來菜單彙整；whitneyblog 食記",
     "phone": "04-832-1168",
     "address": "員林市中正路267號",
-    "deliverySummary": "「員林市區滿300元」可外送（建議電話確認範圍）"
+    "deliverySummary": "員林市區滿300元可外送"
   },
   {
     "id": "ch-scout-lead-40",
