@@ -1054,6 +1054,10 @@ body.page-detail{padding-bottom:104px}
 /* 2026-11-18 sticky bar: show the shop's phone number on the call button (no extra tap to see the number) */
 .cta-tel .cta-num{margin-left:5px;font-size:15px;font-weight:800;letter-spacing:0;white-space:nowrap}
 a.cta-tel{white-space:nowrap}
+/* 2026-12-02 sticky bar: at 390px the call button text (打電話訂餐 + number) filled the whole pill edge to edge; buttons now size to their text first and share the rest, so the call button is wider and keeps 10px inner space */
+.cta-btns .cta-btn{flex:1 1 auto;padding:0 10px;white-space:nowrap}
+@media (max-width:360px){.cta-btns .cta-btn{padding:0 8px}}
+@media (max-width:340px){.cta-btns .cta-btn{padding:0 6px}}
 @media (max-width:360px){.cta-tel .cta-num{font-size:14px}}
 @media (max-width:340px){.cta-btn.cta-tel{font-size:14px;padding:0 6px}.cta-tel .cta-num{font-size:12.5px;margin-left:3px}}
 /* 2026-11-19 店頁菜單看完後的「直接跟店家訂」按鈕（shop/*.html .menu-cta，data-cta="after-menu"） */
@@ -1089,7 +1093,7 @@ a.cta-tel{white-space:nowrap}
 .featured-slot .featured-rail .badges .badge.district,.featured-slot .featured-rail .badges .badge.city,.featured-slot .featured-rail .featured-dish,.featured-slot .featured-rail .addr,.featured-slot .featured-rail .featured-cond{display:none}
 .featured-slot .featured-rail .badge.featured{font-size:9px;padding:1px 5px}
 .featured-slot .featured-rail .actions{margin-top:3px;gap:4px}
-.featured-slot .featured-rail .btn-featured-order,.featured-slot .featured-rail .actions .btn-primary{flex:1 1 100%;min-height:28px;height:auto;font-size:11px;padding:4px 6px;line-height:1.2}
+.featured-slot .featured-rail .btn-featured-order,.featured-slot .featured-rail .actions .btn-primary{flex:1 1 100%;min-height:28px;height:auto;font-size:11px;padding:4px 6px;line-height:1.2;white-space:nowrap;padding-left:4px;padding-right:4px;letter-spacing:-.01em}
 .featured-slot .featured-rail .actions .btn-ghost{display:none}
 @media (min-width:700px){
   .featured-slot{padding:14px 16px 16px}
