@@ -668341,5 +668341,208 @@
         }
       ]
     }
+  },
+  {
+    "id": "bennycook-tucheng",
+    "slug": "邦尼煮-土城",
+    "name": "邦尼煮 BENNY COOK",
+    "city": "新北市",
+    "district": "土城區",
+    "address": "裕民路249號1樓",
+    "cuisine": "個人火鍋、拉麵",
+    "cuisineTags": [
+      "火鍋",
+      "拉麵",
+      "個人火鍋"
+    ],
+    "phone": "02-2260-0677",
+    "orderUrl": "https://bennycook.com",
+    "officialUrl": "https://bennycook.com",
+    "deliveryMinType": "amount",
+    "deliveryMinValue": 200,
+    "deliveryMinLabel": "滿 $200 起送",
+    "deliverySummary": "官方線上點餐：約 10 公里內可外送（Lalamove 機車）；滿 $200 起送，運費滿 $200 為 $90、滿 $300 為 $60、滿 $400 為 $30、滿 $500 免運；18:00–20:00 可能加收尖峰運費 $20。店家自薦另寫：第一次外送一次訂 5 鍋以上打 85 折，下單時在備註寫「首單85折」。",
+    "deliverAreas": [
+      "約 10 公里內"
+    ],
+    "hours": "11:00–22:00（週二公休）",
+    "evidence": "店家自薦（2026-12-01 來信）提供地址新北市土城區裕民路249號1樓、電話 02-2260-0677、官方線上訂餐 https://bennycook.com，以及外送條件「2 鍋起送，滿 500 元免運」、營業「11:00–22:00（週二公休）」。2026-12-02 核對官方網站：地址、電話相符；外送約 10 公里內（Lalamove 機車），滿 $200 起送，運費滿 $200 為 $90、滿 $300 為 $60、滿 $400 為 $30、滿 $500 免運（18:00–20:00 可能加收尖峰運費 $20）。店家自薦寫的「2 鍋起送」與官網「滿 $200 起送」不同，本頁外送門檻以官網為準。營業時間以官網與店家自薦的 11:00–22:00（週二公休）刊登；Google 地圖平日另標 11:30–14:30、16:30–22:00（中間休息）。官網首頁目前仍顯示「草稿預覽，訂單不會實際送出」，但同一網站的外送設定已開啟；建議先打電話確認，或在官網確認訂單是否成立。菜單與價格取自同一官方網站。每鍋附梅花豬，可換肉；可選料多多或菜多多。店家自薦另提供公司首單優惠：第一次外送一次訂 5 鍋以上打 85 折，下單備註寫「首單85折」（官網未見此說明）。下單前請先確認地址在外送範圍內。",
+    "source": "店家自薦；https://bennycook.com；Checked: 2026-12-02",
+    "checkedAt": "2026-12-02",
+    "chain": false,
+    "featured": false,
+    "origin": "shop-submission-20261202",
+    "confidence": "high",
+    "deliverySource": "https://bennycook.com",
+    "deliveryCheckedAt": "2026-12-02",
+    "menuSource": "https://bennycook.com",
+    "menuCheckedAt": "2026-12-02",
+    "menu": {
+      "items": [
+        {
+          "name": "招牌麻辣鍋",
+          "price": 165,
+          "category": "火鍋"
+        },
+        {
+          "name": "新加坡叻沙鍋",
+          "price": 165,
+          "category": "火鍋"
+        },
+        {
+          "name": "東北酸菜鍋",
+          "price": 155,
+          "category": "火鍋"
+        },
+        {
+          "name": "肉骨茶鍋",
+          "price": 155,
+          "category": "火鍋"
+        },
+        {
+          "name": "起司牛奶鍋",
+          "price": 155,
+          "category": "火鍋"
+        },
+        {
+          "name": "藥膳養生鍋",
+          "price": 155,
+          "category": "火鍋"
+        },
+        {
+          "name": "原味高湯鍋",
+          "price": 135,
+          "category": "火鍋"
+        },
+        {
+          "name": "壽喜鍋",
+          "price": 155,
+          "category": "火鍋"
+        },
+        {
+          "name": "麻辣臭豆腐豬肉乾麵佐溫泉蛋",
+          "price": 125,
+          "category": "拉麵・乾麵"
+        },
+        {
+          "name": "雞白湯炙燒拉麵",
+          "price": 130,
+          "category": "拉麵・乾麵"
+        },
+        {
+          "name": "麻辣炙燒拉麵",
+          "price": 140,
+          "category": "拉麵・乾麵"
+        },
+        {
+          "name": "叻沙炙燒拉麵",
+          "price": 120,
+          "category": "拉麵・乾麵"
+        },
+        {
+          "name": "換牛五花",
+          "price": 20,
+          "category": "火鍋換肉"
+        },
+        {
+          "name": "換鯛魚",
+          "price": 15,
+          "category": "火鍋換肉"
+        },
+        {
+          "name": "換白蝦",
+          "price": 20,
+          "category": "火鍋換肉"
+        },
+        {
+          "name": "換小羔羊",
+          "price": 25,
+          "category": "火鍋換肉"
+        },
+        {
+          "name": "換雙倍豬",
+          "price": 35,
+          "category": "火鍋換肉"
+        },
+        {
+          "name": "換雙倍牛",
+          "price": 45,
+          "category": "火鍋換肉"
+        },
+        {
+          "name": "換三倍豬",
+          "price": 65,
+          "category": "火鍋換肉"
+        },
+        {
+          "name": "換三倍牛",
+          "price": 75,
+          "category": "火鍋換肉"
+        },
+        {
+          "name": "素食（只限菜多多；叻沙鍋、肉骨茶鍋、壽喜鍋不提供）",
+          "price": 5,
+          "category": "火鍋換肉"
+        },
+        {
+          "name": "加蛋",
+          "price": 15,
+          "category": "火鍋加點"
+        },
+        {
+          "name": "加冬粉",
+          "price": 15,
+          "category": "火鍋加點"
+        },
+        {
+          "name": "加王子麵",
+          "price": 15,
+          "category": "火鍋加點"
+        },
+        {
+          "name": "加麻辣臭豆腐",
+          "price": 60,
+          "category": "火鍋加點"
+        },
+        {
+          "name": "加一份豬肉",
+          "price": 40,
+          "category": "火鍋加點"
+        },
+        {
+          "name": "加一份牛肉",
+          "price": 40,
+          "category": "火鍋加點"
+        },
+        {
+          "name": "加一份鯛魚",
+          "price": 40,
+          "category": "火鍋加點"
+        },
+        {
+          "name": "加一份白蝦",
+          "price": 40,
+          "category": "火鍋加點"
+        },
+        {
+          "name": "加一份小羔羊",
+          "price": 45,
+          "category": "火鍋加點"
+        },
+        {
+          "name": "加溫泉蛋",
+          "price": 25,
+          "category": "拉麵加點"
+        },
+        {
+          "name": "加炙燒肉",
+          "price": 35,
+          "category": "拉麵加點"
+        }
+      ],
+      "source": "https://bennycook.com",
+      "fetchedOn": "2026-12-02",
+      "total": 32
+    }
   }
 ]

@@ -190,6 +190,15 @@
       "pages": [
         "district/hualien-city.html"
       ]
+    },
+    {
+      "id": "bennycook-tucheng",
+      "start": "2026-11-30",
+      "end": "2026-12-14",
+      "pages": [
+        "guide/tucheng-delivery.html",
+        "district/tucheng.html"
+      ]
     }
   ]
 }

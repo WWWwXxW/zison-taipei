@@ -1095,6 +1095,15 @@ a.cta-tel{white-space:nowrap}
 .featured-slot .featured-rail .actions{margin-top:3px;gap:4px}
 .featured-slot .featured-rail .btn-featured-order,.featured-slot .featured-rail .actions .btn-primary{flex:1 1 100%;min-height:28px;height:auto;font-size:11px;padding:4px 6px;line-height:1.2;white-space:nowrap;padding-left:4px;padding-right:4px;letter-spacing:-.01em}
 .featured-slot .featured-rail .actions .btn-ghost{display:none}
+/* 2026-12-03 單卡精選（無滑軌）：手機也顯示電話鈕且號碼不換行；條件兩行，門檻看得到。整塊仍約半個畫面。桌機維持原樣。 */
+@media (max-width:540px){
+.featured-slot.featured-solo .featured-hero .featured-cond{-webkit-line-clamp:2}
+.featured-slot.featured-solo .featured-hero .actions{flex-wrap:wrap}
+.featured-slot.featured-solo .featured-hero .btn-featured-order,
+.featured-slot.featured-solo .featured-hero .actions .btn-primary{flex:1 1 100%;white-space:nowrap}
+.featured-slot.featured-solo .featured-hero .actions .btn-ghost[href^="tel:"]{display:inline-flex;flex:1 1 100%;align-items:center;justify-content:center;white-space:nowrap;min-height:36px;height:36px;padding:0 10px;font-size:14px;font-weight:800}
+}
+
 @media (min-width:700px){
   .featured-slot{padding:14px 16px 16px}
   .featured-note{white-space:normal}
