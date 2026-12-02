@@ -324,6 +324,7 @@ DISTRICT_CANONICAL_TO_GUIDE = {
     "banqiao": "guide/banqiao-delivery.html",
     "daan": "guide/daan-delivery.html",
     "datong": "guide/datong-delivery.html",
+    "nangang": "guide/nangang-delivery.html",
     "neihu": "guide/neihu-delivery.html",
     "sanchong": "guide/sanchong-delivery.html",
     "songshan": "guide/songshan-delivery.html",
