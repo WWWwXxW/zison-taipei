@@ -1089,7 +1089,7 @@ a.cta-tel{white-space:nowrap}
 .featured-slot .featured-rail .badges .badge.district,.featured-slot .featured-rail .badges .badge.city,.featured-slot .featured-rail .featured-dish,.featured-slot .featured-rail .addr,.featured-slot .featured-rail .featured-cond{display:none}
 .featured-slot .featured-rail .badge.featured{font-size:9px;padding:1px 5px}
 .featured-slot .featured-rail .actions{margin-top:3px;gap:4px}
-.featured-slot .featured-rail .btn-featured-order,.featured-slot .featured-rail .actions .btn-primary{flex:1 1 100%;min-height:28px;height:auto;font-size:11px;padding:4px 6px;line-height:1.2}
+.featured-slot .featured-rail .btn-featured-order,.featured-slot .featured-rail .actions .btn-primary{flex:1 1 100%;min-height:28px;height:auto;font-size:11px;padding:4px 6px;line-height:1.2;white-space:nowrap;padding-left:4px;padding-right:4px;letter-spacing:-.01em}
 .featured-slot .featured-rail .actions .btn-ghost{display:none}
 @media (min-width:700px){
   .featured-slot{padding:14px 16px 16px}
