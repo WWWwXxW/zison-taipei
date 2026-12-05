@@ -5298,8 +5298,8 @@
       "烤鴨",
       "中式"
     ],
-    "hours": "北投平日約 11:15–14:00, 15:45–20:00",
-    "evidence": "官方 Oddle。電話取自京城烤鴨 Oddle 官方訂餐頁 JSON-LD telephone，2026-11-07 核對。",
+    "hours": "信義永吉店約 11:15–20:00",
+    "evidence": "官方 Oddle（京城烤鴨-信義永吉店）。地址、電話、營業時間取自 Oddle 官方訂餐頁的信義永吉店門市資料，2026-12-05 核對。",
     "source": "phones on Oddle",
     "chain": false,
     "featured": false,
@@ -5384,11 +5384,14 @@
     },
     "menuSource": "https://pekingrostduck.oddle.me/zh_TW",
     "menuCheckedAt": "2026-10-22",
-    "phone": "0913-256-767",
+    "phone": "0979-032-606",
     "checkedAt": "2026-11-07",
     "deliverySummary": "官方 Oddle 訂餐頁：3 公里 最低消費 $420、運費 $80、滿 $1,700 免運；最遠 11 公里 最低消費 $780、運費 $200、滿 $3,000 免運（輸入地址判定能否送達）",
     "deliverySource": "https://pekingrostduck.oddle.me/zh_TW",
-    "deliveryCheckedAt": "2026-11-09"
+    "deliveryCheckedAt": "2026-11-09",
+    "address": "永吉路193號",
+    "addressSource": "https://pekingrostduck.oddle.me/zh_TW",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b1-4",
@@ -5538,7 +5541,10 @@
     "phone": "02-5181-4999",
     "deliverySummary": "官方 Oddle 訂餐頁：1 公里 最低消費 $500、運費 $90、滿 $3,000 免運；最遠 8 公里 最低消費 $500、運費 $170、滿 $5,800 免運（輸入地址判定能否送達）",
     "deliverySource": "https://daantonio.oddle.me/zh_TW",
-    "deliveryCheckedAt": "2026-11-09"
+    "deliveryCheckedAt": "2026-11-09",
+    "address": "民生東路二段178號",
+    "addressSource": "https://daantonio.oddle.me/zh_TW/stores",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b1-5",
@@ -5724,7 +5730,10 @@
     "menuCheckedAt": "2026-10-22",
     "imageSource": "https://fishsmelllove.oddle.me/zh_TW/stores",
     "imageOriginal": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/20a128.jpg",
-    "imageCheckedAt": "2026-10-29"
+    "imageCheckedAt": "2026-10-29",
+    "address": "八德路三段12巷52弄6號",
+    "addressSource": "https://fishsmelllove.oddle.me/zh_TW/stores",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b1-6",
@@ -5787,7 +5796,10 @@
     "imageCheckedAt": "2026-10-29",
     "deliverySummary": "官方 Oddle 訂餐頁：1 公里 最低消費 $800、運費 $50、滿 $1,500 免運；最遠 20 公里 最低消費 $1,500、運費 $290、滿 $5,000 免運（輸入地址判定能否送達）",
     "deliverySource": "https://chiaohsinyuan.oddle.me/zh_TW",
-    "deliveryCheckedAt": "2026-11-09"
+    "deliveryCheckedAt": "2026-11-09",
+    "address": "南京東路三段22號",
+    "addressSource": "https://chiaohsinyuan.oddle.me/zh_TW/stores",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b1-7",
@@ -5974,7 +5986,10 @@
     "menuCheckedAt": "2026-10-22",
     "deliverySummary": "官方 Oddle 訂餐頁：1 公里 最低消費 $300、運費 $60、滿 $1,000 免運；最遠 10 公里 最低消費 $500、運費 $150、滿 $3,000 免運（輸入地址判定能否送達）",
     "deliverySource": "https://edsdinertaipei.oddle.me/zh_TW",
-    "deliveryCheckedAt": "2026-11-09"
+    "deliveryCheckedAt": "2026-11-09",
+    "address": "樂群二路216號",
+    "addressSource": "https://edsdinertaipei.oddle.me/zh_TW",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b1-8",
@@ -6160,7 +6175,10 @@
     "menuCheckedAt": "2026-10-22",
     "deliverySummary": "官方 Oddle 訂餐頁：3 公里 最低消費 $380、運費 $50、滿 $1,400 免運；最遠 8 公里(2026/11/10起優化) 最低消費 $600、運費 $50、滿 $2,000 免運（輸入地址判定能否送達）",
     "deliverySource": "https://jimspizza.oddle.me/zh_TW",
-    "deliveryCheckedAt": "2026-11-09"
+    "deliveryCheckedAt": "2026-11-09",
+    "address": "新民街19號",
+    "addressSource": "https://jimspizza.oddle.me/zh_TW/stores",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b1-9",
@@ -6349,7 +6367,10 @@
     "imageCheckedAt": "2026-10-29",
     "deliverySummary": "官方 Oddle 訂餐頁：1 公里 最低消費 $8,000、運費 $100、滿 $10,000 免運；最遠 10 公里 最低消費 $10,000、運費 $150、滿 $15,000 免運（輸入地址判定能否送達）",
     "deliverySource": "https://seafoodtaipei.oddle.me/zh_TW",
-    "deliveryCheckedAt": "2026-11-09"
+    "deliveryCheckedAt": "2026-11-09",
+    "address": "華西街31-1號",
+    "addressSource": "https://seafoodtaipei.oddle.me/en_TW/stores",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b1-10",
@@ -6419,7 +6440,10 @@
     "menuCheckedAt": "2026-10-22",
     "imageSource": "https://sinsuanshabu.oddle.me/zh_TW/stores",
     "imageOriginal": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/4bb9a4.jpg",
-    "imageCheckedAt": "2026-10-29"
+    "imageCheckedAt": "2026-10-29",
+    "address": "敦化南路二段170號",
+    "addressSource": "https://sinsuanshabu.oddle.me/zh_TW/stores",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b1-11",
@@ -6783,7 +6807,10 @@
     "imageKind": "brand",
     "deliverySummary": "官方 Oddle 訂餐頁：1 公里 最低消費 $500、運費 $100、滿 $5,000 免運；最遠 7 公里 最低消費 $800、運費 $250（輸入地址判定能否送達）",
     "deliverySource": "https://shinyehtw2.oddle.me/zh_TW",
-    "deliveryCheckedAt": "2026-11-09"
+    "deliveryCheckedAt": "2026-11-09",
+    "address": "忠孝東路四段112號2樓",
+    "addressSource": "https://shinyehtw2.oddle.me/zh_TW/stores",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b1-13",
@@ -6969,7 +6996,10 @@
     "menuCheckedAt": "2026-10-22",
     "deliverySummary": "官方 Oddle 訂餐頁：1 公里 最低消費 $500、運費 $60、滿 $3,000 免運；最遠 7 公里 最低消費 $800、運費 $100（輸入地址判定能否送達）",
     "deliverySource": "https://shinyehtw1.oddle.me/zh_TW",
-    "deliveryCheckedAt": "2026-11-09"
+    "deliveryCheckedAt": "2026-11-09",
+    "address": "雙城街34-1號",
+    "addressSource": "https://shinyehtw1.oddle.me/zh_TW",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b1-14",
@@ -7156,7 +7186,10 @@
     "menuCheckedAt": "2026-10-22",
     "deliverySummary": "官方 Oddle 訂餐頁：1 公里 最低消費 $500、運費 $30、滿 $1,500 免運；最遠 10 公里 最低消費 $1,000、運費 $60、滿 $2,000 免運（輸入地址判定能否送達）",
     "deliverySource": "https://kopitiamdaan.oddle.me/zh_TW",
-    "deliveryCheckedAt": "2026-11-09"
+    "deliveryCheckedAt": "2026-11-09",
+    "address": "復興南路二段385號",
+    "addressSource": "https://kopitiamdaan.oddle.me/zh_TW/stores",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b1-15",
@@ -7343,7 +7376,10 @@
     "deliverySummary": "官方 Oddle 訂餐頁：1 公里 最低消費 $500、運費 $70、滿 $4,500 免運；最遠 15 公里 最低消費 $500、運費 $330、滿 $4,500 免運（輸入地址判定能否送達）",
     "deliverySource": "https://royal-taipei.oddle.me/zh_TW",
     "deliveryCheckedAt": "2026-11-09",
-    "freeDeliveryThreshold": 4500.0
+    "freeDeliveryThreshold": 4500.0,
+    "address": "中山北路二段37之1號",
+    "addressSource": "https://royal-taipei.oddle.me/zh_TW",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b1-21",
@@ -8804,10 +8840,10 @@
     "featured": false,
     "origin": "scout",
     "confidence": "high",
-    "hours": "八德約12:00–14:00 / 17:30–21:00",
+    "hours": "春大直店約 11:30–14:00 / 17:30–21:00",
     "orderUrl": "https://manjedad.oddle.me/zh_TW/stores",
-    "phone": "02-7728-6588",
-    "evidence": "渠道：Oddle",
+    "phone": "02-7755-7065",
+    "evidence": "渠道：Oddle（瞞著爹 春大直店）。地址、電話、營業時間取自 Oddle 官方訂餐頁的春大直店門市資料，2026-12-05 核對。",
     "deliveryMinType": null,
     "deliveryMinValue": null,
     "deliveryMinLabel": null,
@@ -8933,7 +8969,10 @@
     "menuCheckedAt": "2026-10-22",
     "imageSource": "https://manjedad.oddle.me/zh_TW/stores",
     "imageOriginal": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/97b8fb.jpg",
-    "imageCheckedAt": "2026-10-29"
+    "imageCheckedAt": "2026-10-29",
+    "address": "樂群三路303號1樓",
+    "addressSource": "https://manjedad.oddle.me/zh_TW/stores",
+    "addressCheckedAt": "2026-12-05"
   },
   {
     "id": "scout-b2-42",
@@ -9327,7 +9366,7 @@
     "hours": "復興約12:00–21:30",
     "orderUrl": "https://japolikingsknow.oddle.me/en_TW/stores",
     "address": "忠孝東四段49巷2號B1",
-    "evidence": "渠道：Oddle。電話取自Japoli Oddle 官方訂餐頁 JSON-LD telephone，2026-11-07 核對。",
+    "evidence": "渠道：Oddle。電話取自Japoli Oddle 官方訂餐頁門市電話，2026-11-07 核對。",
     "deliveryMinType": "amount",
     "deliveryMinValue": 240,
     "deliveryMinLabel": "滿 $240 外送",
@@ -9704,7 +9743,7 @@
     "hours": "南京外送二–五午／一–五晚",
     "orderUrl": "https://toastcurry1.oddle.me/en_TW/stores",
     "address": "長春路318號等",
-    "evidence": "渠道：Oddle。電話取自三個傻瓜 Oddle 官方訂餐頁 JSON-LD telephone，2026-11-07 核對。",
+    "evidence": "渠道：Oddle。電話取自三個傻瓜 Oddle 官方訂餐頁門市電話，2026-11-07 核對。",
     "deliveryMinType": null,
     "deliveryMinValue": null,
     "deliveryMinLabel": null,
