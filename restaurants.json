@@ -672027,5 +672027,1150 @@
         }
       ]
     }
+  },
+  {
+    "id": "napoli-minan-xz",
+    "source": "https://www.0800076666.com.tw/Stores/StoresLocation；https://www.0800076666.com.tw/onlineNew/Home/Order1；Checked: 2026-12-06",
+    "checkedAt": "2026-12-06",
+    "chain": true,
+    "featured": false,
+    "origin": "napoli-daily-20261206",
+    "confidence": "high",
+    "orderUrl": "https://www.0800076666.com.tw/onlineNew/Home/Order1",
+    "deliverySource": "https://www.0800076666.com.tw/onlineNew/Home/Order1",
+    "deliveryCheckedAt": "2026-12-06",
+    "menuSource": "https://www.0800076666.com.tw/Menu/MenuPizza；https://www.0800076666.com.tw/Menu/MenuChicken",
+    "menuCheckedAt": "2026-12-06",
+    "city": "新北市",
+    "district": "新莊區",
+    "deliverAreas": [
+      "新北市新莊區"
+    ],
+    "slug": "拿坡里披薩-民安店",
+    "name": "拿坡里披薩 民安店",
+    "address": "民安西路64號",
+    "cuisine": "披薩",
+    "cuisineTags": [
+      "披薩"
+    ],
+    "phone": "02-2208-0606",
+    "officialUrl": "https://www.0800076666.com.tw/Stores/StoresLocation",
+    "range": "限區外送（官方訂餐頁依送達地址分配門市）",
+    "evidence": "拿坡里官方門市查詢列出民安店（新北市新莊區民安西路64號，電話 02-2208-0606，營業 11:00–21:00）。官方線上訂餐頁可選「外送」，寫明「外送服務為限區服務」（只有西湖門市不外送）、「結帳金額未滿$439元，會另加收80元外送服務費」、線上最晚 20:30 下單外送。官方也寫明「由於門市外送人力有限，目前有與外送平台配合協助送餐服務」：在官網或打電話訂，部分訂單會由外送平台人員送到。",
+    "deliveryMinType": "other",
+    "deliveryMinValue": null,
+    "deliveryMinLabel": "不限金額",
+    "deliverySummary": "官方訂餐頁：限區外送；未滿 $439 加收外送服務費 $80；線上最晚 20:30 下單外送（部分訂單由外送平台人員送達）",
+    "hours": "每天 11:00–21:00（線上外送最晚 20:30 下單）",
+    "menu": {
+      "items": [
+        {
+          "name": "夏威夷披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "夏威夷披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "蔬菜披薩 (奶素)（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "蔬菜披薩 (奶素)（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "波隆那臘腸披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "波隆那臘腸披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "總匯披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "總匯披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "洋食黃金脆雞披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "洋食黃金脆雞披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "西西里燻雞披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "西西里燻雞披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "老干媽風味雞肉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "老干媽風味雞肉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "墨西哥嗆辣披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "墨西哥嗆辣披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "地中海漁夫披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "地中海漁夫披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "日式燒肉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "日式燒肉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "炭火肉食披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "炭火肉食披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "蘋果肉桂披薩(奶素)（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "蘋果肉桂披薩(奶素)（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "義式海陸豪華披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "義式海陸豪華披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "海鮮披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "海鮮披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "龍蝦沙拉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "龍蝦沙拉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "法式白醬海鮮披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "法式白醬海鮮披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "咔滋雞腿桶(辣) 6塊（外送價）",
+          "price": 420,
+          "category": "雞料理"
+        },
+        {
+          "name": "咔滋雞腿桶(辣) 9塊（外送價）",
+          "price": 630,
+          "category": "雞料理"
+        },
+        {
+          "name": "普羅旺斯烤雞 6塊（外送價）",
+          "price": 390,
+          "category": "雞料理"
+        },
+        {
+          "name": "普羅旺斯烤雞 9塊（外送價）",
+          "price": 585,
+          "category": "雞料理"
+        },
+        {
+          "name": "義式炸雞超值桶 6塊（外送價）",
+          "price": 390,
+          "category": "雞料理"
+        },
+        {
+          "name": "義式炸雞超值桶 9塊（外送價）",
+          "price": 585,
+          "category": "雞料理"
+        }
+      ]
+    }
+  },
+  {
+    "id": "napoli-jingxin-zh",
+    "source": "https://www.0800076666.com.tw/Stores/StoresLocation；https://www.0800076666.com.tw/onlineNew/Home/Order1；Checked: 2026-12-06",
+    "checkedAt": "2026-12-06",
+    "chain": true,
+    "featured": false,
+    "origin": "napoli-daily-20261206",
+    "confidence": "high",
+    "orderUrl": "https://www.0800076666.com.tw/onlineNew/Home/Order1",
+    "deliverySource": "https://www.0800076666.com.tw/onlineNew/Home/Order1",
+    "deliveryCheckedAt": "2026-12-06",
+    "menuSource": "https://www.0800076666.com.tw/Menu/MenuPizza；https://www.0800076666.com.tw/Menu/MenuChicken",
+    "menuCheckedAt": "2026-12-06",
+    "city": "新北市",
+    "district": "中和區",
+    "deliverAreas": [
+      "新北市中和區"
+    ],
+    "slug": "拿坡里披薩-景新店",
+    "name": "拿坡里披薩 景新店",
+    "address": "安樂路8-1號",
+    "cuisine": "披薩",
+    "cuisineTags": [
+      "披薩"
+    ],
+    "phone": "02-8668-6277",
+    "officialUrl": "https://www.0800076666.com.tw/Stores/StoresLocation",
+    "range": "限區外送（官方訂餐頁依送達地址分配門市）",
+    "evidence": "拿坡里官方門市查詢列出景新店（新北市中和區安樂路8-1號，電話 02-8668-6277，營業 11:00–21:00）。官方線上訂餐頁可選「外送」，寫明「外送服務為限區服務」（只有西湖門市不外送）、「結帳金額未滿$439元，會另加收80元外送服務費」、線上最晚 20:30 下單外送。官方也寫明「由於門市外送人力有限，目前有與外送平台配合協助送餐服務」：在官網或打電話訂，部分訂單會由外送平台人員送到。",
+    "deliveryMinType": "other",
+    "deliveryMinValue": null,
+    "deliveryMinLabel": "不限金額",
+    "deliverySummary": "官方訂餐頁：限區外送；未滿 $439 加收外送服務費 $80；線上最晚 20:30 下單外送（部分訂單由外送平台人員送達）",
+    "hours": "每天 11:00–21:00（線上外送最晚 20:30 下單）",
+    "menu": {
+      "items": [
+        {
+          "name": "夏威夷披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "夏威夷披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "蔬菜披薩 (奶素)（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "蔬菜披薩 (奶素)（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "波隆那臘腸披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "波隆那臘腸披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "總匯披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "總匯披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "洋食黃金脆雞披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "洋食黃金脆雞披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "西西里燻雞披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "西西里燻雞披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "老干媽風味雞肉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "老干媽風味雞肉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "墨西哥嗆辣披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "墨西哥嗆辣披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "地中海漁夫披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "地中海漁夫披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "日式燒肉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "日式燒肉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "炭火肉食披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "炭火肉食披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "蘋果肉桂披薩(奶素)（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "蘋果肉桂披薩(奶素)（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "義式海陸豪華披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "義式海陸豪華披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "海鮮披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "海鮮披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "龍蝦沙拉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "龍蝦沙拉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "法式白醬海鮮披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "法式白醬海鮮披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "咔滋雞腿桶(辣) 6塊（外送價）",
+          "price": 420,
+          "category": "雞料理"
+        },
+        {
+          "name": "咔滋雞腿桶(辣) 9塊（外送價）",
+          "price": 630,
+          "category": "雞料理"
+        },
+        {
+          "name": "普羅旺斯烤雞 6塊（外送價）",
+          "price": 390,
+          "category": "雞料理"
+        },
+        {
+          "name": "普羅旺斯烤雞 9塊（外送價）",
+          "price": 585,
+          "category": "雞料理"
+        },
+        {
+          "name": "義式炸雞超值桶 6塊（外送價）",
+          "price": 390,
+          "category": "雞料理"
+        },
+        {
+          "name": "義式炸雞超值桶 9塊（外送價）",
+          "price": 585,
+          "category": "雞料理"
+        }
+      ]
+    }
+  },
+  {
+    "id": "napoli-sanchong-sc",
+    "source": "https://www.0800076666.com.tw/Stores/StoresLocation；https://www.0800076666.com.tw/onlineNew/Home/Order1；Checked: 2026-12-06",
+    "checkedAt": "2026-12-06",
+    "chain": true,
+    "featured": false,
+    "origin": "napoli-daily-20261206",
+    "confidence": "high",
+    "orderUrl": "https://www.0800076666.com.tw/onlineNew/Home/Order1",
+    "deliverySource": "https://www.0800076666.com.tw/onlineNew/Home/Order1",
+    "deliveryCheckedAt": "2026-12-06",
+    "menuSource": "https://www.0800076666.com.tw/Menu/MenuPizza；https://www.0800076666.com.tw/Menu/MenuChicken",
+    "menuCheckedAt": "2026-12-06",
+    "city": "新北市",
+    "district": "三重區",
+    "deliverAreas": [
+      "新北市三重區"
+    ],
+    "slug": "拿坡里披薩-三重店",
+    "name": "拿坡里披薩 三重店",
+    "address": "正義北路295號",
+    "cuisine": "披薩",
+    "cuisineTags": [
+      "披薩"
+    ],
+    "phone": "02-2981-1433",
+    "officialUrl": "https://www.0800076666.com.tw/Stores/StoresLocation",
+    "range": "限區外送（官方訂餐頁依送達地址分配門市）",
+    "evidence": "拿坡里官方門市查詢列出三重店（新北市三重區正義北路295號，電話 02-2981-1433，營業 11:00–21:00）。官方線上訂餐頁可選「外送」，寫明「外送服務為限區服務」（只有西湖門市不外送）、「結帳金額未滿$439元，會另加收80元外送服務費」、線上最晚 20:30 下單外送。官方也寫明「由於門市外送人力有限，目前有與外送平台配合協助送餐服務」：在官網或打電話訂，部分訂單會由外送平台人員送到。",
+    "deliveryMinType": "other",
+    "deliveryMinValue": null,
+    "deliveryMinLabel": "不限金額",
+    "deliverySummary": "官方訂餐頁：限區外送；未滿 $439 加收外送服務費 $80；線上最晚 20:30 下單外送（部分訂單由外送平台人員送達）",
+    "hours": "每天 11:00–21:00（線上外送最晚 20:30 下單）",
+    "menu": {
+      "items": [
+        {
+          "name": "夏威夷披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "夏威夷披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "蔬菜披薩 (奶素)（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "蔬菜披薩 (奶素)（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "波隆那臘腸披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "波隆那臘腸披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "總匯披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "總匯披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "洋食黃金脆雞披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "洋食黃金脆雞披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "西西里燻雞披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "西西里燻雞披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "老干媽風味雞肉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "老干媽風味雞肉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "墨西哥嗆辣披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "墨西哥嗆辣披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "地中海漁夫披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "地中海漁夫披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "日式燒肉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "日式燒肉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "炭火肉食披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "炭火肉食披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "蘋果肉桂披薩(奶素)（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "蘋果肉桂披薩(奶素)（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "義式海陸豪華披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "義式海陸豪華披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "海鮮披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "海鮮披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "龍蝦沙拉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "龍蝦沙拉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "法式白醬海鮮披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "法式白醬海鮮披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "咔滋雞腿桶(辣) 6塊（外送價）",
+          "price": 420,
+          "category": "雞料理"
+        },
+        {
+          "name": "咔滋雞腿桶(辣) 9塊（外送價）",
+          "price": 630,
+          "category": "雞料理"
+        },
+        {
+          "name": "普羅旺斯烤雞 6塊（外送價）",
+          "price": 390,
+          "category": "雞料理"
+        },
+        {
+          "name": "普羅旺斯烤雞 9塊（外送價）",
+          "price": 585,
+          "category": "雞料理"
+        },
+        {
+          "name": "義式炸雞超值桶 6塊（外送價）",
+          "price": 390,
+          "category": "雞料理"
+        },
+        {
+          "name": "義式炸雞超值桶 9塊（外送價）",
+          "price": 585,
+          "category": "雞料理"
+        }
+      ]
+    }
+  },
+  {
+    "id": "napoli-luzhou-lz",
+    "source": "https://www.0800076666.com.tw/Stores/StoresLocation；https://www.0800076666.com.tw/onlineNew/Home/Order1；Checked: 2026-12-06",
+    "checkedAt": "2026-12-06",
+    "chain": true,
+    "featured": false,
+    "origin": "napoli-daily-20261206",
+    "confidence": "high",
+    "orderUrl": "https://www.0800076666.com.tw/onlineNew/Home/Order1",
+    "deliverySource": "https://www.0800076666.com.tw/onlineNew/Home/Order1",
+    "deliveryCheckedAt": "2026-12-06",
+    "menuSource": "https://www.0800076666.com.tw/Menu/MenuPizza；https://www.0800076666.com.tw/Menu/MenuChicken",
+    "menuCheckedAt": "2026-12-06",
+    "city": "新北市",
+    "district": "蘆洲區",
+    "deliverAreas": [
+      "新北市蘆洲區"
+    ],
+    "slug": "拿坡里披薩-蘆洲店",
+    "name": "拿坡里披薩 蘆洲店",
+    "address": "中山二路12號",
+    "cuisine": "披薩",
+    "cuisineTags": [
+      "披薩"
+    ],
+    "phone": "02-8282-1412",
+    "officialUrl": "https://www.0800076666.com.tw/Stores/StoresLocation",
+    "range": "限區外送（官方訂餐頁依送達地址分配門市）",
+    "evidence": "拿坡里官方門市查詢列出蘆洲店（新北市蘆洲區中山二路12號，電話 02-8282-1412，營業 11:00–21:00）。官方線上訂餐頁可選「外送」，寫明「外送服務為限區服務」（只有西湖門市不外送）、「結帳金額未滿$439元，會另加收80元外送服務費」、線上最晚 20:30 下單外送。官方也寫明「由於門市外送人力有限，目前有與外送平台配合協助送餐服務」：在官網或打電話訂，部分訂單會由外送平台人員送到。",
+    "deliveryMinType": "other",
+    "deliveryMinValue": null,
+    "deliveryMinLabel": "不限金額",
+    "deliverySummary": "官方訂餐頁：限區外送；未滿 $439 加收外送服務費 $80；線上最晚 20:30 下單外送（部分訂單由外送平台人員送達）",
+    "hours": "每天 11:00–21:00（線上外送最晚 20:30 下單）",
+    "menu": {
+      "items": [
+        {
+          "name": "夏威夷披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "夏威夷披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "蔬菜披薩 (奶素)（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "蔬菜披薩 (奶素)（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "波隆那臘腸披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "波隆那臘腸披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "總匯披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "總匯披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "洋食黃金脆雞披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "洋食黃金脆雞披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "西西里燻雞披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "西西里燻雞披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "老干媽風味雞肉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "老干媽風味雞肉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "墨西哥嗆辣披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "墨西哥嗆辣披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "地中海漁夫披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "地中海漁夫披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "日式燒肉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "日式燒肉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "炭火肉食披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "炭火肉食披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "蘋果肉桂披薩(奶素)（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "蘋果肉桂披薩(奶素)（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "義式海陸豪華披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "義式海陸豪華披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "海鮮披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "海鮮披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "龍蝦沙拉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "龍蝦沙拉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "法式白醬海鮮披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "法式白醬海鮮披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "咔滋雞腿桶(辣) 6塊（外送價）",
+          "price": 420,
+          "category": "雞料理"
+        },
+        {
+          "name": "咔滋雞腿桶(辣) 9塊（外送價）",
+          "price": 630,
+          "category": "雞料理"
+        },
+        {
+          "name": "普羅旺斯烤雞 6塊（外送價）",
+          "price": 390,
+          "category": "雞料理"
+        },
+        {
+          "name": "普羅旺斯烤雞 9塊（外送價）",
+          "price": 585,
+          "category": "雞料理"
+        },
+        {
+          "name": "義式炸雞超值桶 6塊（外送價）",
+          "price": 390,
+          "category": "雞料理"
+        },
+        {
+          "name": "義式炸雞超值桶 9塊（外送價）",
+          "price": 585,
+          "category": "雞料理"
+        }
+      ]
+    }
+  },
+  {
+    "id": "napoli-tucheng-tc",
+    "source": "https://www.0800076666.com.tw/Stores/StoresLocation；https://www.0800076666.com.tw/onlineNew/Home/Order1；Checked: 2026-12-06",
+    "checkedAt": "2026-12-06",
+    "chain": true,
+    "featured": false,
+    "origin": "napoli-daily-20261206",
+    "confidence": "high",
+    "orderUrl": "https://www.0800076666.com.tw/onlineNew/Home/Order1",
+    "deliverySource": "https://www.0800076666.com.tw/onlineNew/Home/Order1",
+    "deliveryCheckedAt": "2026-12-06",
+    "menuSource": "https://www.0800076666.com.tw/Menu/MenuPizza；https://www.0800076666.com.tw/Menu/MenuChicken",
+    "menuCheckedAt": "2026-12-06",
+    "city": "新北市",
+    "district": "土城區",
+    "deliverAreas": [
+      "新北市土城區"
+    ],
+    "slug": "拿坡里披薩-土城店",
+    "name": "拿坡里披薩 土城店",
+    "address": "中正路38號",
+    "cuisine": "披薩",
+    "cuisineTags": [
+      "披薩"
+    ],
+    "phone": "02-2263-9655",
+    "officialUrl": "https://www.0800076666.com.tw/Stores/StoresLocation",
+    "range": "限區外送（官方訂餐頁依送達地址分配門市）",
+    "evidence": "拿坡里官方門市查詢列出土城店（新北市土城區中正路38號，電話 02-2263-9655，營業 11:00–21:00）。官方線上訂餐頁可選「外送」，寫明「外送服務為限區服務」（只有西湖門市不外送）、「結帳金額未滿$439元，會另加收80元外送服務費」、線上最晚 20:30 下單外送。官方也寫明「由於門市外送人力有限，目前有與外送平台配合協助送餐服務」：在官網或打電話訂，部分訂單會由外送平台人員送到。",
+    "deliveryMinType": "other",
+    "deliveryMinValue": null,
+    "deliveryMinLabel": "不限金額",
+    "deliverySummary": "官方訂餐頁：限區外送；未滿 $439 加收外送服務費 $80；線上最晚 20:30 下單外送（部分訂單由外送平台人員送達）",
+    "hours": "每天 11:00–21:00（線上外送最晚 20:30 下單）",
+    "menu": {
+      "items": [
+        {
+          "name": "夏威夷披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "夏威夷披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "蔬菜披薩 (奶素)（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "蔬菜披薩 (奶素)（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "波隆那臘腸披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "波隆那臘腸披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "總匯披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "總匯披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "洋食黃金脆雞披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "洋食黃金脆雞披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "西西里燻雞披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "西西里燻雞披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "老干媽風味雞肉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "老干媽風味雞肉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "墨西哥嗆辣披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "墨西哥嗆辣披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "地中海漁夫披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "地中海漁夫披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "日式燒肉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "日式燒肉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "炭火肉食披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "炭火肉食披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "蘋果肉桂披薩(奶素)（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "蘋果肉桂披薩(奶素)（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "義式海陸豪華披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "義式海陸豪華披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "海鮮披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "海鮮披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "龍蝦沙拉披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "龍蝦沙拉披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "法式白醬海鮮披薩（大）",
+          "price": 390,
+          "category": "披薩"
+        },
+        {
+          "name": "法式白醬海鮮披薩（小）",
+          "price": 290,
+          "category": "披薩"
+        },
+        {
+          "name": "咔滋雞腿桶(辣) 6塊（外送價）",
+          "price": 420,
+          "category": "雞料理"
+        },
+        {
+          "name": "咔滋雞腿桶(辣) 9塊（外送價）",
+          "price": 630,
+          "category": "雞料理"
+        },
+        {
+          "name": "普羅旺斯烤雞 6塊（外送價）",
+          "price": 390,
+          "category": "雞料理"
+        },
+        {
+          "name": "普羅旺斯烤雞 9塊（外送價）",
+          "price": 585,
+          "category": "雞料理"
+        },
+        {
+          "name": "義式炸雞超值桶 6塊（外送價）",
+          "price": 390,
+          "category": "雞料理"
+        },
+        {
+          "name": "義式炸雞超值桶 9塊（外送價）",
+          "price": 585,
+          "category": "雞料理"
+        }
+      ]
+    }
   }
 ]
