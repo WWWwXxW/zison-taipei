@@ -593,7 +593,8 @@ def cuisine_page(slug: str, label: str, items: list[dict], all_cuisine_counts: l
             continue
         nav_items.append(f'        <li><a href="{oslug}.html">{escape_html(olabel)}</a>（{oc}）</li>')
     nav = "\n".join(nav_items)
-    desc = f"整理台北可經官方通道外送／宅配的{label}店家，目前 {n} 家。自送目錄，不經外送平台。"
+    area = "台北" if items and all(r.get("city") == "台北市" for r in items) else "全台"  # 2026-12-09: most cuisine lists span many cities
+    desc = f"整理{area}可經官方通道外送／宅配的{label}店家，目前 {n} 家。自送目錄，不經外送平台。"
     filt = quote(label)
     return f"""<!DOCTYPE html>
 <html lang="zh-Hant">
@@ -604,7 +605,7 @@ def cuisine_page(slug: str, label: str, items: list[dict], all_cuisine_counts: l
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="{escape_html(desc)}" />
   <link rel="canonical" href="{BASE}/cuisine/{slug}.html" />
-  <title>台北{escape_html(label)}自送餐廳｜官方外送目錄｜自送</title>
+  <title>{area}{escape_html(label)}自送餐廳｜官方外送目錄｜自送</title>
   <link rel="stylesheet" href="../style.css" />
 </head>
 <body>
@@ -624,7 +625,7 @@ def cuisine_page(slug: str, label: str, items: list[dict], all_cuisine_counts: l
 
   <main class="wrap">
     <article class="prose district-intro">
-      <h1>台北{escape_html(label)}自送餐廳</h1>
+      <h1>{area}{escape_html(label)}自送餐廳</h1>
       <p>以下為目錄中標示與<strong>{escape_html(label)}</strong>相關、且可經餐廳官網／LINE／電話直接外送或宅配的店家（目前 {n} 家）。本站不代訂、不收款。</p>
       <p class="district-actions">
         <a class="btn btn-primary" href="../index.html?cuisine={filt}">在目錄篩選</a>
