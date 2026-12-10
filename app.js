@@ -841,6 +841,7 @@
   /** Shops removed on 2026-10-22 (no verifiable source, or closed) -> their district listing. */
   var HIDDEN_SHOPS = {
     /* 2026-12-10 pre-order-only (需前一天預訂) / courier-only — not same-day */
+    'nt-scout-lead-371': 'district/xindian.html',
     'cg-39': 'guide/datong-delivery.html',
     'cg-64': 'district/xinyi.html',
     'dbd-232273': 'guide/daan-delivery.html',
