@@ -75,6 +75,10 @@
   </footer>
 
   <script src="data.js?v=20261113-royalbbq"></script>
+  <script>
+    // 2026-12-10: old detail.html?id=<id> links go straight to the static shop page /shop/<id>.html (only ids that are live in data.js; unknown or delisted ids keep the old behaviour below)
+    (function(){var m=location.search.match(/[?&]id=([A-Za-z0-9_-]+)(?:&|$)/);if(!m||!window.RESTAURANTS)return;var id=m[1],L=window.RESTAURANTS;for(var i=0;i<L.length;i++){if(L[i]&&L[i].id===id){location.replace('/shop/'+id+'.html'+location.hash);return;}}})();
+  </script>
   <script src="menus.js?v=20261023-branches"></script>
   <script src="app.js?v=20261123-calllabel"></script>
   <script src="track.js?v=20261105-dedupe" defer></script>
