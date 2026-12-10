@@ -1124,3 +1124,20 @@ a.cta-tel{white-space:nowrap}
   .featured-slot .featured-rail .btn-featured-order,.featured-slot .featured-rail .actions .btn-primary{min-height:36px;height:auto;font-size:13px}
 }
 
+
+/* 2026-12-10 growth #2: 「同區也能直接跟店家訂」 block at the bottom of shop pages (text-only, no photos, no buttons) */
+.detail-related{margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--line)}
+.detail-card .detail-related h2.rel-title{font-size:19px;line-height:1.5;margin:0 0 6px;color:var(--ink)}
+.detail-related .rel-note{margin:0 0 10px;font-size:14px;line-height:1.7;color:var(--muted)}
+.detail-related .rel-list{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--card)}
+.detail-related .rel-list li+li{border-top:1px solid var(--line)}
+.detail-related a.rel-link{position:relative;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;min-height:48px;padding:11px 34px 11px 14px;color:var(--ink);text-decoration:none}
+.detail-related a.rel-link:hover{background:#fbf3e6}
+.detail-related a.rel-link:focus-visible{outline:none;box-shadow:var(--focus)}
+.detail-related .rel-name{font-size:16px;font-weight:700;line-height:1.5;color:var(--accent-dark)}
+.detail-related .rel-cuisine{font-size:13px;line-height:1.5;color:var(--muted)}
+.detail-related .rel-cond{font-size:13px;line-height:1.5;color:#70400b;background:#ffe1a0;border-radius:5px;padding:1px 6px}
+.detail-related .rel-arrow{position:absolute;right:14px;top:50%;transform:translateY(-50%);font-size:22px;line-height:1;color:var(--muted)}
+.detail-related .rel-foot{display:flex;flex-wrap:wrap;gap:4px 18px;margin:10px 0 0;font-size:15px;line-height:1.6}
+.detail-related .rel-foot a{display:inline-flex;align-items:center;min-height:44px;color:var(--accent-dark);text-decoration:underline;text-underline-offset:3px}
+@media(max-width:540px){.detail-related{margin-top:24px;padding-top:18px}.detail-card .detail-related h2.rel-title{font-size:18px}}
