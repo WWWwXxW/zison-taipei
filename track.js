@@ -190,6 +190,12 @@
         return;
       }
     }
+    // 2026-12-10 growth #2: links in the 「同區也能直接跟店家訂」 block. pos- events only
+    // (not part of the order/tel click-rate sum).
+    var rel = t.closest('a[data-rel]');
+    if (rel && rel.closest('.detail-related')) {
+      track(rel.getAttribute('data-rel') === 'shop' ? 'pos-rel-shop' : 'pos-rel-list', page());
+    }
     var b = t.closest('[data-report-open],[data-report-shop]');
     if (b) {
       if (b.hasAttribute('data-report-shop')) track('report-open-shop', b.getAttribute('data-report-shop'));
