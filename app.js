@@ -840,6 +840,13 @@
 
   /** Shops removed on 2026-10-22 (no verifiable source, or closed) -> their district listing. */
   var HIDDEN_SHOPS = {
+    /* 2026-12-11 pre-order-only (需前一天預訂) / courier-only — not same-day */
+    'dbd-424168': 'guide/songshan-delivery.html',
+    'kh-scout-lead-103': 'district/xiaogang.html',
+    'kh-scout-lead-104': 'district/sanmin.html',
+    'kh-scout-lead-26': 'district/gushan.html',
+    'kh-scout-lead-98': 'district/sanmin.html',
+    'tc-scout-lead-29': 'district/xitun.html',
     /* 2026-12-10 pre-order-only (需前一天預訂) / courier-only — not same-day */
     'nt-scout-lead-371': 'district/xindian.html',
     'cg-39': 'guide/datong-delivery.html',
