@@ -86028,199 +86028,6 @@
     "deliverySummary": "滿 $400 外送"
   },
   {
-    "id": "nt-scout-lead-211",
-    "slug": "英倫小廚",
-    "name": "英倫小廚",
-    "district": "新莊區",
-    "cuisine": "炒飯／炒泡麵／小吃",
-    "cuisineTags": [
-      "炒飯",
-      "炒泡麵",
-      "小吃"
-    ],
-    "chain": false,
-    "featured": false,
-    "origin": "scout",
-    "confidence": "high",
-    "checkedAt": "2026-09-22",
-    "deliveryMinType": "amount",
-    "deliveryMinValue": 600,
-    "deliveryMinLabel": "滿 $600",
-    "freeDeliveryThreshold": null,
-    "deliveryFee": null,
-    "evidence": "訂便當網店家介紹：600元可外送；需提前一天預約外送；當天 10:00 前預訂；接受 LINE 截圖",
-    "source": "dinbendon shop=582823",
-    "orderUrl": "https://www.dinbendon.net/do/idine?shop=582823",
-    "phone": "0909-224-055",
-    "address": "新莊區建國一路39號",
-    "city": "新北市",
-    "imageUrl": "https://zisong.tw/assets/shops/nt-scout-lead-211.webp",
-    "imageSource": "https://www.facebook.com/nakedchef.soulkitchen/photos/-%E6%96%B0%E8%8E%8A-%E5%A4%96%E5%B8%B6%E5%A4%96%E9%80%81-%E7%BE%8E%E9%A3%9F%E5%B0%88%E8%B3%A3%E5%BA%97-%E6%96%B0%E5%8C%97-httpslineerviuiyx%E8%A8%82%E9%A4%90%E5%AE%98%E6%96%B9%E5%B8%B3%E8%99%9F-%E5%A4%96-%E9%80%81-%E8%B3%87-%E8%A8%8A-%E6%96%BC-%E6%96%87-%E5%85%A7-%E9%97%9C%E6%96%BC%E7%96%AB%E6%83%85%E9%96%93%E5%A4%96%E9%80%81-%E7%9B%B8%E9%97%9C-%E8%B7%9D%E9%9B%A2%EF%BC%91-%E5%85%AC%E9%87%8C%E5%B7%A6%E5%8F%B3%E6%BB%BF-%E2%9D%B6%E2%93%BF%E2%93%BF/2564864590488407/",
-    "imageOriginal": "https://scontent-sea5-1.xx.fbcdn.net/v/t1.6435-9/201998391_2564864593821740_2431752887247379901_n.jpg?stp=dst-jpg_tt6&cstp=mx1052x791&ctp=p240x240&_nc_cat=101&ccb=1-7&_nc_sid=77f5bd&_nc_ohc=ZMDxUENP5VoQ7kNvwHp2Tzj&_nc_oc=AdqCZJx_I86oMHIas5gvI2C501W5f-vyTmDQwrfOC4wn57SOebVG0wJv1N46RvZtuMFdNuPjzkNHYJyo_qLbFPXb&_nc_zt=23&_nc_ht=scontent-sea5-1.xx&_nc_gid=OP9goT5mqgrnZ7UVZnsLZQ&_nc_ss=7b20f&oh=00_AQNL7bDhJNnIr2vlIBCKb9mV5tI-X5b53skrUbO4BejDkA&oe=6B000E4B",
-    "imageCheckedAt": "2026-10-21",
-    "menu": {
-      "items": [
-        {
-          "name": "青菜湯",
-          "price": 40,
-          "category": "湯品"
-        },
-        {
-          "name": "蛋花湯",
-          "price": 40,
-          "category": "湯品"
-        },
-        {
-          "name": "蛋包湯",
-          "price": 40,
-          "category": "湯品"
-        },
-        {
-          "name": "肉絲湯",
-          "price": 50,
-          "category": "湯品"
-        },
-        {
-          "name": "蝦仁羹湯",
-          "price": 60,
-          "category": "湯品"
-        },
-        {
-          "name": "當歸牛肉湯",
-          "price": 80,
-          "category": "湯品"
-        },
-        {
-          "name": "當歸羊肉湯",
-          "price": 80,
-          "category": "湯品"
-        },
-        {
-          "name": "醬燒豬肉飯",
-          "price": 90,
-          "category": "燴飯"
-        },
-        {
-          "name": "醬燒蝦仁飯",
-          "price": 90,
-          "category": "燴飯"
-        },
-        {
-          "name": "蔥爆豬肉飯",
-          "price": 100,
-          "category": "燴飯"
-        },
-        {
-          "name": "綠咖哩豬肉飯",
-          "price": 100,
-          "category": "燴飯"
-        },
-        {
-          "name": "沙茶豬肉燴飯",
-          "price": 100,
-          "category": "燴飯"
-        },
-        {
-          "name": "沙茶蝦仁燴飯",
-          "price": 100,
-          "category": "燴飯"
-        },
-        {
-          "name": "蝦仁滑蛋飯",
-          "price": 100,
-          "category": "燴飯"
-        },
-        {
-          "name": "牛肉滑蛋飯",
-          "price": 100,
-          "category": "燴飯"
-        },
-        {
-          "name": "歐姆蛋咖哩飯",
-          "price": 130,
-          "category": "燴飯"
-        },
-        {
-          "name": "蔥爆牛肉飯",
-          "price": 130,
-          "category": "燴飯"
-        },
-        {
-          "name": "蔥爆羊肉飯",
-          "price": 130,
-          "category": "燴飯"
-        },
-        {
-          "name": "天津飯",
-          "price": 150,
-          "category": "燴飯"
-        },
-        {
-          "name": "綜合海鮮飯",
-          "price": 150,
-          "category": "燴飯"
-        },
-        {
-          "name": "私房炒麵（一般／加大）",
-          "price": "90／120",
-          "category": "炒麵(加大+$30)"
-        },
-        {
-          "name": "醬燒豬肉炒麵（一般／加大）",
-          "price": "90／120",
-          "category": "炒麵(加大+$30)"
-        },
-        {
-          "name": "沙茶豬肉炒麵（一般／加大）",
-          "price": "100／130",
-          "category": "炒麵(加大+$30)"
-        },
-        {
-          "name": "醬燒牛肉炒麵（一般／加大）",
-          "price": "100／130",
-          "category": "炒麵(加大+$30)"
-        },
-        {
-          "name": "醬燒羊肉炒麵（一般／加大）",
-          "price": "100／130",
-          "category": "炒麵(加大+$30)"
-        },
-        {
-          "name": "印尼炒麵（一般／加大）",
-          "price": "100／130",
-          "category": "炒麵(加大+$30)"
-        },
-        {
-          "name": "綠咖哩炒麵（一般／加大）",
-          "price": "100／130",
-          "category": "炒麵(加大+$30)"
-        },
-        {
-          "name": "咖哩炒麵（一般／加大）",
-          "price": "100／130",
-          "category": "炒麵(加大+$30)"
-        },
-        {
-          "name": "蝦仁炒麵（一般／加大）",
-          "price": "100／130",
-          "category": "炒麵(加大+$30)"
-        },
-        {
-          "name": "鮭魚炒麵（一般／加大）",
-          "price": "100／130",
-          "category": "炒麵(加大+$30)"
-        }
-      ],
-      "source": "https://www.dinbendon.net/do/idine?shop=582823",
-      "fetchedOn": "2026-10-22",
-      "total": 81,
-      "sourceUpdated": "2026-05-29"
-    },
-    "menuSource": "https://www.dinbendon.net/do/idine?shop=582823",
-    "menuCheckedAt": "2026-10-22",
-    "deliverySummary": "10:00 前訂、滿 $600 外送"
-  },
-  {
     "id": "nt-scout-lead-212",
     "slug": "食在幸福新莊民本店",
     "name": "食在幸福 新莊民本店",
@@ -90820,195 +90627,6 @@
     "address": "新莊區復興路一段222號",
     "city": "新北市",
     "deliverySummary": "需前一天預訂、滿 $400 外送"
-  },
-  {
-    "id": "nt-scout-lead-246",
-    "slug": "珍珍小館",
-    "name": "珍珍小館",
-    "district": "新莊區",
-    "cuisine": "麵／小吃",
-    "cuisineTags": [
-      "麵",
-      "小吃"
-    ],
-    "chain": false,
-    "featured": false,
-    "origin": "scout",
-    "confidence": "high",
-    "checkedAt": "2026-09-22",
-    "deliveryMinType": "amount",
-    "deliveryMinValue": 1500,
-    "deliveryMinLabel": "滿 $1500",
-    "freeDeliveryThreshold": null,
-    "deliveryFee": null,
-    "hours": "約 16:30–20:30；六 11:30–14:00；日公休（店家公告）",
-    "evidence": "訂便當網店家介紹：滿$1,500外送（提前一天下訂單製作）",
-    "source": "dinbendon shop=485711",
-    "orderUrl": "https://www.dinbendon.net/do/idine?shop=485711",
-    "phone": "02-2993-1620",
-    "address": "新莊區中港一街88號",
-    "city": "新北市",
-    "menu": {
-      "items": [
-        {
-          "name": "蕃茄肉片蛋湯拉麵",
-          "price": 100,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "蕃茄豆腐麵",
-          "price": 80,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "五更昌旺湯拉麵",
-          "price": 100,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "麻婆豆腐湯拉麵",
-          "price": 80,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "綜合什錦家常麵",
-          "price": 100,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "麻辣酸辣湯拉麵",
-          "price": 70,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "麻辣味增湯拉麵",
-          "price": 60,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "麻辣味增魚丸湯麵",
-          "price": 80,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "麻辣味增貢丸湯麵",
-          "price": 80,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "麻醬辣子乾麵",
-          "price": 55,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "麻辣牛肉拌麵",
-          "price": 110,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "麻辣鴨血麵",
-          "price": 80,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "麻辣滷鴨血",
-          "price": 50,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "紅油抄手",
-          "price": 60,
-          "category": "珍珍私房系列"
-        },
-        {
-          "name": "蕃茄牛肉麵",
-          "price": 120,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "蕃茄牛肉湯麵",
-          "price": 70,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "牛肉蛋花麵",
-          "price": 110,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "川味牛肉麵",
-          "price": 100,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "麻辣牛肉麵",
-          "price": 110,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "餛飩牛肉湯麵",
-          "price": 80,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "川味牛肉湯麵",
-          "price": 50,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "麻辣牛肉湯麵",
-          "price": 60,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "赤肉蛋包拉麵",
-          "price": 70,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "蛤蜊蛋包拉麵",
-          "price": 70,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "豬肝蛋包拉麵",
-          "price": 70,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "魚丸蛋包拉麵",
-          "price": 65,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "貢丸蛋包拉麵",
-          "price": 65,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "赤肉蛤蜊拉麵",
-          "price": 80,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "餛飩湯麵",
-          "price": 70,
-          "category": "湯麵類(傳統麵食)"
-        },
-        {
-          "name": "酸辣湯麵",
-          "price": 60,
-          "category": "湯麵類(傳統麵食)"
-        }
-      ],
-      "source": "https://www.dinbendon.net/do/idine?shop=485711",
-      "fetchedOn": "2026-10-22",
-      "total": 88,
-      "sourceUpdated": "2022-08-08"
-    },
-    "menuSource": "https://www.dinbendon.net/do/idine?shop=485711",
-    "menuCheckedAt": "2026-10-22",
-    "deliverySummary": "滿 $1500 外送"
   },
   {
     "id": "nt-scout-lead-247",
@@ -176200,7 +175818,432 @@
     "source": "dinbendon",
     "phone": "03-559-5569",
     "address": "新興路431號",
-    "deliverySummary": "滿 $500 外送"
+    "deliverySummary": "滿 $500 外送",
+    "menu": {
+      "items": [
+        {
+          "name": "魯肉飯(小)",
+          "price": 30,
+          "category": "飯麵類"
+        },
+        {
+          "name": "魯肉飯(大)",
+          "price": 40,
+          "category": "飯麵類"
+        },
+        {
+          "name": "雞肉絲飯(小)",
+          "price": 35,
+          "category": "飯麵類"
+        },
+        {
+          "name": "雞肉絲飯(大)",
+          "price": 45,
+          "category": "飯麵類"
+        },
+        {
+          "name": "雞魯飯(小)",
+          "price": 50,
+          "category": "飯麵類"
+        },
+        {
+          "name": "雞魯飯(大)",
+          "price": 60,
+          "category": "飯麵類"
+        },
+        {
+          "name": "白飯",
+          "price": 10,
+          "category": "飯麵類"
+        },
+        {
+          "name": "清粥",
+          "price": 10,
+          "category": "飯麵類"
+        },
+        {
+          "name": "肉燥乾麵(小)",
+          "price": 40,
+          "category": "飯麵類"
+        },
+        {
+          "name": "肉燥乾麵(大)",
+          "price": 60,
+          "category": "飯麵類"
+        },
+        {
+          "name": "肉燥湯麵",
+          "price": 45,
+          "category": "飯麵類"
+        },
+        {
+          "name": "排骨湯麵",
+          "price": 90,
+          "category": "飯麵類"
+        },
+        {
+          "name": "魯肉飯便當",
+          "price": 70,
+          "category": "便當類"
+        },
+        {
+          "name": "雞肉絲便當",
+          "price": 75,
+          "category": "便當類"
+        },
+        {
+          "name": "烤肉飯",
+          "price": 85,
+          "category": "便當類"
+        },
+        {
+          "name": "控肉飯",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "炸排骨飯",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "炸雞腿飯",
+          "price": 110,
+          "category": "便當類"
+        },
+        {
+          "name": "鯖魚飯",
+          "price": 120,
+          "category": "便當類"
+        },
+        {
+          "name": "香酥比目魚飯",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "滷排骨飯",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "泰式雞腿飯",
+          "price": 120,
+          "category": "便當類"
+        },
+        {
+          "name": "雞魯飯便當",
+          "price": 85,
+          "category": "便當類"
+        },
+        {
+          "name": "紅燒肉便當",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "清蒸比目魚飯",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "蒜泥白肉便當",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "吳郭魚便當",
+          "price": 120,
+          "category": "便當類"
+        },
+        {
+          "name": "糖醋里肌便當",
+          "price": 120,
+          "category": "便當類"
+        },
+        {
+          "name": "泰式魚柳便當",
+          "price": 95,
+          "category": "便當類"
+        },
+        {
+          "name": "滷豬腳便當",
+          "price": 105,
+          "category": "便當類"
+        },
+        {
+          "name": "滷雞腿便當",
+          "price": 110,
+          "category": "便當類"
+        },
+        {
+          "name": "苦瓜排骨湯",
+          "price": 60,
+          "category": "燉品類"
+        },
+        {
+          "name": "冬瓜排骨湯",
+          "price": 60,
+          "category": "燉品類"
+        },
+        {
+          "name": "香菇雞湯",
+          "price": 60,
+          "category": "燉品類"
+        },
+        {
+          "name": "剝皮辣椒雞湯",
+          "price": 60,
+          "category": "燉品類"
+        },
+        {
+          "name": "香酥豆腐",
+          "price": 70,
+          "category": "炸物"
+        },
+        {
+          "name": "炸紅燒肉",
+          "price": 70,
+          "category": "炸物"
+        },
+        {
+          "name": "故鄉香腸",
+          "price": 50,
+          "category": "炸物"
+        },
+        {
+          "name": "炸排骨",
+          "price": 70,
+          "category": "炸物"
+        },
+        {
+          "name": "炸雞腿",
+          "price": 80,
+          "category": "炸物"
+        },
+        {
+          "name": "炸薄鹽鯖魚",
+          "price": 90,
+          "category": "炸物"
+        },
+        {
+          "name": "泰式魚柳",
+          "price": 65,
+          "category": "炸物"
+        },
+        {
+          "name": "香酥比目魚",
+          "price": 70,
+          "category": "炸物"
+        },
+        {
+          "name": "萵苣(大陸妹)",
+          "price": 45,
+          "category": "燙青菜"
+        },
+        {
+          "name": "高麗菜",
+          "price": 45,
+          "category": "燙青菜"
+        },
+        {
+          "name": "地瓜葉",
+          "price": 45,
+          "category": "燙青菜"
+        },
+        {
+          "name": "蒜香茄子",
+          "price": 50,
+          "category": "燙青菜"
+        },
+        {
+          "name": "綠花椰菜",
+          "price": 50,
+          "category": "燙青菜"
+        },
+        {
+          "name": "滷蛋",
+          "price": 15,
+          "category": "小菜"
+        },
+        {
+          "name": "滷油豆腐",
+          "price": 25,
+          "category": "小菜"
+        },
+        {
+          "name": "白菜滷",
+          "price": 50,
+          "category": "小菜"
+        },
+        {
+          "name": "鹹水吳郭魚",
+          "price": 90,
+          "category": "小菜"
+        },
+        {
+          "name": "燜苦瓜",
+          "price": 70,
+          "category": "小菜"
+        },
+        {
+          "name": "滷筍絲",
+          "price": 45,
+          "category": "小菜"
+        },
+        {
+          "name": "蒜泥白肉",
+          "price": 70,
+          "category": "小菜"
+        },
+        {
+          "name": "麻辣鴨血",
+          "price": 60,
+          "category": "小菜"
+        },
+        {
+          "name": "三杯豬頭皮",
+          "price": 60,
+          "category": "小菜"
+        },
+        {
+          "name": "控肉",
+          "price": 70,
+          "category": "小菜"
+        },
+        {
+          "name": "魯豬皮",
+          "price": 45,
+          "category": "小菜"
+        },
+        {
+          "name": "嘴邊肉",
+          "price": 70,
+          "category": "小菜"
+        },
+        {
+          "name": "薑絲小腸",
+          "price": 80,
+          "category": "小菜"
+        },
+        {
+          "name": "烤肉",
+          "price": 55,
+          "category": "小菜"
+        },
+        {
+          "name": "宮保蝦球",
+          "price": 100,
+          "category": "小菜"
+        },
+        {
+          "name": "辣子雞丁",
+          "price": 100,
+          "category": "小菜"
+        },
+        {
+          "name": "清蒸比目魚",
+          "price": 70,
+          "category": "小菜"
+        },
+        {
+          "name": "糖醋里肌肉",
+          "price": 90,
+          "category": "小菜"
+        },
+        {
+          "name": "果粒蝦球",
+          "price": 100,
+          "category": "小菜"
+        },
+        {
+          "name": "客家小炒",
+          "price": 80,
+          "category": "小菜"
+        },
+        {
+          "name": "泰式雞腿",
+          "price": 90,
+          "category": "小菜"
+        },
+        {
+          "name": "滷豬腳",
+          "price": 75,
+          "category": "小菜"
+        },
+        {
+          "name": "滷雞腿",
+          "price": 80,
+          "category": "小菜"
+        },
+        {
+          "name": "滷排骨",
+          "price": 70,
+          "category": "小菜"
+        },
+        {
+          "name": "手工豆腐乳",
+          "price": 15,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "鹹蛋",
+          "price": 20,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "脆瓜",
+          "price": 30,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "肉鬆",
+          "price": 30,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "玉筍",
+          "price": 30,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "麵筋",
+          "price": 30,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "小魚乾花生",
+          "price": 50,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "皮蛋",
+          "price": 20,
+          "category": "涼拌小菜"
+        },
+        {
+          "name": "皮蛋豆腐",
+          "price": 45,
+          "category": "涼拌小菜"
+        },
+        {
+          "name": "椒麻皮蛋",
+          "price": 50,
+          "category": "涼拌小菜"
+        },
+        {
+          "name": "黃金泡菜",
+          "price": 50,
+          "category": "涼拌小菜"
+        }
+      ],
+      "source": "https://www.dinbendon.net/do/idine?shop=540686",
+      "fetchedOn": "2026-12-12",
+      "total": 83,
+      "sourceUpdated": "2023-11-29"
+    },
+    "menuSource": "https://www.dinbendon.net/do/idine?shop=540686",
+    "menuCheckedAt": "2026-12-12"
   },
   {
     "id": "hc-scout-lead-29",
@@ -241832,141 +241875,6 @@
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=394655",
     "deliverySummary": "滿 $1000 外送"
-  },
-  {
-    "id": "zhubei-freeze-20261002-034",
-    "slug": "牧野蔬食-竹北",
-    "name": "牧野蔬食",
-    "city": "新竹縣",
-    "district": "竹北市",
-    "cuisine": "麵食、便當",
-    "cuisineTags": [
-      "蔬食"
-    ],
-    "chain": false,
-    "featured": false,
-    "origin": "zhubei-freeze-20261002",
-    "confidence": "high",
-    "checkedAt": "2026-10-02",
-    "deliveryMinType": "amount",
-    "deliveryMinValue": 1000,
-    "deliveryMinLabel": "滿1000元",
-    "freeDeliveryThreshold": null,
-    "deliveryFee": null,
-    "evidence": "訂便當網店家公告：「滿1000元外送，要打電話問店家比較準，按距離」（店家最後更新 2026/08/14）",
-    "source": "dinbendon shop=645800",
-    "address": "文興路一段199號",
-    "phone": "0928-160-975",
-    "hours": null,
-    "orderUrl": "https://www.dinbendon.net/do/idine?shop=645800",
-    "deliveryNote": "滿1000元外送（含高鐵），送達竹北市，需前一天訂。",
-    "menu": {
-      "items": [
-        {
-          "name": "素排骨酥便當",
-          "price": 120,
-          "category": "便當"
-        },
-        {
-          "name": "素雞胸便當",
-          "price": 120,
-          "category": "便當"
-        },
-        {
-          "name": "素黑胡椒便當",
-          "price": 115,
-          "category": "便當"
-        },
-        {
-          "name": "素鹹魚便當",
-          "price": 115,
-          "category": "便當"
-        },
-        {
-          "name": "素梅干扣肉便當",
-          "price": 115,
-          "category": "便當"
-        },
-        {
-          "name": "素香腸便當",
-          "price": 115,
-          "category": "便當"
-        },
-        {
-          "name": "素肉燥便當",
-          "price": 105,
-          "category": "便當"
-        },
-        {
-          "name": "松露炒飯（醬油）",
-          "price": 200,
-          "category": "炒飯"
-        },
-        {
-          "name": "松露炒飯（鹽巴）",
-          "price": 200,
-          "category": "炒飯"
-        },
-        {
-          "name": "孜然炒飯（醬油）",
-          "price": 120,
-          "category": "炒飯"
-        },
-        {
-          "name": "孜然炒飯（鹽巴）",
-          "price": 120,
-          "category": "炒飯"
-        },
-        {
-          "name": "薑味香菇炒飯（醬油）",
-          "price": 115,
-          "category": "炒飯"
-        },
-        {
-          "name": "薑味香菇炒飯（鹽巴）",
-          "price": 115,
-          "category": "炒飯"
-        },
-        {
-          "name": "鳳梨番茄炒飯（醬油）",
-          "price": 115,
-          "category": "炒飯"
-        },
-        {
-          "name": "鳳梨番茄炒飯（鹽巴）",
-          "price": 115,
-          "category": "炒飯"
-        },
-        {
-          "name": "什錦炒飯（醬油）",
-          "price": 115,
-          "category": "炒飯"
-        },
-        {
-          "name": "什錦炒飯（鹽巴）",
-          "price": 115,
-          "category": "炒飯"
-        },
-        {
-          "name": "香腸炒飯（醬油）",
-          "price": 115,
-          "category": "炒飯"
-        },
-        {
-          "name": "香腸炒飯（鹽巴）",
-          "price": 115,
-          "category": "炒飯"
-        }
-      ],
-      "source": "https://www.dinbendon.net/do/idine?shop=645800"
-    },
-    "imageUrl": "https://zisong.tw/assets/shops/zhubei-freeze-20261002-034.webp",
-    "imageSource": "https://shop.ichefpos.com/store/H6NXM03B/ordering",
-    "imageOriginal": "https://s3-ap-northeast-1.amazonaws.com/ichef-images/899e91d4-4c38-4e79-9f57-3eb55d7c4e4e/5404e2da-38fc-11ef-8203-0242ac110002.jpeg?channel=online-restaurant",
-    "imageCheckedAt": "2026-10-21",
-    "menuSource": "https://www.dinbendon.net/do/idine?shop=645800",
-    "officialUrl": "https://www.facebook.com/profile.php?id=100057637771302",
-    "deliverySummary": "需前一天預訂、滿 $1000 外送"
   },
   {
     "id": "zhubei-freeze-20261002-035",
@@ -497313,137 +497221,6 @@
     "deliverySummary": "內湖區滿800元外送，故宮1500外送（晚上外送17:30以前）"
   },
   {
-    "id": "dbd-349718",
-    "slug": "明石章魚燒-台北西湖店",
-    "name": "明石章魚燒 台北西湖店",
-    "district": "內湖區",
-    "address": "內湖路一段413號",
-    "cuisine": "小吃",
-    "cuisineTags": [
-      "小吃"
-    ],
-    "phone": "0906-668-386",
-    "orderUrl": "https://dinbendon.net/do/idine?shop=349718",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送條件：「滿500外送，要提前一天預訂」；店家頁地址 114台北市內湖區內湖路一段413號、電話 0906 668 386；店家資料最後更新 2026/04/11。下單前請先來電確認。",
-    "source": "https://dinbendon.net/do/idine?shop=349718；Checked: 2026-10-27",
-    "checkedAt": "2026-10-27",
-    "chain": false,
-    "featured": false,
-    "origin": "dbd-daily-20261027",
-    "confidence": "medium",
-    "deliveryMinType": "amount",
-    "deliveryMinValue": 500,
-    "deliveryMinLabel": "滿500外送，要提前一天預訂",
-    "city": "台北市",
-    "orderChannel": "dinbendon",
-    "menu": {
-      "items": [
-        {
-          "name": "原味",
-          "price": 65,
-          "category": "章魚燒"
-        },
-        {
-          "name": "海苔",
-          "price": 65,
-          "category": "章魚燒"
-        },
-        {
-          "name": "芥末",
-          "price": 65,
-          "category": "章魚燒"
-        },
-        {
-          "name": "辣味",
-          "price": 65,
-          "category": "章魚燒"
-        },
-        {
-          "name": "塔塔沙拉",
-          "price": 65,
-          "category": "章魚燒"
-        },
-        {
-          "name": "泰式甜辣",
-          "price": 65,
-          "category": "章魚燒"
-        },
-        {
-          "name": "嗆辣墨西哥",
-          "price": 65,
-          "category": "章魚燒"
-        },
-        {
-          "name": "咖哩",
-          "price": 65,
-          "category": "章魚燒"
-        },
-        {
-          "name": "熔岩起司",
-          "price": 65,
-          "category": "章魚燒"
-        },
-        {
-          "name": "蜂蜜芥末",
-          "price": 65,
-          "category": "章魚燒"
-        },
-        {
-          "name": "章魚芥末",
-          "price": 70,
-          "category": "章魚燒"
-        },
-        {
-          "name": "龍蝦沙拉",
-          "price": 70,
-          "category": "章魚燒"
-        },
-        {
-          "name": "沾醬薯條-蜂蜜芥末",
-          "price": 65,
-          "category": "副餐點"
-        },
-        {
-          "name": "沾醬薯條-泰式甜辣",
-          "price": 65,
-          "category": "副餐點"
-        },
-        {
-          "name": "沾醬薯條-塔塔醬",
-          "price": 65,
-          "category": "副餐點"
-        },
-        {
-          "name": "沾醬薯條-千島醬",
-          "price": 65,
-          "category": "副餐點"
-        },
-        {
-          "name": "沾醬薯條-墨西哥辣醬",
-          "price": 65,
-          "category": "副餐點"
-        },
-        {
-          "name": "起司沾醬薯條",
-          "price": 75,
-          "category": "副餐點"
-        },
-        {
-          "name": "黃金煉乳饅頭",
-          "price": 60,
-          "category": "副餐點"
-        }
-      ],
-      "source": "https://dinbendon.net/do/idine?shop=349718",
-      "fetchedOn": "2026-10-27",
-      "total": 19,
-      "sourceUpdated": "2026-04-11"
-    },
-    "menuSource": "https://dinbendon.net/do/idine?shop=349718",
-    "menuCheckedAt": "2026-10-27",
-    "deliverySummary": "滿500外送，要提前一天預訂"
-  },
-  {
     "id": "dbd-608139",
     "slug": "汕食",
     "name": "汕食",
@@ -511864,118 +511641,6 @@
     "deliverySummary": "滿五份餐點或是金額超過600元才有外送服務"
   },
   {
-    "id": "dbd-474678",
-    "slug": "江南廚坊",
-    "name": "江南廚坊",
-    "district": "內湖區",
-    "address": "文德路22巷62弄2號",
-    "cuisine": "便當、中式",
-    "cuisineTags": [
-      "便當",
-      "中式"
-    ],
-    "phone": "02-8797-7388",
-    "orderUrl": "https://dinbendon.net/do/idine?shop=474678",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送條件：「訂購滿8個便當即可免費外送（僅限內湖區）；需提前一天預訂」；店家頁地址 台北市內湖區文德路22巷62弄2號、電話 02-87977388(空號)；店家資料最後更新 2025/05/29。下單前請先來電確認。",
-    "source": "https://dinbendon.net/do/idine?shop=474678；Checked: 2026-10-28",
-    "checkedAt": "2026-10-28",
-    "chain": false,
-    "featured": false,
-    "origin": "dbd-daily-20261028",
-    "confidence": "medium",
-    "deliveryMinType": "quantity",
-    "deliveryMinValue": 8,
-    "deliveryMinLabel": "訂購滿8個便當即可免費外送（僅限內湖區）；需提前一天預訂",
-    "city": "台北市",
-    "orderChannel": "dinbendon",
-    "menu": {
-      "items": [
-        {
-          "name": "五更腸旺飯",
-          "price": 120,
-          "category": "豬"
-        },
-        {
-          "name": "打拋肉飯",
-          "price": 120,
-          "category": "豬"
-        },
-        {
-          "name": "豆酥肉片飯",
-          "price": 120,
-          "category": "豬"
-        },
-        {
-          "name": "蔥爆肉絲飯",
-          "price": 110,
-          "category": "豬"
-        },
-        {
-          "name": "蒜泥白肉飯",
-          "price": 110,
-          "category": "豬"
-        },
-        {
-          "name": "筍炒肉絲飯",
-          "price": 110,
-          "category": "豬"
-        },
-        {
-          "name": "豆干肉絲飯",
-          "price": 110,
-          "category": "豬"
-        },
-        {
-          "name": "麻婆豆腐飯",
-          "price": 110,
-          "category": "豬"
-        },
-        {
-          "name": "筍炒牛肉飯",
-          "price": 120,
-          "category": "牛"
-        },
-        {
-          "name": "豆干牛肉飯",
-          "price": 120,
-          "category": "牛"
-        },
-        {
-          "name": "蔥爆牛肉飯",
-          "price": 120,
-          "category": "牛"
-        },
-        {
-          "name": "宮保雞丁飯",
-          "price": 120,
-          "category": "雞"
-        },
-        {
-          "name": "牛肉炒飯",
-          "price": 120,
-          "category": "炒飯"
-        },
-        {
-          "name": "蝦仁炒飯",
-          "price": 120,
-          "category": "炒飯"
-        },
-        {
-          "name": "肉絲炒飯",
-          "price": 110,
-          "category": "炒飯"
-        }
-      ],
-      "source": "https://dinbendon.net/do/idine?shop=474678",
-      "fetchedOn": "2026-10-28",
-      "total": 15,
-      "sourceUpdated": "2025-05-29"
-    },
-    "menuSource": "https://dinbendon.net/do/idine?shop=474678",
-    "menuCheckedAt": "2026-10-28",
-    "deliverySummary": "訂購滿8個便當即可免費外送（僅限內湖區）；需提前一天預訂"
-  },
-  {
     "id": "dbd-447838",
     "slug": "阿杜串燒烤肉飯",
     "name": "阿杜串燒烤肉飯",
@@ -514462,7 +514127,7 @@
     ],
     "phone": "02-8751-0510",
     "orderUrl": "https://dinbendon.net/do/idine?shop=583359",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送條件：「內湖堤頂大道二段500可外送；外送需前一天預訂」；店家頁地址 台北市內湖區港墘路50號、電話 02-87510510；店家資料最後更新 2026/10/04。下單前請先來電確認。",
+    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送條件：「外送，需前一天預訂!! 10/4 內湖提頂大道二段 500可外送 可當天定餐」（10/4 更新後寫可當天訂，2026-12-12 本站重讀）；店家頁地址 台北市內湖區港墘路50號、電話 02-87510510；店家資料最後更新 2026/10/04。下單前請先來電確認。",
     "source": "https://dinbendon.net/do/idine?shop=583359；Checked: 2026-10-28",
     "checkedAt": "2026-10-28",
     "chain": false,
@@ -514471,7 +514136,7 @@
     "confidence": "medium",
     "deliveryMinType": "amount",
     "deliveryMinValue": 500,
-    "deliveryMinLabel": "內湖堤頂大道二段500可外送；外送需前一天預訂",
+    "deliveryMinLabel": "內湖堤頂大道二段滿500可外送，可當天訂",
     "city": "台北市",
     "orderChannel": "dinbendon",
     "menu": {
@@ -514624,7 +514289,7 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=583359",
     "menuCheckedAt": "2026-10-28",
-    "deliverySummary": "內湖堤頂大道二段500可外送；外送需前一天預訂"
+    "deliverySummary": "內湖堤頂大道二段滿500可外送，可當天訂"
   },
   {
     "id": "dbd-214858",
@@ -524649,99 +524314,6 @@
     "menuSource": "https://dinbendon.net/do/idine?shop=603251",
     "menuCheckedAt": "2026-10-28",
     "deliverySummary": "滿500元外送"
-  },
-  {
-    "id": "dbd-591071",
-    "slug": "老李家泰國蝦料理熱炒",
-    "name": "老李家泰國蝦料理熱炒",
-    "district": "南區",
-    "address": "三民西路316號",
-    "cuisine": "泰式、熱炒、便當",
-    "cuisineTags": [
-      "泰式",
-      "熱炒",
-      "便當"
-    ],
-    "phone": "0920-390-079",
-    "orderUrl": "https://dinbendon.net/do/idine?shop=591071",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送條件：「滿800元外送」；店家頁地址 台中市南區三民西路316號、電話 0920390079；店家資料最後更新 2025/12/10。下單前請先來電確認。",
-    "source": "https://dinbendon.net/do/idine?shop=591071；Checked: 2026-10-28",
-    "checkedAt": "2026-10-28",
-    "chain": false,
-    "featured": false,
-    "origin": "dbd-daily-20261028",
-    "confidence": "medium",
-    "deliveryMinType": "amount",
-    "deliveryMinValue": 800,
-    "deliveryMinLabel": "滿800元外送",
-    "city": "台中市",
-    "orderChannel": "dinbendon",
-    "menu": {
-      "items": [
-        {
-          "name": "鹹豬肉便當",
-          "price": 100,
-          "category": "便當請提前一天訂購"
-        },
-        {
-          "name": "鯖魚便當",
-          "price": 125,
-          "category": "便當請提前一天訂購"
-        },
-        {
-          "name": "糖醋排骨便當",
-          "price": 100,
-          "category": "便當請提前一天訂購"
-        },
-        {
-          "name": "黑楜椒牛便當",
-          "price": 100,
-          "category": "便當請提前一天訂購"
-        },
-        {
-          "name": "泰式酸辣雞便當",
-          "price": 100,
-          "category": "便當請提前一天訂購"
-        },
-        {
-          "name": "蒜泥白肉便當",
-          "price": 100,
-          "category": "便當請提前一天訂購"
-        },
-        {
-          "name": "金沙中卷便當",
-          "price": 100,
-          "category": "便當請提前一天訂購"
-        },
-        {
-          "name": "蝦仁（炒飯／炒麵）",
-          "price": 100,
-          "category": "以下可當日現點現送"
-        },
-        {
-          "name": "牛肉（炒飯／炒麵）",
-          "price": 100,
-          "category": "以下可當日現點現送"
-        },
-        {
-          "name": "豬肉（炒飯／炒麵）",
-          "price": 100,
-          "category": "以下可當日現點現送"
-        },
-        {
-          "name": "麻辣臭豆腐鍋(附一碗白飯)",
-          "price": 100,
-          "category": "以下可當日現點現送"
-        }
-      ],
-      "source": "https://dinbendon.net/do/idine?shop=591071",
-      "fetchedOn": "2026-10-28",
-      "total": 11,
-      "sourceUpdated": "2025-12-10"
-    },
-    "menuSource": "https://dinbendon.net/do/idine?shop=591071",
-    "menuCheckedAt": "2026-10-28",
-    "deliverySummary": "滿800元外送"
   },
   {
     "id": "dbd-626395",
@@ -537553,132 +537125,6 @@
     "menuSource": "https://dinbendon.net/do/idine?shop=205636",
     "menuCheckedAt": "2026-10-29",
     "deliverySummary": "滿200外送；大量訂購請提前一天預訂"
-  },
-  {
-    "id": "dbd-362485",
-    "slug": "千千的虎掌燒-西湖店",
-    "name": "千千的虎掌燒(西湖店)",
-    "district": "內湖區",
-    "address": "內湖路一段285巷61弄1號",
-    "cuisine": "甜點",
-    "cuisineTags": [
-      "甜點"
-    ],
-    "phone": "0926-377-713",
-    "orderUrl": "https://dinbendon.net/do/idine?shop=362485",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送相關文字：「內湖瑞光路滿800元可外送；大直內湖地區滿500元可外送，其他地區可以跟我們討論；外送訂單都需要前一天預訂」；店家頁地址 台北市內湖區內湖路一段285巷61弄1號、電話 0926-377-713；店家資料最後更新 2025/04/16。下單前請先來電確認。",
-    "source": "https://dinbendon.net/do/idine?shop=362485；Checked: 2026-10-29",
-    "checkedAt": "2026-10-29",
-    "chain": false,
-    "featured": false,
-    "origin": "dbd-daily-20261029",
-    "confidence": "medium",
-    "deliveryMinType": "amount",
-    "deliveryMinValue": 500,
-    "deliveryMinLabel": "內湖瑞光路滿800元可外送；大直內湖地區滿500元可外送，其他地區可以跟我們討論",
-    "city": "台北市",
-    "orderChannel": "dinbendon",
-    "menu": {
-      "items": [
-        {
-          "name": "LIGHT無餡",
-          "price": 25,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "日式紅豆",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "原味QQ麻糬",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "黑糖QQ麻糬",
-          "price": 30,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "奶油卡士達",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "莫札瑞拉起司",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "脆皮德腸",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "OREO奶油",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "OREO抹茶",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "純抹茶",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "榛果巧克力",
-          "price": 40,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "酥香花生",
-          "price": 40,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "綿綿芋頭",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "鹹香流沙奶皇",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "抹茶紅豆",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "芋泥流沙蛋黃",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "流沙QQ麻糬",
-          "price": 35,
-          "category": "虎掌燒"
-        },
-        {
-          "name": "紅豆QQ麻糬",
-          "price": 35,
-          "category": "虎掌燒"
-        }
-      ],
-      "source": "https://dinbendon.net/do/idine?shop=362485",
-      "fetchedOn": "2026-10-29",
-      "total": 18,
-      "sourceUpdated": "2025-04-16"
-    },
-    "menuSource": "https://dinbendon.net/do/idine?shop=362485",
-    "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "內湖瑞光路滿800元可外送；大直內湖地區滿500元可外送，其他地區可以跟我們討論；外送訂單都需要前一天預訂"
   },
   {
     "id": "dbd-493992",
@@ -606349,172 +605795,6 @@
     "menuSource": "https://dinbendon.net/do/idine?shop=97794",
     "menuCheckedAt": "2026-10-31",
     "deliverySummary": "300元以上可外送；竹北高鐵滿$500元外送，台元$300外送"
-  },
-  {
-    "id": "dbd-577975",
-    "slug": "麵容姣好",
-    "name": "麵容姣好",
-    "district": "竹北市",
-    "address": "文信路185號",
-    "cuisine": "麵食",
-    "cuisineTags": [
-      "麵食"
-    ],
-    "phone": "03-558-5219",
-    "orderUrl": "https://dinbendon.net/do/idine?shop=577975",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送相關文字：「凱峰滿兩千外送，提前一天預訂，固定週二公休」；店家頁地址 新竹縣竹北市文信路185號、電話 03-5585219；店家資料最後更新 2025/03/27。下單前請先來電確認。",
-    "source": "https://dinbendon.net/do/idine?shop=577975；Checked: 2026-10-31",
-    "checkedAt": "2026-10-31",
-    "chain": false,
-    "featured": false,
-    "origin": "dbd-daily-20261031",
-    "confidence": "medium",
-    "deliveryMinType": "amount",
-    "deliveryMinValue": 2000,
-    "deliveryMinLabel": "凱峰滿兩千外送，提前一天預訂，固定週二公休",
-    "city": "新竹縣",
-    "orderChannel": "dinbendon",
-    "menu": {
-      "items": [
-        {
-          "name": "招牌黑豬肉高麗菜（十顆）",
-          "price": 78,
-          "category": "水餃類"
-        },
-        {
-          "name": "黑豬肉韭菜菜（十顆）",
-          "price": 78,
-          "category": "水餃類"
-        },
-        {
-          "name": "招牌香蔥乾拌麵",
-          "price": 58,
-          "category": "麵"
-        },
-        {
-          "name": "古早味肉燥湯（麵／米粉）",
-          "price": 78,
-          "category": "麵"
-        },
-        {
-          "name": "國宴客家粄條",
-          "price": 63,
-          "category": "麵"
-        },
-        {
-          "name": "餛飩湯麵",
-          "price": 93,
-          "category": "麵"
-        },
-        {
-          "name": "餛飩湯粄條",
-          "price": 93,
-          "category": "麵"
-        },
-        {
-          "name": "古早味肉燥飯",
-          "price": 73,
-          "category": "飯"
-        },
-        {
-          "name": "粉腸五花肉雙拼",
-          "price": 106,
-          "category": "新鮮熱燙"
-        },
-        {
-          "name": "嫩煎古早味排骨",
-          "price": 75,
-          "category": "新鮮熱燙"
-        },
-        {
-          "name": "當季時蔬",
-          "price": 43,
-          "category": "新鮮熱燙"
-        },
-        {
-          "name": "進益貢丸湯",
-          "price": 45,
-          "category": "湯"
-        },
-        {
-          "name": "酸辣湯",
-          "price": 52,
-          "category": "湯"
-        },
-        {
-          "name": "青菜枸杞豆腐湯",
-          "price": 53,
-          "category": "湯"
-        },
-        {
-          "name": "餛飩湯",
-          "price": 53,
-          "category": "湯"
-        },
-        {
-          "name": "粉腸湯",
-          "price": 63,
-          "category": "湯"
-        },
-        {
-          "name": "皮蛋豆腐",
-          "price": 40,
-          "category": "小菜"
-        },
-        {
-          "name": "椒麻鳳爪",
-          "price": 59,
-          "category": "小菜"
-        },
-        {
-          "name": "涼拌煙燻豆包",
-          "price": 48,
-          "category": "小菜"
-        },
-        {
-          "name": "煙燻豬耳朵",
-          "price": 43,
-          "category": "小菜"
-        },
-        {
-          "name": "麻油粉肝",
-          "price": 53,
-          "category": "小菜"
-        },
-        {
-          "name": "涼拌黑木耳",
-          "price": 43,
-          "category": "小菜"
-        },
-        {
-          "name": "蒜味海帶絲",
-          "price": 42,
-          "category": "小菜"
-        },
-        {
-          "name": "百香青木瓜",
-          "price": 40,
-          "category": "小菜"
-        },
-        {
-          "name": "蒜味小魚花生",
-          "price": 40,
-          "category": "小菜"
-        },
-        {
-          "name": "滷味拼盤",
-          "price": 58,
-          "category": "小菜"
-        }
-      ],
-      "source": "https://dinbendon.net/do/idine?shop=577975",
-      "fetchedOn": "2026-10-31",
-      "total": 26,
-      "sourceUpdated": "2025-03-27"
-    },
-    "menuSource": "https://dinbendon.net/do/idine?shop=577975",
-    "menuCheckedAt": "2026-10-31",
-    "deliverySummary": "凱峰滿兩千外送，提前一天預訂，固定週二公休"
   },
   {
     "id": "dbd-604136",

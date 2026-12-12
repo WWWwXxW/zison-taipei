@@ -840,6 +840,15 @@
 
   /** Shops removed on 2026-10-22 (no verifiable source, or closed) -> their district listing. */
   var HIDDEN_SHOPS = {
+    /* 2026-12-12 pre-order-only (需前一天預訂) / courier-only — not same-day */
+    'dbd-349718': 'guide/neihu-delivery.html',
+    'dbd-362485': 'guide/neihu-delivery.html',
+    'dbd-474678': 'guide/neihu-delivery.html',
+    'dbd-577975': 'district/zhubei.html',
+    'dbd-591071': 'district/taichung-south.html',
+    'nt-scout-lead-211': 'district/xinzhuang.html',
+    'nt-scout-lead-246': 'district/xinzhuang.html',
+    'zhubei-freeze-20261002-034': 'district/zhubei.html',
     /* 2026-12-11 pre-order-only (需前一天預訂) / courier-only — not same-day */
     'dbd-424168': 'guide/songshan-delivery.html',
     'kh-scout-lead-103': 'district/xiaogang.html',
