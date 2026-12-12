@@ -175818,7 +175818,432 @@
     "source": "dinbendon",
     "phone": "03-559-5569",
     "address": "新興路431號",
-    "deliverySummary": "滿 $500 外送"
+    "deliverySummary": "滿 $500 外送",
+    "menu": {
+      "items": [
+        {
+          "name": "魯肉飯(小)",
+          "price": 30,
+          "category": "飯麵類"
+        },
+        {
+          "name": "魯肉飯(大)",
+          "price": 40,
+          "category": "飯麵類"
+        },
+        {
+          "name": "雞肉絲飯(小)",
+          "price": 35,
+          "category": "飯麵類"
+        },
+        {
+          "name": "雞肉絲飯(大)",
+          "price": 45,
+          "category": "飯麵類"
+        },
+        {
+          "name": "雞魯飯(小)",
+          "price": 50,
+          "category": "飯麵類"
+        },
+        {
+          "name": "雞魯飯(大)",
+          "price": 60,
+          "category": "飯麵類"
+        },
+        {
+          "name": "白飯",
+          "price": 10,
+          "category": "飯麵類"
+        },
+        {
+          "name": "清粥",
+          "price": 10,
+          "category": "飯麵類"
+        },
+        {
+          "name": "肉燥乾麵(小)",
+          "price": 40,
+          "category": "飯麵類"
+        },
+        {
+          "name": "肉燥乾麵(大)",
+          "price": 60,
+          "category": "飯麵類"
+        },
+        {
+          "name": "肉燥湯麵",
+          "price": 45,
+          "category": "飯麵類"
+        },
+        {
+          "name": "排骨湯麵",
+          "price": 90,
+          "category": "飯麵類"
+        },
+        {
+          "name": "魯肉飯便當",
+          "price": 70,
+          "category": "便當類"
+        },
+        {
+          "name": "雞肉絲便當",
+          "price": 75,
+          "category": "便當類"
+        },
+        {
+          "name": "烤肉飯",
+          "price": 85,
+          "category": "便當類"
+        },
+        {
+          "name": "控肉飯",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "炸排骨飯",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "炸雞腿飯",
+          "price": 110,
+          "category": "便當類"
+        },
+        {
+          "name": "鯖魚飯",
+          "price": 120,
+          "category": "便當類"
+        },
+        {
+          "name": "香酥比目魚飯",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "滷排骨飯",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "泰式雞腿飯",
+          "price": 120,
+          "category": "便當類"
+        },
+        {
+          "name": "雞魯飯便當",
+          "price": 85,
+          "category": "便當類"
+        },
+        {
+          "name": "紅燒肉便當",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "清蒸比目魚飯",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "蒜泥白肉便當",
+          "price": 100,
+          "category": "便當類"
+        },
+        {
+          "name": "吳郭魚便當",
+          "price": 120,
+          "category": "便當類"
+        },
+        {
+          "name": "糖醋里肌便當",
+          "price": 120,
+          "category": "便當類"
+        },
+        {
+          "name": "泰式魚柳便當",
+          "price": 95,
+          "category": "便當類"
+        },
+        {
+          "name": "滷豬腳便當",
+          "price": 105,
+          "category": "便當類"
+        },
+        {
+          "name": "滷雞腿便當",
+          "price": 110,
+          "category": "便當類"
+        },
+        {
+          "name": "苦瓜排骨湯",
+          "price": 60,
+          "category": "燉品類"
+        },
+        {
+          "name": "冬瓜排骨湯",
+          "price": 60,
+          "category": "燉品類"
+        },
+        {
+          "name": "香菇雞湯",
+          "price": 60,
+          "category": "燉品類"
+        },
+        {
+          "name": "剝皮辣椒雞湯",
+          "price": 60,
+          "category": "燉品類"
+        },
+        {
+          "name": "香酥豆腐",
+          "price": 70,
+          "category": "炸物"
+        },
+        {
+          "name": "炸紅燒肉",
+          "price": 70,
+          "category": "炸物"
+        },
+        {
+          "name": "故鄉香腸",
+          "price": 50,
+          "category": "炸物"
+        },
+        {
+          "name": "炸排骨",
+          "price": 70,
+          "category": "炸物"
+        },
+        {
+          "name": "炸雞腿",
+          "price": 80,
+          "category": "炸物"
+        },
+        {
+          "name": "炸薄鹽鯖魚",
+          "price": 90,
+          "category": "炸物"
+        },
+        {
+          "name": "泰式魚柳",
+          "price": 65,
+          "category": "炸物"
+        },
+        {
+          "name": "香酥比目魚",
+          "price": 70,
+          "category": "炸物"
+        },
+        {
+          "name": "萵苣(大陸妹)",
+          "price": 45,
+          "category": "燙青菜"
+        },
+        {
+          "name": "高麗菜",
+          "price": 45,
+          "category": "燙青菜"
+        },
+        {
+          "name": "地瓜葉",
+          "price": 45,
+          "category": "燙青菜"
+        },
+        {
+          "name": "蒜香茄子",
+          "price": 50,
+          "category": "燙青菜"
+        },
+        {
+          "name": "綠花椰菜",
+          "price": 50,
+          "category": "燙青菜"
+        },
+        {
+          "name": "滷蛋",
+          "price": 15,
+          "category": "小菜"
+        },
+        {
+          "name": "滷油豆腐",
+          "price": 25,
+          "category": "小菜"
+        },
+        {
+          "name": "白菜滷",
+          "price": 50,
+          "category": "小菜"
+        },
+        {
+          "name": "鹹水吳郭魚",
+          "price": 90,
+          "category": "小菜"
+        },
+        {
+          "name": "燜苦瓜",
+          "price": 70,
+          "category": "小菜"
+        },
+        {
+          "name": "滷筍絲",
+          "price": 45,
+          "category": "小菜"
+        },
+        {
+          "name": "蒜泥白肉",
+          "price": 70,
+          "category": "小菜"
+        },
+        {
+          "name": "麻辣鴨血",
+          "price": 60,
+          "category": "小菜"
+        },
+        {
+          "name": "三杯豬頭皮",
+          "price": 60,
+          "category": "小菜"
+        },
+        {
+          "name": "控肉",
+          "price": 70,
+          "category": "小菜"
+        },
+        {
+          "name": "魯豬皮",
+          "price": 45,
+          "category": "小菜"
+        },
+        {
+          "name": "嘴邊肉",
+          "price": 70,
+          "category": "小菜"
+        },
+        {
+          "name": "薑絲小腸",
+          "price": 80,
+          "category": "小菜"
+        },
+        {
+          "name": "烤肉",
+          "price": 55,
+          "category": "小菜"
+        },
+        {
+          "name": "宮保蝦球",
+          "price": 100,
+          "category": "小菜"
+        },
+        {
+          "name": "辣子雞丁",
+          "price": 100,
+          "category": "小菜"
+        },
+        {
+          "name": "清蒸比目魚",
+          "price": 70,
+          "category": "小菜"
+        },
+        {
+          "name": "糖醋里肌肉",
+          "price": 90,
+          "category": "小菜"
+        },
+        {
+          "name": "果粒蝦球",
+          "price": 100,
+          "category": "小菜"
+        },
+        {
+          "name": "客家小炒",
+          "price": 80,
+          "category": "小菜"
+        },
+        {
+          "name": "泰式雞腿",
+          "price": 90,
+          "category": "小菜"
+        },
+        {
+          "name": "滷豬腳",
+          "price": 75,
+          "category": "小菜"
+        },
+        {
+          "name": "滷雞腿",
+          "price": 80,
+          "category": "小菜"
+        },
+        {
+          "name": "滷排骨",
+          "price": 70,
+          "category": "小菜"
+        },
+        {
+          "name": "手工豆腐乳",
+          "price": 15,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "鹹蛋",
+          "price": 20,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "脆瓜",
+          "price": 30,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "肉鬆",
+          "price": 30,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "玉筍",
+          "price": 30,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "麵筋",
+          "price": 30,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "小魚乾花生",
+          "price": 50,
+          "category": "清粥小菜"
+        },
+        {
+          "name": "皮蛋",
+          "price": 20,
+          "category": "涼拌小菜"
+        },
+        {
+          "name": "皮蛋豆腐",
+          "price": 45,
+          "category": "涼拌小菜"
+        },
+        {
+          "name": "椒麻皮蛋",
+          "price": 50,
+          "category": "涼拌小菜"
+        },
+        {
+          "name": "黃金泡菜",
+          "price": 50,
+          "category": "涼拌小菜"
+        }
+      ],
+      "source": "https://www.dinbendon.net/do/idine?shop=540686",
+      "fetchedOn": "2026-12-12",
+      "total": 83,
+      "sourceUpdated": "2023-11-29"
+    },
+    "menuSource": "https://www.dinbendon.net/do/idine?shop=540686",
+    "menuCheckedAt": "2026-12-12"
   },
   {
     "id": "hc-scout-lead-29",
