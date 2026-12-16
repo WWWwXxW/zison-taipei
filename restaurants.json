@@ -673819,5 +673819,521 @@
     "menuCheckedAt": "2026-12-10",
     "deliverySummary": "餐盒 10 盒起外送，商圈 1 公里內滿 $800 免運；當日急單 11:00 前電洽",
     "officialUrl": "https://www.dacai.com.tw"
+  },
+  {
+    "id": "ichef-pierbox-luzhu",
+    "slug": "皮爾盒子健康餐盒-蘆竹",
+    "name": "皮爾盒子健康餐盒（蘆竹南崁）",
+    "city": "桃園市",
+    "district": "蘆竹區",
+    "address": "洛陽街1號",
+    "cuisine": "健康餐盒、鹽水雞",
+    "cuisineTags": [
+      "健康餐盒",
+      "鹽水雞"
+    ],
+    "phone": "0968-480-176",
+    "orderUrl": "https://shop.ichefpos.com/store/eMZb8lt8/ordering",
+    "officialUrl": "https://shop.ichefpos.com/store/eMZb8lt8/ordering",
+    "hours": "週一 10:30–13:50、15:00–19:00；週二、週三 10:30–13:50、15:00–20:00；週四、週五 10:30–13:50、16:00–19:00；週六不定休、週日公休（官方 iCHEF 訂餐頁）",
+    "evidence": "店家官方 iCHEF 線上訂餐頁（地址 桃園市蘆竹區洛陽街1號、電話 0968480176）提醒事項：「如不便自取需外送，結帳前備註『外送地址、時間』給我們即可為您安排外送呦。2公里內訂購滿$250免運費外送。3公里內訂購滿$500免運費外送。3公里以上外送區域電話、官方Line聯繫詢問哦！」外送訂單須加購提袋 $2。下單前請先來電確認。",
+    "source": "https://shop.ichefpos.com/store/eMZb8lt8/ordering；Checked: 2026-12-15",
+    "checkedAt": "2026-12-15",
+    "chain": false,
+    "featured": false,
+    "origin": "ichef-daily-20261215",
+    "confidence": "high",
+    "deliveryMinType": "amount",
+    "deliveryMinValue": 250,
+    "deliveryMinLabel": "2公里內滿 $250 免運",
+    "deliverySummary": "官方 iCHEF 訂餐頁：2 公里內滿 $250 免運外送；3 公里內滿 $500 免運外送；3 公里以上請電話或官方 LINE 詢問（結帳前備註外送地址、時間）",
+    "menu": {
+      "items": [
+        {
+          "name": "味增湯",
+          "price": 25,
+          "category": "暖心湯品"
+        },
+        {
+          "name": "味增蛋花湯",
+          "price": 40,
+          "category": "暖心湯品"
+        },
+        {
+          "name": "清蒸鯛魚",
+          "price": 145,
+          "category": "New! 新品推薦"
+        },
+        {
+          "name": "羅勒青醬雞胸",
+          "price": 140,
+          "category": "New! 新品推薦"
+        },
+        {
+          "name": "韓式辣醬雞胸",
+          "price": 140,
+          "category": "New! 新品推薦"
+        },
+        {
+          "name": "香烤薄鹽挪威鯖魚",
+          "price": 195,
+          "category": "店長推推 ◉‿◉"
+        },
+        {
+          "name": "蔥香油雞腿",
+          "price": 160,
+          "category": "店長推推 ◉‿◉"
+        },
+        {
+          "name": "高蛋白質雙拼",
+          "price": 150,
+          "category": "店長推推 ◉‿◉"
+        },
+        {
+          "name": "醬燒豆腐（方便素）",
+          "price": 99,
+          "category": "主廚料理方餐盒"
+        },
+        {
+          "name": "輕沙茶豬肉",
+          "price": 135,
+          "category": "主廚料理方餐盒"
+        },
+        {
+          "name": "香烤薄鹽鯖魚（¼隻）",
+          "price": 135,
+          "category": "主廚料理方餐盒"
+        },
+        {
+          "name": "日式壽喜牛肉",
+          "price": 145,
+          "category": "主廚料理方餐盒"
+        },
+        {
+          "name": "馬鈴薯燉牛筋（週三限量供應）",
+          "price": 155,
+          "category": "主廚料理方餐盒"
+        },
+        {
+          "name": "檸檬椒鹽雞腿排",
+          "price": 155,
+          "category": "主廚料理方餐盒"
+        },
+        {
+          "name": "台式蔥鹽醬雞胸",
+          "price": 140,
+          "category": "舒肥雞胸方餐盒"
+        },
+        {
+          "name": "黑胡椒鹽味雞胸",
+          "price": 140,
+          "category": "舒肥雞胸方餐盒"
+        },
+        {
+          "name": "客家桔醬雞胸",
+          "price": 140,
+          "category": "舒肥雞胸方餐盒"
+        },
+        {
+          "name": "香檸薄鹽烤鮭魚",
+          "price": 205,
+          "category": "澎湃圓餐盒"
+        },
+        {
+          "name": "嫩煎舒肥板腱牛排",
+          "price": 205,
+          "category": "澎湃圓餐盒"
+        },
+        {
+          "name": "舒肥牛雞雙拼（舒肥牛排+黑胡椒舒肥雞胸）",
+          "price": 205,
+          "category": "澎湃圓餐盒"
+        },
+        {
+          "name": "海陸雞魚雙拼(鯖魚+黑胡椒舒肥雞胸）",
+          "price": 195,
+          "category": "澎湃圓餐盒"
+        },
+        {
+          "name": "紹興醉雞腿",
+          "price": 165,
+          "category": "澎湃圓餐盒"
+        },
+        {
+          "name": "夏季限定-涼拌泰式酸辣豬肉",
+          "price": 150,
+          "category": "澎湃圓餐盒"
+        },
+        {
+          "name": "冬季限定-蒜香牛五花",
+          "price": 155,
+          "category": "澎湃圓餐盒"
+        },
+        {
+          "name": "單點-醬燒豆腐",
+          "price": 35,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "單點-黑胡椒鹽味雞胸",
+          "price": 65,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "單點-蔥鹽醬雞胸",
+          "price": 65,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "單點-韓式辣醬雞胸",
+          "price": 65,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "單點-客家桔醬雞胸",
+          "price": 65,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "單點-檸檬椒鹽雞腿排",
+          "price": 85,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "單點-香烤薄鹽鯖魚",
+          "price": 115,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "單點-鮭魚",
+          "price": 120,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "單點-牛排",
+          "price": 120,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "單點-滷蛋",
+          "price": 15,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "單點-黑米飯（180g）",
+          "price": 20,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "單點-地瓜泥(2球)",
+          "price": 20,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "單點-溏心蛋",
+          "price": 25,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "加菜",
+          "price": 30,
+          "category": "餐盒單點"
+        },
+        {
+          "name": "凍頂烏龍茶",
+          "price": 30,
+          "category": "無糖冷泡茶（600ml）"
+        },
+        {
+          "name": "18號紅玉紅茶",
+          "price": 30,
+          "category": "無糖冷泡茶（600ml）"
+        },
+        {
+          "name": "四季春茶",
+          "price": 30,
+          "category": "無糖冷泡茶（600ml）"
+        },
+        {
+          "name": "任選7樣配菜",
+          "price": 160,
+          "category": "(15:00後供應) 鮮肉天雞-套餐"
+        },
+        {
+          "name": "小資餐-雞翅",
+          "price": 160,
+          "category": "(15:00後供應) 鮮肉天雞-套餐"
+        },
+        {
+          "name": "小資餐-雞胸",
+          "price": 160,
+          "category": "(15:00後供應) 鮮肉天雞-套餐"
+        },
+        {
+          "name": "雞腿餐",
+          "price": 220,
+          "category": "(15:00後供應) 鮮肉天雞-套餐"
+        },
+        {
+          "name": "小肚餐",
+          "price": 220,
+          "category": "(15:00後供應) 鮮肉天雞-套餐"
+        },
+        {
+          "name": "大肚餐",
+          "price": 440,
+          "category": "(15:00後供應) 鮮肉天雞-套餐"
+        },
+        {
+          "name": "油雞腿(半隻)",
+          "price": 130,
+          "category": "鮮肉天雞-雞肉單點區"
+        },
+        {
+          "name": "油雞腿(1隻)",
+          "price": 240,
+          "category": "鮮肉天雞-雞肉單點區"
+        },
+        {
+          "name": "單點-油雞胸(1片)",
+          "price": 110,
+          "category": "鮮肉天雞-雞肉單點區"
+        },
+        {
+          "name": "油雞翅(1隻)",
+          "price": 45,
+          "category": "鮮肉天雞-雞肉單點區"
+        },
+        {
+          "name": "油雞翅(4隻)",
+          "price": 160,
+          "category": "鮮肉天雞-雞肉單點區"
+        },
+        {
+          "name": "蒸煮麵",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "黑木耳",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "水蓮",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "高麗菜",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "小黃瓜",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "豆皮",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "脆筍片",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "海帶芽",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "蓮藕",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "龍鬚菜",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "金針菇",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "白蘿蔔",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "紅蘿蔔",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "蘋果",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "洋蔥",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "花椰菜",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "杏包菇",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "甜椒",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "玉米筍",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "四季豆",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "苦瓜",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "蟹味棒",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "馬鈴薯",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "娃娃菜",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "甜不辣",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "米血糕",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "百頁豆腐",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "貢丸",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "小豆干",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "海帶",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "蒟蒻捲",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "雞冠",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "雞胗",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "雞心",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "大溪黑豆干",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "皮蛋",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "溏心蛋",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "豬耳朵",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "豆干絲",
+          "price": 25,
+          "category": "鮮肉天雞-單點蔬菜滷味區（請先選擇口味，若無選擇皆以蔥油椒鹽調製）"
+        },
+        {
+          "name": "泰式清檸打拋豬(微辣)",
+          "price": 135,
+          "category": "---週五限定主廚特製---"
+        },
+        {
+          "name": "舒肥雞胸蔬菜通心冷麵",
+          "price": 119,
+          "category": "夏日限定-蔬菜通心冷麵"
+        },
+        {
+          "name": "醬燒豆腐蔬菜通心冷麵",
+          "price": 109,
+          "category": "夏日限定-蔬菜通心冷麵"
+        },
+        {
+          "name": "泰式豬肉蔬菜通心冷麵*附泰式醬",
+          "price": 135,
+          "category": "夏日限定-蔬菜通心冷麵"
+        }
+      ],
+      "source": "https://shop.ichefpos.com/store/eMZb8lt8/ordering",
+      "fetchedOn": "2026-12-15",
+      "total": 95
+    },
+    "menuSource": "https://shop.ichefpos.com/store/eMZb8lt8/ordering",
+    "menuCheckedAt": "2026-12-15",
+    "imageUrl": "https://zisong.tw/assets/shops/ichef-pierbox-luzhu.webp",
+    "imageSource": "https://shop.ichefpos.com/store/eMZb8lt8/ordering",
+    "imageOriginal": "https://s3-ap-northeast-1.amazonaws.com/ichef-images/7700d070-2320-4c95-ba64-22fcbf9d9c05/57513ccc-df26-11f1-9b30-0242ac110002.jpeg?channel=online-restaurant",
+    "imageCheckedAt": "2026-12-16"
   }
 ]
