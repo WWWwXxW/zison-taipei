@@ -41,4 +41,17 @@
       slot.classList.remove('featured-has-rail');
     }
   });
+
+  // 2026-12-18: 同區店頁「同區也能直接跟店家訂」最前面的同區精選，同樣依 start／end 顯示或隱藏。
+  document.querySelectorAll('[data-rel-featured]').forEach(function (box) {
+    var shown = 0;
+    box.querySelectorAll('.rel-feat-card').forEach(function (card) {
+      var start = card.getAttribute('data-featured-start') || '';
+      var end = card.getAttribute('data-featured-end') || '';
+      var on = (!start || today >= start) && (!end || today <= end);
+      card.hidden = !on;
+      if (on) shown += 1;
+    });
+    box.hidden = shown === 0;
+  });
 })();
