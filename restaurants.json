@@ -3996,7 +3996,96 @@
     "imageUrl": "https://zisong.tw/assets/shops/cg-72.webp",
     "imageSource": "https://www.sweetriceball.tw/",
     "imageOriginal": "https://www.sweetriceball.tw/assets/images/topa-480x480.jpg",
-    "imageCheckedAt": "2026-10-28"
+    "imageCheckedAt": "2026-10-28",
+    "menu": {
+      "items": [
+        {
+          "name": "紅豆、湯圓",
+          "price": 100
+        },
+        {
+          "name": "紅豆、芋圓",
+          "price": 100
+        },
+        {
+          "name": "紅豆、蓮子、湯圓",
+          "price": 105
+        },
+        {
+          "name": "紅豆、花生、芋塊、湯圓",
+          "price": 110
+        },
+        {
+          "name": "紅豆、花生、蓮子、芋圓",
+          "price": 110
+        },
+        {
+          "name": "紅豆、芋塊、白木耳、湯圓",
+          "price": 110
+        },
+        {
+          "name": "紅豆、蓮子、白木耳、湯圓",
+          "price": 110
+        },
+        {
+          "name": "花生、湯圓",
+          "price": 100
+        },
+        {
+          "name": "花生、芋圓",
+          "price": 100
+        },
+        {
+          "name": "花生、芋頭、湯圓",
+          "price": 105
+        },
+        {
+          "name": "花生、蓮子、白木耳、湯圓",
+          "price": 110
+        },
+        {
+          "name": "燒麻糬（甜、鹹、辣、綜合）2粒",
+          "price": 110
+        },
+        {
+          "name": "四果湯（綠豆、麥片、芋塊、湯圓）",
+          "price": 110
+        },
+        {
+          "name": "綠豆、蓮子、白木耳、湯圓",
+          "price": 110
+        },
+        {
+          "name": "蓮子、芋塊、白木耳、湯圓",
+          "price": 110
+        },
+        {
+          "name": "福圓、綠豆、西米露、芋圓",
+          "price": 110
+        },
+        {
+          "name": "福圓、芋塊、白木耳、湯圓",
+          "price": 110
+        },
+        {
+          "name": "福圓、蓮子、白木耳、湯圓",
+          "price": 110
+        },
+        {
+          "name": "穹林露",
+          "price": 150
+        },
+        {
+          "name": "花豆、綠豆、鳳梨、湯圓（夏季限定）",
+          "price": 120
+        }
+      ],
+      "source": "https://www.sweetriceball.tw/e-3-out.jpg",
+      "fetchedOn": "2026-12-18",
+      "total": 20
+    },
+    "menuSource": "https://www.sweetriceball.tw/e-3-out.jpg",
+    "menuCheckedAt": "2026-12-18"
   },
   {
     "id": "cg-73",
@@ -87271,62 +87360,62 @@
         {
           "name": "經典原味",
           "price": 55,
-          "category": "早餐定點在三重區大智街248號，可用LINE和FB或熊貓、Uber訂購"
+          "category": "早餐定點在三重區大智街248號，可用LINE和FB訂購"
         },
         {
           "name": "龍蝦沙拉",
           "price": 75,
-          "category": "早餐定點在三重區大智街248號，可用LINE和FB或熊貓、Uber訂購"
+          "category": "早餐定點在三重區大智街248號，可用LINE和FB訂購"
         },
         {
           "name": "嫰煎雞腿",
           "price": 75,
-          "category": "早餐定點在三重區大智街248號，可用LINE和FB或熊貓、Uber訂購"
+          "category": "早餐定點在三重區大智街248號，可用LINE和FB訂購"
         },
         {
           "name": "酥炸魚排",
           "price": 85,
-          "category": "早餐定點在三重區大智街248號，可用LINE和FB或熊貓、Uber訂購"
+          "category": "早餐定點在三重區大智街248號，可用LINE和FB訂購"
         },
         {
           "name": "辣炒酸菜",
           "price": 65,
-          "category": "早餐定點在三重區大智街248號，可用LINE和FB或熊貓、Uber訂購"
+          "category": "早餐定點在三重區大智街248號，可用LINE和FB訂購"
         },
         {
           "name": "昆布佃煮",
           "price": 70,
-          "category": "早餐定點在三重區大智街248號，可用LINE和FB或熊貓、Uber訂購"
+          "category": "早餐定點在三重區大智街248號，可用LINE和FB訂購"
         },
         {
           "name": "炙燒起司",
           "price": 65,
-          "category": "早餐定點在三重區大智街248號，可用LINE和FB或熊貓、Uber訂購"
+          "category": "早餐定點在三重區大智街248號，可用LINE和FB訂購"
         },
         {
           "name": "德式香腸",
           "price": 75,
-          "category": "早餐定點在三重區大智街248號，可用LINE和FB或熊貓、Uber訂購"
+          "category": "早餐定點在三重區大智街248號，可用LINE和FB訂購"
         },
         {
           "name": "明太子醬",
           "price": 75,
-          "category": "早餐定點在三重區大智街248號，可用LINE和FB或熊貓、Uber訂購"
+          "category": "早餐定點在三重區大智街248號，可用LINE和FB訂購"
         },
         {
           "name": "水嫩櫛瓜",
           "price": 70,
-          "category": "早餐定點在三重區大智街248號，可用LINE和FB或熊貓、Uber訂購"
+          "category": "早餐定點在三重區大智街248號，可用LINE和FB訂購"
         },
         {
           "name": "皮蛋辣椒醬",
           "price": 70,
-          "category": "早餐定點在三重區大智街248號，可用LINE和FB或熊貓、Uber訂購"
+          "category": "早餐定點在三重區大智街248號，可用LINE和FB訂購"
         },
         {
           "name": "巧克力熔岩雞腿",
           "price": 100,
-          "category": "早餐定點在三重區大智街248號，可用LINE和FB或熊貓、Uber訂購"
+          "category": "早餐定點在三重區大智街248號，可用LINE和FB訂購"
         },
         {
           "name": "嫰煎大雞腿",
@@ -159693,7 +159782,7 @@
   {
     "id": "ty-scout-lead-56",
     "slug": "國鼎海鮮鵝肉火鍋",
-    "name": "國鼎海鮮鵝肉火鍋（八德；與 #47 雙舖）",
+    "name": "國鼎海鮮鵝肉火鍋（八德）",
     "city": "桃園市",
     "district": "八德區",
     "cuisine": "火鍋／烤物",
@@ -176953,132 +177042,6 @@
     "phone": "03-657-3838",
     "address": "縣政十三路162號",
     "deliverySummary": "三公里內或台元科學園區滿$600元；新竹科學園區滿$1600~$2000元"
-  },
-  {
-    "id": "hc-scout-lead-40",
-    "slug": "醍醐味豬腳飯",
-    "name": "醍醐味豬腳飯（光復店）",
-    "city": "新竹市",
-    "district": "東區",
-    "cuisine": "豬腳飯／便當",
-    "cuisineTags": [
-      "豬腳飯",
-      "便當"
-    ],
-    "chain": false,
-    "featured": false,
-    "origin": "scout",
-    "confidence": "medium",
-    "checkedAt": "2026-11-24",
-    "deliveryMinType": "quantity",
-    "deliveryMinValue": 5,
-    "deliveryMinLabel": "滿 5 個",
-    "freeDeliveryThreshold": null,
-    "deliveryFee": null,
-    "evidence": "目錄／食記：科學園區附近滿5個便當可外送（另有文寫 7–10 份）（2026-11-24 核對：訂便當網店家頁已下架，外送條件與菜單請先來電確認。）",
-    "source": "dinbendon／目錄彙整",
-    "phone": "03-563-2330",
-    "address": "光復路一段316號",
-    "menu": {
-      "items": [
-        {
-          "name": "醍醐味腿庫",
-          "price": 105,
-          "category": "飯類"
-        },
-        {
-          "name": "醍醐味豬腳中段",
-          "price": 100,
-          "category": "飯類"
-        },
-        {
-          "name": "醍醐豬腳蹄",
-          "price": 90,
-          "category": "飯類"
-        },
-        {
-          "name": "醍醐控肉",
-          "price": 100,
-          "category": "飯類"
-        },
-        {
-          "name": "醍醐滷排骨",
-          "price": 90,
-          "category": "飯類"
-        },
-        {
-          "name": "醍醐滷雞腿",
-          "price": 105,
-          "category": "飯類"
-        },
-        {
-          "name": "醍醐炸排骨",
-          "price": 95,
-          "category": "飯類"
-        },
-        {
-          "name": "醍醐炸雞排",
-          "price": 95,
-          "category": "飯類"
-        },
-        {
-          "name": "滷肉飯便當",
-          "price": 70,
-          "category": "飯類"
-        },
-        {
-          "name": "鹽烤鯖魚便當",
-          "price": 95,
-          "category": "飯類"
-        },
-        {
-          "name": "豬腳中段",
-          "price": 65,
-          "category": "單點"
-        },
-        {
-          "name": "豬腳腿庫",
-          "price": 70,
-          "category": "單點"
-        },
-        {
-          "name": "豬腳腳蹄",
-          "price": 55,
-          "category": "單點"
-        },
-        {
-          "name": "滷雞腿",
-          "price": 65,
-          "category": "單點"
-        },
-        {
-          "name": "控肉",
-          "price": 60,
-          "category": "單點"
-        },
-        {
-          "name": "雞排",
-          "price": 60,
-          "category": "單點"
-        },
-        {
-          "name": "炸排骨",
-          "price": 60,
-          "category": "單點"
-        },
-        {
-          "name": "滷排骨",
-          "price": 60,
-          "category": "單點"
-        }
-      ],
-      "source": "",
-      "fetchedOn": "2026-10-22",
-      "sourceUpdated": "2022-11-30",
-      "note": "原菜單取自訂便當網，該頁 2026-11-24 已下架，價格可能已變，訂餐前請電話向店家確認。"
-    },
-    "menuCheckedAt": "2026-10-22",
-    "deliverySummary": "5 個以上就外送"
   },
   {
     "id": "hc-scout-lead-41",

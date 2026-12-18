@@ -840,6 +840,8 @@
 
   /** Shops removed on 2026-10-22 (no verifiable source, or closed) -> their district listing. */
   var HIDDEN_SHOPS = {
+    /* 2026-12-18 closed/moved — accuracy spot-check: 訂便當網 shop=62132 404, 原址光復路一段316號現為悟饕池上飯包新竹光復店 */
+    'hc-scout-lead-40': 'district/hsinchu-east.html',
     /* 2026-12-12 pre-order-only (需前一天預訂) / courier-only — not same-day */
     'dbd-349718': 'guide/neihu-delivery.html',
     'dbd-362485': 'guide/neihu-delivery.html',
