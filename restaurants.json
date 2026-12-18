@@ -679661,5 +679661,285 @@
     "menuSource": "https://dinbendon.net/do/idine?shop=652597",
     "menuCheckedAt": "2026-12-17",
     "deliverySummary": "滿 $800 可外送"
+  },
+  {
+    "id": "menglu-guandu",
+    "slug": "蒙滷食堂-關渡店",
+    "name": "蒙滷食堂 關渡店",
+    "district": "北投區",
+    "address": "中央北路4段469號",
+    "cuisine": "滷味／鍋物／麵食",
+    "cuisineTags": [
+      "滷味",
+      "鍋物",
+      "麵食",
+      "食堂"
+    ],
+    "phone": "02-2732-0440",
+    "hours": "週一～週六 11:30–14:00、17:30–20:30（週日公休）",
+    "evidence": "創辦人 2026-12-17 提供店家官方菜單照：滿 $800 以上可外送，中午訂餐請於 10:30 前來電訂購（當天電話直接訂餐）；地址 台北市北投區中央北路4段469號、電話 02-2732-0440。Google 評分 4.4 星（293 則評論，2026-12-17 查詢確認營業中）。下單前請先來電確認。",
+    "source": "店家官方菜單照（創辦人提供）；Google 地圖資料",
+    "checkedAt": "2026-12-17",
+    "chain": false,
+    "featured": false,
+    "origin": "founder-20261217",
+    "confidence": "high",
+    "deliveryMinType": "amount",
+    "deliveryMinValue": 800,
+    "deliveryMinLabel": "滿 $800 以上可外送；中午訂餐請於 10:30 前來電訂購",
+    "city": "台北市",
+    "orderChannel": "phone",
+    "menu": {
+      "items": [
+        {
+          "name": "船員鍋",
+          "price": 350,
+          "category": "鍋類（附白飯或王子麵；清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "鱸魚鍋",
+          "price": 260,
+          "category": "鍋類（附白飯或王子麵；清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "牛肉鍋",
+          "price": 220,
+          "category": "鍋類（附白飯或王子麵；清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "海鮮鍋",
+          "price": 220,
+          "category": "鍋類（附白飯或王子麵；清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "豬肉鍋",
+          "price": 200,
+          "category": "鍋類（附白飯或王子麵；清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "鴨血鍋",
+          "price": 200,
+          "category": "鍋類（附白飯或王子麵；清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "菇菇鍋",
+          "price": 200,
+          "category": "鍋類（附白飯或王子麵；清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "叉燒肉麵",
+          "price": 150,
+          "category": "湯麵（清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "蹄膀肉麵",
+          "price": 160,
+          "category": "湯麵（清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "鮮蝦麵",
+          "price": 120,
+          "category": "湯麵（清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "黑輪麵",
+          "price": 100,
+          "category": "湯麵（清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "菇菇麵",
+          "price": 110,
+          "category": "湯麵（清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "鴨血麵",
+          "price": 110,
+          "category": "湯麵（清香／微辣／小辣／中辣／麻辣）"
+        },
+        {
+          "name": "蹄膀肉飯",
+          "price": 140,
+          "category": "飯類（燴飯均以微辣調理）"
+        },
+        {
+          "name": "牛肉燴飯",
+          "price": 130,
+          "category": "飯類（燴飯均以微辣調理）"
+        },
+        {
+          "name": "鮮蝦燴飯",
+          "price": 130,
+          "category": "飯類（燴飯均以微辣調理）"
+        },
+        {
+          "name": "豬肉燴飯",
+          "price": 130,
+          "category": "飯類（燴飯均以微辣調理）"
+        },
+        {
+          "name": "菇菇燴飯",
+          "price": 130,
+          "category": "飯類（燴飯均以微辣調理）"
+        },
+        {
+          "name": "牛肉炒拉麵",
+          "price": 130,
+          "category": "炒拉麵（微辣調理）"
+        },
+        {
+          "name": "豬肉炒拉麵",
+          "price": 130,
+          "category": "炒拉麵（微辣調理）"
+        },
+        {
+          "name": "海鮮炒拉麵",
+          "price": 130,
+          "category": "炒拉麵（微辣調理）"
+        },
+        {
+          "name": "菇菇炒拉麵",
+          "price": 130,
+          "category": "炒拉麵（微辣調理）"
+        },
+        {
+          "name": "牛肉炒泡麵",
+          "price": 100,
+          "category": "炒泡麵（微辣調理）"
+        },
+        {
+          "name": "海鮮炒泡麵",
+          "price": 100,
+          "category": "炒泡麵（微辣調理）"
+        },
+        {
+          "name": "豬肉炒泡麵",
+          "price": 100,
+          "category": "炒泡麵（微辣調理）"
+        },
+        {
+          "name": "菇菇炒泡麵",
+          "price": 100,
+          "category": "炒泡麵（微辣調理）"
+        },
+        {
+          "name": "牛肉",
+          "price": 80,
+          "category": "加點"
+        },
+        {
+          "name": "豬肉",
+          "price": 60,
+          "category": "加點"
+        },
+        {
+          "name": "蛤蜊",
+          "price": 50,
+          "category": "加點"
+        },
+        {
+          "name": "菇菇",
+          "price": 50,
+          "category": "加點"
+        },
+        {
+          "name": "鴨血",
+          "price": 40,
+          "category": "加點"
+        },
+        {
+          "name": "皮蛋",
+          "price": 20,
+          "category": "加點"
+        },
+        {
+          "name": "白蛋",
+          "price": 20,
+          "category": "加點"
+        },
+        {
+          "name": "青菜",
+          "price": 20,
+          "category": "加點"
+        },
+        {
+          "name": "飯/王子麵",
+          "price": 10,
+          "category": "加點"
+        },
+        {
+          "name": "鱸魚湯",
+          "price": 170,
+          "category": "湯"
+        },
+        {
+          "name": "蛤仔湯",
+          "price": 70,
+          "category": "湯"
+        },
+        {
+          "name": "菇菇湯",
+          "price": 80,
+          "category": "湯"
+        },
+        {
+          "name": "青菜湯",
+          "price": 50,
+          "category": "湯"
+        },
+        {
+          "name": "獅子頭",
+          "price": 80,
+          "category": "冷凍類"
+        },
+        {
+          "name": "滷蹄膀",
+          "price": 90,
+          "category": "冷凍類"
+        },
+        {
+          "name": "麻辣湯底",
+          "price": 80,
+          "category": "冷凍類"
+        },
+        {
+          "name": "清香湯底",
+          "price": 70,
+          "category": "冷凍類"
+        },
+        {
+          "name": "叉燒肉",
+          "price": 80,
+          "category": "小菜"
+        },
+        {
+          "name": "蹄膀肉",
+          "price": 90,
+          "category": "小菜"
+        },
+        {
+          "name": "滷豆皮",
+          "price": 40,
+          "category": "小菜"
+        },
+        {
+          "name": "涼拌黑木耳",
+          "price": 40,
+          "category": "小菜"
+        },
+        {
+          "name": "花干",
+          "price": 40,
+          "category": "小菜"
+        }
+      ],
+      "source": "店家官方菜單照（創辦人提供）",
+      "fetchedOn": "2026-12-17",
+      "total": 48
+    },
+    "menuSource": "店家官方菜單照（創辦人提供）",
+    "menuCheckedAt": "2026-12-17",
+    "deliverySummary": "滿 $800 以上可外送；中午訂餐請於 10:30 前來電訂購",
+    "googleRating": 4.4,
+    "googleReviewCount": 293
   }
 ]
