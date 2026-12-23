@@ -49049,10 +49049,13 @@
     "origin": "scout",
     "confidence": "medium",
     "hours": "午餐、晚餐時段；以店家回覆為準",
-    "evidence": "訂便當網公用頁明示：提前一天或當日 10:30 前、滿$1000且約3km免運可外送；電話＋LINE 訂餐；內湖路一段323巷4弄16號",
-    "source": "dinbendon shop=392311／576794 交叉",
-    "checkedAt": "2026-09-21",
+    "evidence": "訂便當網店家頁 shop=604973（2026-12-23 開啟）：店名「隨主飡法式水煮專賣-內湖/東湖」、地址內湖路一段323巷4弄16號、公告「2家都是3便當3公里內外送」；訂便當網公用頁明示：提前一天或當日 10:30 前、滿$1000且約3km免運可外送；電話＋LINE 訂餐；內湖路一段323巷4弄16號",
+    "source": "dinbendon shop=392311／576794 交叉；dinbendon shop=604973（2026-12-23）",
+    "checkedAt": "2026-12-23",
     "phone": "0986-879-968",
+    "orderUrl": "https://dinbendon.net/do/idine?shop=604973",
+    "range": "3 公里內（訂便當網店家公告）",
+    "terms": "訂便當網店家公告「2家都是3便當3公里內外送」：3 個便當以上、3 公里內外送；另公開資料寫提前一天或當日 10:30 前訂，滿 $1,000、約 3 公里內免運",
     "address": "內湖路一段323巷4弄16號",
     "deliveryMinType": null,
     "deliveryMinValue": null,
@@ -49205,7 +49208,7 @@
     "menuSource": "https://www.dinbendon.net/do/idine?shop=392311",
     "menuCheckedAt": "2026-10-22",
     "officialUrl": "https://www.facebook.com/%E9%9A%A8%E4%B8%BB%E9%A3%A1%E6%B3%95%E5%BC%8F%E6%B0%B4%E7%85%AE%E5%B0%88%E8%B3%A3-%E5%8F%B0%E5%8C%97%E5%85%A7%E6%B9%96%E5%BA%97-106180351036856/",
-    "deliverySummary": "提前一天或當日 10:30 前訂；滿 $1,000、約 3 公里內免運"
+    "deliverySummary": "3 個便當以上、3 公里內外送；提前一天或當日 10:30 前訂，滿 $1,000、約 3 公里內免運"
   },
   {
     "id": "scout-b9-203",
@@ -98062,178 +98065,6 @@
     "menuSource": "https://www.dinbendon.net/do/idine?shop=431491",
     "menuCheckedAt": "2026-10-22",
     "deliverySummary": "滿 $500 外送"
-  },
-  {
-    "id": "nt-scout-lead-301",
-    "slug": "徐家雞腿飯便當店",
-    "name": "徐家雞腿飯便當店",
-    "district": "土城區",
-    "cuisine": "雞腿／便當",
-    "cuisineTags": [
-      "雞腿",
-      "便當"
-    ],
-    "chain": false,
-    "featured": false,
-    "origin": "scout",
-    "confidence": "high",
-    "checkedAt": "2026-09-22",
-    "deliveryMinType": null,
-    "deliveryMinValue": null,
-    "deliveryMinLabel": null,
-    "freeDeliveryThreshold": null,
-    "deliveryFee": null,
-    "evidence": "訂便當網店家介紹：20個以上，須前一天訂購",
-    "source": "dinbendon shop=467850",
-    "orderUrl": "https://www.dinbendon.net/do/idine?shop=467850",
-    "phone": "02-2262-5838",
-    "address": "土城區中央路二段348號",
-    "city": "新北市",
-    "menu": {
-      "items": [
-        {
-          "name": "炸排骨飯",
-          "price": 100,
-          "category": "便當"
-        },
-        {
-          "name": "本壘板雞排飯",
-          "price": 130,
-          "category": "便當"
-        },
-        {
-          "name": "香酥雞腿飯",
-          "price": 105,
-          "category": "便當"
-        },
-        {
-          "name": "滷排骨飯",
-          "price": 100,
-          "category": "便當"
-        },
-        {
-          "name": "爌肉飯",
-          "price": 90,
-          "category": "便當"
-        },
-        {
-          "name": "椒麻雞飯",
-          "price": 130,
-          "category": "便當"
-        },
-        {
-          "name": "宮保雞丁飯",
-          "price": 90,
-          "category": "便當"
-        },
-        {
-          "name": "蔥爆豬肉飯",
-          "price": 90,
-          "category": "便當"
-        },
-        {
-          "name": "烤薄鹽鯖魚飯",
-          "price": 110,
-          "category": "便當"
-        },
-        {
-          "name": "烤雞腿飯",
-          "price": 115,
-          "category": "便當"
-        },
-        {
-          "name": "烤雞排飯",
-          "price": 130,
-          "category": "便當"
-        },
-        {
-          "name": "烤腿排飯",
-          "price": 115,
-          "category": "便當"
-        },
-        {
-          "name": "烤排骨飯",
-          "price": 105,
-          "category": "便當"
-        },
-        {
-          "name": "菜飯",
-          "price": 65,
-          "category": "便當"
-        },
-        {
-          "name": "炸排骨一塊",
-          "price": 70,
-          "category": "單點"
-        },
-        {
-          "name": "本壘板雞排一塊",
-          "price": 80,
-          "category": "單點"
-        },
-        {
-          "name": "香酥雞腿一隻",
-          "price": 70,
-          "category": "單點"
-        },
-        {
-          "name": "滷排骨一塊",
-          "price": 70,
-          "category": "單點"
-        },
-        {
-          "name": "爌肉一份",
-          "price": 50,
-          "category": "單點"
-        },
-        {
-          "name": "椒麻雞一份",
-          "price": 80,
-          "category": "單點"
-        },
-        {
-          "name": "宮保雞丁一份",
-          "price": 50,
-          "category": "單點"
-        },
-        {
-          "name": "蔥爆豬肉一份",
-          "price": 50,
-          "category": "單點"
-        },
-        {
-          "name": "烤薄鹽鯖魚一份",
-          "price": 65,
-          "category": "單點"
-        },
-        {
-          "name": "烤雞腿一隻",
-          "price": 80,
-          "category": "單點"
-        },
-        {
-          "name": "烤雞排一塊",
-          "price": 80,
-          "category": "單點"
-        },
-        {
-          "name": "烤腿排一塊",
-          "price": 70,
-          "category": "單點"
-        },
-        {
-          "name": "烤排骨一塊",
-          "price": 70,
-          "category": "單點"
-        }
-      ],
-      "source": "https://www.dinbendon.net/do/idine?shop=467850",
-      "fetchedOn": "2026-10-22",
-      "sourceUpdated": "2023-10-31"
-    },
-    "menuSource": "https://www.dinbendon.net/do/idine?shop=467850",
-    "menuCheckedAt": "2026-10-22",
-    "deliverySummary": "20 個以上須前一天訂購（少量能否外送請先電話問店家）"
   },
   {
     "id": "nt-scout-lead-302",
@@ -160011,6 +159842,7 @@
     "orderUrl": "https://fengji.oddle.me/zh_TW/stores?el=true",
     "phone": "03-3012152",
     "address": "桃園區莊敬路二段108號",
+    "hours": "自取 週一至五、週日 10:30–20:00；外送 週一至五、週日 11:00–20:00；週六公休",
     "imageUrl": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/06eea1.jpg",
     "imageSource": "https://fengji.oddle.me/zh_TW/stores?el=true",
     "imageOriginal": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/06eea1.jpg",
