@@ -202817,14 +202817,14 @@
     "featured": false,
     "origin": "scout",
     "confidence": "medium",
-    "checkedAt": "2026-09-22",
+    "checkedAt": "2026-12-24",
     "deliveryMinType": null,
     "deliveryMinValue": null,
     "deliveryMinLabel": null,
     "freeDeliveryThreshold": null,
     "deliveryFee": null,
-    "evidence": "同 Ocard 店家公告：「30份以上」外送請電話連繫",
-    "source": "Ocard Chrome dump 2026-09-22",
+    "evidence": "Ocard 線上點餐（2026-12-24 查）目前僅顯示自取、未開放外送時段；公告「如有大量訂單需求（30份以上），煩請提前致電門市預購」，未寫明外送。訂購前請先致電 03-923-0732 確認是否提供當天外送。",
+    "source": "https://order.ocard.co/toymodel/wvgbWQ（Ocard 店家公告＋線上點餐時段，2026-12-24 查）",
     "orderUrl": "https://order.ocard.co/toymodel/wvgbWQ",
     "phone": "03-923-0732",
     "address": "員山村員山路一段192號",
@@ -242497,7 +242497,12 @@
       "source": "https://www.dinbendon.net/do/idine?shop=621665"
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=621665",
-    "deliverySummary": "5公里內滿600免運"
+    "deliverySummary": "5公里內滿600免運",
+    "imageUrl": "https://zisong.tw/assets/shops/zhubei-freeze-20261002-040.webp",
+    "imageSource": "https://fitnessmeal.tw66.com.tw/",
+    "imageOriginal": "https://s.web66.com.tw/_file/204423/piclist/pic1.png",
+    "imageCheckedAt": "2026-12-24",
+    "imageDish": "健康餐盒"
   },
   {
     "id": "zhubei-freeze-20261002-041",
@@ -243566,7 +243571,13 @@
       "source": "https://www.dinbendon.net/do/idine?shop=637448"
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=637448",
-    "deliverySummary": "高鐵二路這邊800元以上"
+    "deliverySummary": "高鐵二路這邊800元以上",
+    "imageUrl": "https://zisong.tw/assets/shops/zhubei-freeze-batch2-20261002-003.webp",
+    "imageSource": "https://www.8chu.com.tw/",
+    "imageOriginal": "https://www.8chu.com.tw/upload/20240627165921pa4c61.jpg",
+    "imageCheckedAt": "2026-12-24",
+    "imageKind": "brand",
+    "imageDish": "招牌燒肉弁当"
   },
   {
     "id": "zhubei-freeze-batch2-20261002-004",
@@ -246531,7 +246542,13 @@
       "source": "https://www.dinbendon.net/do/idine?shop=394890"
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=394890",
-    "deliverySummary": "台元科技園區滿 1000"
+    "deliverySummary": "台元科技園區滿 1000",
+    "imageUrl": "https://zisong.tw/assets/shops/zhubei-freeze-batch2-20261002-029.webp",
+    "imageSource": "https://www.chuan-niu.com/paper/services_index.php?title_id=14891",
+    "imageOriginal": "https://pic03.eapple.com.tw/chuanniu/1p_1.jpg",
+    "imageCheckedAt": "2026-12-24",
+    "imageKind": "brand",
+    "imageDish": "極盛牛肉丼飯"
   },
   {
     "id": "zhubei-freeze-batch2-20261002-031",
@@ -287671,7 +287688,13 @@
       ]
     },
     "menuSource": "https://www.pizzahut.com.tw/order/",
-    "menuCheckedAt": "2026-10-24"
+    "menuCheckedAt": "2026-10-24",
+    "imageUrl": "https://zisong.tw/assets/shops/pizzahut-78.webp",
+    "imageSource": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=4",
+    "imageOriginal": "https://img.pizzahut.com.tw/w460/d1bbbd788f3c5dbdce0354e649a26580.jpg",
+    "imageCheckedAt": "2026-12-24",
+    "imageKind": "brand",
+    "imageDish": "五倍起司焗烤千層麵"
   },
   {
     "id": "pizzahut-281",
@@ -287864,7 +287887,13 @@
       ]
     },
     "menuSource": "https://www.pizzahut.com.tw/order/",
-    "menuCheckedAt": "2026-10-24"
+    "menuCheckedAt": "2026-10-24",
+    "imageUrl": "https://zisong.tw/assets/shops/pizzahut-281.webp",
+    "imageSource": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=4",
+    "imageOriginal": "https://img.pizzahut.com.tw/w460/720af7eb0f63505085e142b80d6c7a6c.jpg",
+    "imageCheckedAt": "2026-12-24",
+    "imageKind": "brand",
+    "imageDish": "紅醬嫩牛乳酪筆管麵"
   },
   {
     "id": "pizzahut-350",
@@ -379590,7 +379619,13 @@
         }
       ],
       "note": "價格取自肯德基官網美味菜單（未選門市）；官網訂購須知：外送不限金額、每筆外送費 $39、早餐時段不外送，實際單價以官網結帳頁為準。"
-    }
+    },
+    "imageUrl": "https://zisong.tw/assets/shops/kfc-twb562.webp",
+    "imageSource": "https://www.kfcclub.com.tw/menu",
+    "imageOriginal": "https://kfcoosfs.kfcclub.com.tw/1208-OLO%E9%A4%90%E5%9C%96-%E5%92%94%E5%95%A6%E7%88%86%E8%84%86%E9%9B%9E(%E4%B8%8D%E8%BE%A3).png",
+    "imageCheckedAt": "2026-12-24",
+    "imageKind": "brand",
+    "imageDish": "咔啦爆脆雞"
   },
   {
     "id": "kfc-twi144",
@@ -380091,7 +380126,13 @@
         }
       ],
       "note": "價格取自肯德基官網美味菜單（未選門市）；官網訂購須知：外送不限金額、每筆外送費 $39、早餐時段不外送，實際單價以官網結帳頁為準。"
-    }
+    },
+    "imageUrl": "https://zisong.tw/assets/shops/kfc-twi144.webp",
+    "imageSource": "https://www.kfcclub.com.tw/menu",
+    "imageOriginal": "https://kfcoosfs.kfcclub.com.tw/1208-OLO%E9%A4%90%E5%9C%96-%E5%8D%97%E6%B4%8B%E9%85%B8%E7%94%9C%E9%9B%99%E6%8B%BC%E9%BB%9E%E5%BF%83%E7%9B%92.png",
+    "imageCheckedAt": "2026-12-24",
+    "imageKind": "brand",
+    "imageDish": "雙拼點心盒"
   },
   {
     "id": "kfc-twi066",
@@ -527787,17 +527828,17 @@
     "id": "dbd-227864",
     "slug": "大方冰品-永吉",
     "name": "大方冰品(永吉)",
-    "district": "信義區",
-    "address": "永吉路330號",
+    "district": "南港區",
+    "address": "永吉路543號",
     "cuisine": "甜點",
     "cuisineTags": [
       "甜點"
     ],
     "phone": "02-2760-5285",
     "orderUrl": "https://dinbendon.net/do/idine?shop=227864",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送相關文字：「15杯外送」；店家頁地址 台北市信義區永吉路330號、電話 (02)2760-5285；店家資料最後更新 2026/01/21。下單前請先來電確認。",
-    "source": "https://dinbendon.net/do/idine?shop=227864；Checked: 2026-10-29",
-    "checkedAt": "2026-10-29",
+    "evidence": "2026-12-24 查：舊址永吉路330號（信義區）已於 2021-12-31 停業，約一個半月後遷至台北市南港區永吉路543號（後山埤站4號出口附近）；店家自己刊登的徵才頁（chickpt）打工地點為台北市南港區永吉路543號，愛食記店家資料同為永吉路543號、電話 (02)2760-5285 相同。訂便當網公開店家頁（共用頁，shop=227864，店家資料最後更新 2026/01/21）仍顯示舊址永吉路330號與外送文字「15杯外送」，新址是否照舊外送未能另行確認；下單前請先來電 02-2760-5285 確認。",
+    "source": "https://www.chickpt.com.tw/job-dqQ0MMgeW0oJ；https://ifoodie.com.tw/restaurant/559dd2dec03a103ee86cafcf-%E5%A4%A7%E6%96%B9%E5%86%B0%E5%93%81-%E6%B0%B8%E5%90%89%E5%BA%97；https://dinbendon.net/do/idine?shop=227864；Checked: 2026-12-24",
+    "checkedAt": "2026-12-24",
     "chain": false,
     "featured": false,
     "origin": "dbd-daily-20261029",
@@ -649733,15 +649774,15 @@
   },
   {
     "id": "tpb-huanqiu",
-    "source": "https://order.ocard.co/theproteinbox/mNdRvw；Checked: 2026-11-25",
-    "checkedAt": "2026-11-25",
+    "source": "https://order.ocard.co/theproteinbox/mNdRvw；Checked: 2026-12-24",
+    "checkedAt": "2026-12-24",
     "chain": true,
     "featured": false,
     "origin": "ocard-daily-20261125",
     "confidence": "high",
     "orderUrl": "https://order.ocard.co/theproteinbox/mNdRvw",
     "deliverySource": "https://order.ocard.co/theproteinbox/mNdRvw",
-    "deliveryCheckedAt": "2026-11-25",
+    "deliveryCheckedAt": "2026-12-24",
     "menuSource": "https://order.ocard.co/theproteinbox/mNdRvw",
     "menuCheckedAt": "2026-11-25",
     "city": "新北市",
@@ -649758,11 +649799,11 @@
     ],
     "phone": "02-2222-1925",
     "officialUrl": "https://order.ocard.co/theproteinbox/mNdRvw",
-    "evidence": "蛋白盒子品牌官方 Ocard 線上點餐頁（中和環球店，新北市中和區中山路三段134號，電話 02-2222-1925）外送說明：「運費90元，1公里內滿600元、1-2公里內滿800元、2-3公里內滿1200元則免運費，3公里以上或大量客製餐盒請來電洽詢」；線上外送距離上限 2 公里。下單前請先確認地址在外送範圍內。",
+    "evidence": "蛋白盒子品牌官方 Ocard 線上點餐頁（中和環球店，新北市中和區中山路三段134號，電話 02-2222-1925）外送說明（2026-12-24 查）：運費100元；1公里內滿600元、1-2公里內滿800元、2-3公里內滿1200元免運費；運送距離上限 3 公里，3 公里以上或大量客製餐盒請來電洽詢；當天線上有外送時段（11:00–20:00）。下單前請先確認地址在外送範圍內。",
     "deliveryMinType": "amount",
     "deliveryMinValue": 600,
     "deliveryMinLabel": "滿 $600 免運",
-    "deliverySummary": "官方訂餐頁：運費 $90；1 公里內滿 $600、1–2 公里滿 $800、2–3 公里滿 $1,200 免運（線上外送 2 公里內）；3 公里以上或大量客製餐盒請來電",
+    "deliverySummary": "官方訂餐頁：外送 3 公里內；1 公里內滿 $600 免運、1–2 公里滿 $800 免運、2–3 公里滿 $1,200 免運（未滿運費 $100）；超過 3 公里或大量客製餐盒請來電",
     "hours": "11:00–14:30、16:00–20:00（無公休）",
     "menu": {
       "items": [
