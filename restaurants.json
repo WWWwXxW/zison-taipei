@@ -242497,7 +242497,12 @@
       "source": "https://www.dinbendon.net/do/idine?shop=621665"
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=621665",
-    "deliverySummary": "5公里內滿600免運"
+    "deliverySummary": "5公里內滿600免運",
+    "imageUrl": "https://zisong.tw/assets/shops/zhubei-freeze-20261002-040.webp",
+    "imageSource": "https://fitnessmeal.tw66.com.tw/",
+    "imageOriginal": "https://s.web66.com.tw/_file/204423/piclist/pic1.png",
+    "imageCheckedAt": "2026-12-24",
+    "imageDish": "健康餐盒"
   },
   {
     "id": "zhubei-freeze-20261002-041",
@@ -243566,7 +243571,13 @@
       "source": "https://www.dinbendon.net/do/idine?shop=637448"
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=637448",
-    "deliverySummary": "高鐵二路這邊800元以上"
+    "deliverySummary": "高鐵二路這邊800元以上",
+    "imageUrl": "https://zisong.tw/assets/shops/zhubei-freeze-batch2-20261002-003.webp",
+    "imageSource": "https://www.8chu.com.tw/",
+    "imageOriginal": "https://www.8chu.com.tw/upload/20240627165921pa4c61.jpg",
+    "imageCheckedAt": "2026-12-24",
+    "imageKind": "brand",
+    "imageDish": "招牌燒肉弁当"
   },
   {
     "id": "zhubei-freeze-batch2-20261002-004",
@@ -246531,7 +246542,13 @@
       "source": "https://www.dinbendon.net/do/idine?shop=394890"
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=394890",
-    "deliverySummary": "台元科技園區滿 1000"
+    "deliverySummary": "台元科技園區滿 1000",
+    "imageUrl": "https://zisong.tw/assets/shops/zhubei-freeze-batch2-20261002-029.webp",
+    "imageSource": "https://www.chuan-niu.com/paper/services_index.php?title_id=14891",
+    "imageOriginal": "https://pic03.eapple.com.tw/chuanniu/1p_1.jpg",
+    "imageCheckedAt": "2026-12-24",
+    "imageKind": "brand",
+    "imageDish": "極盛牛肉丼飯"
   },
   {
     "id": "zhubei-freeze-batch2-20261002-031",
@@ -287671,7 +287688,13 @@
       ]
     },
     "menuSource": "https://www.pizzahut.com.tw/order/",
-    "menuCheckedAt": "2026-10-24"
+    "menuCheckedAt": "2026-10-24",
+    "imageUrl": "https://zisong.tw/assets/shops/pizzahut-78.webp",
+    "imageSource": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=4",
+    "imageOriginal": "https://img.pizzahut.com.tw/w460/d1bbbd788f3c5dbdce0354e649a26580.jpg",
+    "imageCheckedAt": "2026-12-24",
+    "imageKind": "brand",
+    "imageDish": "五倍起司焗烤千層麵"
   },
   {
     "id": "pizzahut-281",
@@ -287864,7 +287887,13 @@
       ]
     },
     "menuSource": "https://www.pizzahut.com.tw/order/",
-    "menuCheckedAt": "2026-10-24"
+    "menuCheckedAt": "2026-10-24",
+    "imageUrl": "https://zisong.tw/assets/shops/pizzahut-281.webp",
+    "imageSource": "https://www.pizzahut.com.tw/order/?mode=step_2&ct=4",
+    "imageOriginal": "https://img.pizzahut.com.tw/w460/720af7eb0f63505085e142b80d6c7a6c.jpg",
+    "imageCheckedAt": "2026-12-24",
+    "imageKind": "brand",
+    "imageDish": "紅醬嫩牛乳酪筆管麵"
   },
   {
     "id": "pizzahut-350",
@@ -379590,7 +379619,13 @@
         }
       ],
       "note": "價格取自肯德基官網美味菜單（未選門市）；官網訂購須知：外送不限金額、每筆外送費 $39、早餐時段不外送，實際單價以官網結帳頁為準。"
-    }
+    },
+    "imageUrl": "https://zisong.tw/assets/shops/kfc-twb562.webp",
+    "imageSource": "https://www.kfcclub.com.tw/menu",
+    "imageOriginal": "https://kfcoosfs.kfcclub.com.tw/1208-OLO%E9%A4%90%E5%9C%96-%E5%92%94%E5%95%A6%E7%88%86%E8%84%86%E9%9B%9E(%E4%B8%8D%E8%BE%A3).png",
+    "imageCheckedAt": "2026-12-24",
+    "imageKind": "brand",
+    "imageDish": "咔啦爆脆雞"
   },
   {
     "id": "kfc-twi144",
@@ -380091,7 +380126,13 @@
         }
       ],
       "note": "價格取自肯德基官網美味菜單（未選門市）；官網訂購須知：外送不限金額、每筆外送費 $39、早餐時段不外送，實際單價以官網結帳頁為準。"
-    }
+    },
+    "imageUrl": "https://zisong.tw/assets/shops/kfc-twi144.webp",
+    "imageSource": "https://www.kfcclub.com.tw/menu",
+    "imageOriginal": "https://kfcoosfs.kfcclub.com.tw/1208-OLO%E9%A4%90%E5%9C%96-%E5%8D%97%E6%B4%8B%E9%85%B8%E7%94%9C%E9%9B%99%E6%8B%BC%E9%BB%9E%E5%BF%83%E7%9B%92.png",
+    "imageCheckedAt": "2026-12-24",
+    "imageKind": "brand",
+    "imageDish": "雙拼點心盒"
   },
   {
     "id": "kfc-twi066",
