@@ -88135,7 +88135,13 @@
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=633036",
     "menuCheckedAt": "2026-10-22",
-    "deliverySummary": "滿 $600 外送"
+    "deliverySummary": "滿 $600 外送",
+    "imageUrl": "https://zisong.tw/assets/shops/nt-scout-lead-225.webp",
+    "imageSource": "https://www.8chu.com.tw/",
+    "imageOriginal": "https://www.8chu.com.tw/upload/20240627170018ysv901.jpg",
+    "imageCheckedAt": "2026-12-25",
+    "imageKind": "brand",
+    "imageDish": "打拋豬職人弁当"
   },
   {
     "id": "nt-scout-lead-226",
@@ -454846,7 +454852,12 @@
     "menuSource": "https://dinbendon.net/do/idine?shop=414715",
     "menuCheckedAt": "2026-10-24",
     "deliverySummary": "3km內滿500元即可外送",
-    "officialUrl": "https://qrorder.lcc.com.tw:4432/index.aspx?StoreNumber=63"
+    "officialUrl": "https://qrorder.lcc.com.tw:4432/index.aspx?StoreNumber=63",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-414715.webp",
+    "imageSource": "https://qrorder.lcc.com.tw:4432/index.aspx?StoreNumber=63",
+    "imageOriginal": "https://pub-43fe9023d0b24863b871a17531d55c79.r2.dev/63/000005_20250901121928.png",
+    "imageCheckedAt": "2026-12-25",
+    "imageDish": "骨香雞腿飯（L型大雞腿）"
   },
   {
     "id": "dbd-650041",
@@ -532676,7 +532687,13 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=617852",
     "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "滿400元可外送"
+    "deliverySummary": "滿400元可外送",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-617852.webp",
+    "imageSource": "https://www.dayungs.com/drinks/",
+    "imageOriginal": "https://www.dayungs.com/wp-content/uploads/2025/02/%E9%A6%96%E9%A0%81%E9%A3%B2%E5%93%81%E5%9C%96960x960_%E6%98%A5%E7%86%99%E6%9F%B3%E4%B8%81%E7%BF%A1%E7%BF%A0-scaled.jpg",
+    "imageCheckedAt": "2026-12-25",
+    "imageKind": "brand",
+    "imageDish": "春熙柳丁翡翠"
   },
   {
     "id": "dbd-401356",
@@ -656954,7 +656971,13 @@
           "category": "單點湯品"
         }
       ]
-    }
+    },
+    "imageUrl": "https://zisong.tw/assets/shops/tpb-yuanshan-zh.webp",
+    "imageSource": "https://theproteinbox.com.tw/menu",
+    "imageOriginal": "https://theproteinbox.com.tw/images/menu-items/salmon.webp",
+    "imageCheckedAt": "2026-12-25",
+    "imageKind": "brand",
+    "imageDish": "嫩煎鮭魚餐盒"
   },
   {
     "id": "tpb-changan-dt",
