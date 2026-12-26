@@ -5324,8 +5324,8 @@
     "cuisineTags": [
       "義大利"
     ],
-    "hours": "約 11:45–20:45／12:15–21:15",
-    "evidence": "官方 Oddle。電話取自DA ANTONIO Oddle 官方訂餐頁「電話」欄（單店），2026-11-06 核對。",
+    "hours": "週一至週五 11:30–15:50（最後點餐 15:00）、17:00–21:30（最後點餐 20:30）；週六、週日及國定假日 11:30–21:30（最後點餐 20:30）",
+    "evidence": "官方 Oddle。電話取自DA ANTONIO Oddle 官方訂餐頁「電話」欄（單店），2026-11-06 核對。2026-12-26 查和逸飯店台北民生館官方餐廳頁（https://cozzi.cathayhotel.com.tw/cozzi/restaurant/minsheng-da-antonio）：訂位電話 02-2518-1499（本站原列 02-5181-4999，已更正）；地址 民生東路二段178號1F；營業時間 週一至週五 11:30–15:50（最後點餐 15:00）、17:00–21:30（最後點餐 20:30）；週六、週日及國定假日 11:30–21:30（最後點餐 20:30）。",
     "source": "+886 2 5181 4999",
     "chain": false,
     "featured": false,
@@ -5460,13 +5460,13 @@
     },
     "menuSource": "https://daantonio.oddle.me/zh_TW/stores",
     "menuCheckedAt": "2026-10-22",
-    "phone": "02-5181-4999",
+    "phone": "02-2518-1499",
     "deliverySummary": "官方 Oddle 訂餐頁：1 公里 最低消費 $500、運費 $90、滿 $3,000 免運；最遠 8 公里 最低消費 $500、運費 $170、滿 $5,800 免運（輸入地址判定能否送達）",
     "deliverySource": "https://daantonio.oddle.me/zh_TW",
     "deliveryCheckedAt": "2026-11-09",
-    "address": "民生東路二段178號",
-    "addressSource": "https://daantonio.oddle.me/zh_TW/stores",
-    "addressCheckedAt": "2026-12-05"
+    "address": "民生東路二段178號1F",
+    "addressSource": "https://cozzi.cathayhotel.com.tw/cozzi/restaurant/minsheng-da-antonio",
+    "addressCheckedAt": "2026-12-26"
   },
   {
     "id": "scout-b1-5",
@@ -118012,7 +118012,13 @@
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=459907",
     "menuCheckedAt": "2026-10-22",
-    "deliverySummary": "6 個以上就外送"
+    "deliverySummary": "6 個以上就外送",
+    "imageUrl": "https://zisong.tw/assets/shops/nt-scout-lead-443.webp",
+    "imageSource": "https://www.missenergy.com.tw/product.php?lang=tw&tb=2",
+    "imageOriginal": "https://www.missenergy.com.tw/archive/image/product2/images/layoutlist/1727600728810_600.png",
+    "imageCheckedAt": "2026-12-26",
+    "imageKind": "brand",
+    "imageDish": "鹽烤鯖魚"
   },
   {
     "id": "nt-scout-lead-444",
@@ -129388,7 +129394,7 @@
     "source": "dinbendon shop=350438；yes123／公司查",
     "orderUrl": "https://www.dinbendon.net/do/idine?shop=350438",
     "phone": "04-2522-2920",
-    "address": "豐原區信義街67巷34號",
+    "address": "信義街67巷34號",
     "menu": {
       "items": [
         {
@@ -246689,7 +246695,13 @@
       "source": "https://www.dinbendon.net/do/idine?shop=383714"
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=383714",
-    "deliverySummary": "台元外送滿400"
+    "deliverySummary": "台元外送滿400",
+    "imageUrl": "https://zisong.tw/assets/shops/zhubei-freeze-batch2-20261002-031.webp",
+    "imageSource": "https://www.missingtea.com.tw/",
+    "imageOriginal": "https://www.missingtea.com.tw/upload/banner/202612221157050.jpg",
+    "imageCheckedAt": "2026-12-26",
+    "imageKind": "brand",
+    "imageDish": "思茶飲品"
   },
   {
     "id": "zhubei-freeze-batch2-20261002-032",
@@ -531438,7 +531450,13 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=566592",
     "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "消費滿300元即可外送"
+    "deliverySummary": "消費滿300元即可外送",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-566592.webp",
+    "imageSource": "https://www.coco-tea.com/products",
+    "imageOriginal": "https://www.coco-tea.com/images/dbk6-06.jpg?v=2608132",
+    "imageCheckedAt": "2026-12-26",
+    "imageKind": "brand",
+    "imageDish": "CoCo都可飲品"
   },
   {
     "id": "dbd-595719",
@@ -534551,7 +534569,13 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=602388",
     "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "滿500元外送，只送到1樓"
+    "deliverySummary": "滿500元外送，只送到1樓",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-602388.webp",
+    "imageSource": "https://www.damingtea.com.tw/",
+    "imageOriginal": "https://www.damingtea.com.tw/upload/catalog_list_pic/twL_catalog_26L08_nzwNOObVl5.png",
+    "imageCheckedAt": "2026-12-26",
+    "imageKind": "brand",
+    "imageDish": "芭樂莓莓"
   },
   {
     "id": "dbd-521082",
@@ -535299,7 +535323,13 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=555940",
     "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "遠雄 500外送"
+    "deliverySummary": "遠雄 500外送",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-555940.webp",
+    "imageSource": "https://dejeng.com/drinks/",
+    "imageOriginal": "https://cms.dejeng.com/wp-content/uploads/2026/12/官網-18.jpg",
+    "imageCheckedAt": "2026-12-26",
+    "imageKind": "brand",
+    "imageDish": "得正茶飲"
   },
   {
     "id": "dbd-631545",
