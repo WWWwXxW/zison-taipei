@@ -118012,7 +118012,13 @@
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=459907",
     "menuCheckedAt": "2026-10-22",
-    "deliverySummary": "6 個以上就外送"
+    "deliverySummary": "6 個以上就外送",
+    "imageUrl": "https://zisong.tw/assets/shops/nt-scout-lead-443.webp",
+    "imageSource": "https://www.missenergy.com.tw/product.php?lang=tw&tb=2",
+    "imageOriginal": "https://www.missenergy.com.tw/archive/image/product2/images/layoutlist/1727600728810_600.png",
+    "imageCheckedAt": "2026-12-26",
+    "imageKind": "brand",
+    "imageDish": "鹽烤鯖魚"
   },
   {
     "id": "nt-scout-lead-444",
@@ -246689,7 +246695,13 @@
       "source": "https://www.dinbendon.net/do/idine?shop=383714"
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=383714",
-    "deliverySummary": "台元外送滿400"
+    "deliverySummary": "台元外送滿400",
+    "imageUrl": "https://zisong.tw/assets/shops/zhubei-freeze-batch2-20261002-031.webp",
+    "imageSource": "https://www.missingtea.com.tw/",
+    "imageOriginal": "https://www.missingtea.com.tw/upload/banner/202612221157050.jpg",
+    "imageCheckedAt": "2026-12-26",
+    "imageKind": "brand",
+    "imageDish": "思茶飲品"
   },
   {
     "id": "zhubei-freeze-batch2-20261002-032",
@@ -531438,7 +531450,13 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=566592",
     "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "消費滿300元即可外送"
+    "deliverySummary": "消費滿300元即可外送",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-566592.webp",
+    "imageSource": "https://www.coco-tea.com/products",
+    "imageOriginal": "https://www.coco-tea.com/images/dbk6-06.jpg?v=2608132",
+    "imageCheckedAt": "2026-12-26",
+    "imageKind": "brand",
+    "imageDish": "CoCo都可飲品"
   },
   {
     "id": "dbd-595719",
@@ -534551,7 +534569,13 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=602388",
     "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "滿500元外送，只送到1樓"
+    "deliverySummary": "滿500元外送，只送到1樓",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-602388.webp",
+    "imageSource": "https://www.damingtea.com.tw/",
+    "imageOriginal": "https://www.damingtea.com.tw/upload/catalog_list_pic/twL_catalog_26L08_nzwNOObVl5.png",
+    "imageCheckedAt": "2026-12-26",
+    "imageKind": "brand",
+    "imageDish": "芭樂莓莓"
   },
   {
     "id": "dbd-521082",
@@ -535299,7 +535323,13 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=555940",
     "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "遠雄 500外送"
+    "deliverySummary": "遠雄 500外送",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-555940.webp",
+    "imageSource": "https://dejeng.com/drinks/",
+    "imageOriginal": "https://cms.dejeng.com/wp-content/uploads/2026/12/官網-18.jpg",
+    "imageCheckedAt": "2026-12-26",
+    "imageKind": "brand",
+    "imageDish": "得正茶飲"
   },
   {
     "id": "dbd-631545",
