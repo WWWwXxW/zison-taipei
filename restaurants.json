@@ -98802,7 +98802,13 @@
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=8650",
     "menuCheckedAt": "2026-10-22",
-    "deliverySummary": "滿 $400 外送"
+    "deliverySummary": "滿 $400 外送",
+    "imageUrl": "https://zisong.tw/assets/shops/nt-scout-lead-306.webp",
+    "imageSource": "https://www.twopac.com.tw/",
+    "imageOriginal": "https://www.twopac.com.tw/xsEeo7wgS3/6953670ee3c16.jpg",
+    "imageCheckedAt": "2026-12-27",
+    "imageKind": "brand",
+    "imageDish": "薄脆炸雞腿分享餐"
   },
   {
     "id": "nt-scout-lead-307",
@@ -484370,7 +484376,13 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=347548",
     "menuCheckedAt": "2026-10-26",
-    "deliverySummary": "5鍋外送"
+    "deliverySummary": "5鍋外送",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-347548.webp",
+    "imageSource": "https://www.thirdmother.com/",
+    "imageOriginal": "https://www.thirdmother.com/assets/images_v5/index/hotpot_3.png",
+    "imageCheckedAt": "2026-12-27",
+    "imageKind": "brand",
+    "imageDish": "茄紅番茄鍋"
   },
   {
     "id": "dbd-137318",
@@ -514984,7 +514996,13 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=511342",
     "menuCheckedAt": "2026-10-28",
-    "deliverySummary": "瑞光路600外送"
+    "deliverySummary": "瑞光路600外送",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-511342.webp",
+    "imageSource": "https://shop.fmsc.com.tw/blogs/美食佳餚/唐山里肌便當",
+    "imageOriginal": "https://cdn-general.cybassets.com/media/W1siZiIsIjE5NjE3L2Jsb2dzLzU4OTQ5L-WUkOWxsemHjOiCjOS-v-eVti03MDBYNTAwX2UyY2ZhM2UwZTcxMzA3NTQ5ODg3LmpwZWciXV0.jpeg?sha=94842c81dbdefada",
+    "imageCheckedAt": "2026-12-27",
+    "imageKind": "brand",
+    "imageDish": "唐山里肌便當"
   },
   {
     "id": "dbd-560077",
@@ -605110,7 +605128,13 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=563355",
     "menuCheckedAt": "2026-10-31",
-    "deliverySummary": "滿300成團（Nidin訂單需特別備註外送）"
+    "deliverySummary": "滿300成團（Nidin訂單需特別備註外送）",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-563355.webp",
+    "imageSource": "https://woocha.com.tw/menu/",
+    "imageOriginal": "https://woocha.com.tw/wp-content/uploads/2025/08/%E9%87%91%E8%8C%B6%E4%BC%8DTOP5_01Q%E7%B2%BF%E7%B4%85%E8%8C%B6.png",
+    "imageCheckedAt": "2026-12-27",
+    "imageKind": "brand",
+    "imageDish": "Q粿紅茶"
   },
   {
     "id": "dbd-589098",
@@ -634202,7 +634226,13 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=324650",
     "menuCheckedAt": "2026-11-01",
-    "deliverySummary": "滿300才外送"
+    "deliverySummary": "滿300才外送",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-324650.webp",
+    "imageSource": "https://kebuke.com/product/",
+    "imageOriginal": "https://kebuke.com/wp-content/uploads/2026/12/%E6%A5%B5%E4%B8%8A%E7%84%99%E8%8C%B6%E5%8E%9A%E4%B9%B3.jpg",
+    "imageCheckedAt": "2026-12-27",
+    "imageKind": "brand",
+    "imageDish": "極上焙茶厚乳"
   },
   {
     "id": "dbd-633034",
