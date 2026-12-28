@@ -91528,7 +91528,8 @@
     "source": "dinbendon shop=647111",
     "orderUrl": "https://www.dinbendon.net/do/idine?shop=647111",
     "phone": "02-2962-2626",
-    "address": "板橋區國慶路133號",
+    "address": "國慶路133號",
+    "hours": "週一至週六 10:30–20:00；週日休息",
     "city": "新北市",
     "imageUrl": null,
     "imageSource": null,
@@ -91639,7 +91640,7 @@
     "source": "mibaoma.tw/xi-xiao-ming；dinbendon shop=491559",
     "orderUrl": "https://www.dinbendon.net/do/idine?shop=491559",
     "phone": "02-8942-2999",
-    "address": "中和區秀朗路三段72號",
+    "address": "秀朗路三段72號",
     "city": "新北市",
     "menu": {
       "items": [
@@ -441573,6 +441574,7 @@
     "name": "翻麵Turn Noodle 日式炒麵",
     "district": "南港區",
     "address": "昆陽街54號",
+    "hours": "每天 10:30–19:30",
     "cuisine": "炒麵、麵食、便當",
     "cuisineTags": [
       "炒麵",
@@ -482900,6 +482902,7 @@
     "name": "三媽臭臭鍋(土城中央店)",
     "district": "土城區",
     "address": "中央路一段160號",
+    "hours": "週一、週二、週四至週日 11:00–21:00；週三休息",
     "cuisine": "中式",
     "cuisineTags": [
       "中式"
@@ -530653,7 +530656,13 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=595331",
     "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "600外送"
+    "deliverySummary": "600外送",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-595331.webp",
+    "imageSource": "https://www.wootea.com/products/",
+    "imageOriginal": "https://www.wootea.com/upload/catalog_list_pic/twL_catalog_26D16_tc3xs3ddsr.png",
+    "imageCheckedAt": "2026-12-28",
+    "imageKind": "brand",
+    "imageDish": "珍珠奶茶"
   },
   {
     "id": "dbd-587882",
@@ -666002,7 +666011,13 @@
           "category": "雞料理"
         }
       ]
-    }
+    },
+    "imageUrl": "https://zisong.tw/assets/shops/napoli-minan-xz.webp",
+    "imageSource": "https://www.0800076666.com.tw/Menu/MenuPizza",
+    "imageOriginal": "https://www.0800076666.com.tw/Files/MenuPizza/65/%E7%87%92%E8%82%89.png",
+    "imageCheckedAt": "2026-12-28",
+    "imageKind": "brand",
+    "imageDish": "燒肉披薩"
   },
   {
     "id": "napoli-jingxin-zh",
@@ -666231,7 +666246,13 @@
           "category": "雞料理"
         }
       ]
-    }
+    },
+    "imageUrl": "https://zisong.tw/assets/shops/napoli-jingxin-zh.webp",
+    "imageSource": "https://www.0800076666.com.tw/Menu/MenuPizza",
+    "imageOriginal": "https://www.0800076666.com.tw/Files/MenuPizza/33/%E6%B5%B7%E9%AE%AE.png",
+    "imageCheckedAt": "2026-12-28",
+    "imageKind": "brand",
+    "imageDish": "海鮮披薩"
   },
   {
     "id": "napoli-sanchong-sc",
@@ -667147,7 +667168,13 @@
           "category": "雞料理"
         }
       ]
-    }
+    },
+    "imageUrl": "https://zisong.tw/assets/shops/napoli-xizhi-xz.webp",
+    "imageSource": "https://www.0800076666.com.tw/Menu/MenuPizza",
+    "imageOriginal": "https://www.0800076666.com.tw/Files/MenuPizza/35/%E5%A4%8F%E5%A8%81%E5%A4%B7.png",
+    "imageCheckedAt": "2026-12-28",
+    "imageKind": "brand",
+    "imageDish": "夏威夷披薩"
   },
   {
     "id": "napoli-shulin-shl",
@@ -670124,7 +670151,13 @@
           "category": "雞料理"
         }
       ]
-    }
+    },
+    "imageUrl": "https://zisong.tw/assets/shops/napoli-ankang-xd.webp",
+    "imageSource": "https://www.0800076666.com.tw/Menu/MenuPizza",
+    "imageOriginal": "https://www.0800076666.com.tw/Files/MenuPizza/31/%E7%B8%BD%E5%8C%AF.png",
+    "imageCheckedAt": "2026-12-28",
+    "imageKind": "brand",
+    "imageDish": "總匯披薩"
   },
   {
     "id": "dbd-442975",
