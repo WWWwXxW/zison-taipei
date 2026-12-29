@@ -1120,12 +1120,13 @@
     }
     if (!rows.length) return '';
     var srcUrl = String(r.menuSource || menu.source || '').trim();
-    var srcName = menuSourceName(srcUrl);
     var when = String(r.menuCheckedAt || menu.fetchedOn || '').trim();
-    var srcBit = '';
-    if (srcUrl && /^https?:\/\//i.test(srcUrl)) {
-      srcBit = '<a href="' + escapeHtml(srcUrl) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(srcName || srcUrl) + '</a>';
-    }
+    // menuSource may hold several URLs joined by 「；」/「;」: one link each (never one combined href)
+    var srcUrls = srcUrl.split(/\s*[；;]\s*/).filter(function (u) { return /^https?:\/\/\S+$/i.test(u); });
+    var srcBit = srcUrls.map(function (u, i) {
+      var name = menuSourceName(u) || u;
+      return '<a href="' + escapeHtml(u) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(srcUrls.length > 1 ? name + ' ' + (i + 1) : name) + '</a>';
+    }).join('、');
     var lead = '';
     if (menu.total && menu.total > shown) {
       lead = '列出 ' + shown + ' 項，完整 ' + menu.total + ' 項見' + (srcBit || '店家頁面') + '。';
