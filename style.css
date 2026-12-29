@@ -1155,3 +1155,16 @@ a.cta-tel{white-space:nowrap}
 .detail-related .rel-feat-btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 12px;font-size:14px;line-height:1.3;flex:0 1 auto;max-width:100%;text-align:center}
 .detail-related .rel-feat-num{white-space:nowrap}
 @media(max-width:420px){.detail-related .rel-feat-btn{flex:1 1 auto;padding-left:8px;padding-right:8px}}
+
+/* 2026-12-29 「這週大家最常訂」：取代行政區頁／指南頁上方的「精選」位置（scripts/render_popular.py 產生） */
+.popular-week{margin:6px 0 12px;padding:12px 12px 6px;background:#fffdf8;border:1px solid var(--line,#ead7bb);border-radius:14px;max-width:100%;overflow:hidden}
+.popular-week h2{font-size:19px;line-height:1.4;margin:0 0 2px}
+.popular-week .pw-sub{margin:0 0 8px;font-size:13px;line-height:1.5;color:var(--muted,#796451)}
+.popular-week .pw-row{list-style:none;margin:0;padding:2px 2px 8px;display:flex;gap:10px;overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;max-width:100%}
+.popular-week .pw-row>li{flex:0 0 44%;max-width:180px;min-width:0;scroll-snap-align:start}
+.popular-week .pw-card{display:flex;flex-direction:column;gap:3px;height:100%;padding:0 0 8px;border:1px solid var(--line,#ead7bb);border-radius:12px;background:#fff;color:var(--ink,#36291f);text-decoration:none;overflow:hidden}
+.popular-week .pw-card img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;background:#f3ead8}
+.popular-week .pw-card strong{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;padding:4px 8px 0;font-size:15px;line-height:1.35}
+.popular-week .pw-card span{padding:0 8px;font-size:12px;line-height:1.4;color:var(--muted,#796451)}
+@media(max-width:360px){.popular-week .pw-row>li{flex-basis:48%}}
+@media(min-width:760px){.popular-week .pw-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));overflow:visible}.popular-week .pw-row>li{max-width:none}}
