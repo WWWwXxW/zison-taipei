@@ -1,0 +1,1048 @@
+{
+ "period": [
+  "2026-12-22",
+  "2026-12-28"
+ ],
+ "pages": {
+  "district/beitou.html": {
+   "area": [
+    "台北市",
+    "北投區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "dbd-250491",
+     5
+    ],
+    [
+     "dbd-172789",
+     3
+    ],
+    [
+     "cg-2",
+     2
+    ],
+    [
+     "cg-72",
+     2
+    ],
+    [
+     "dbd-314934",
+     2
+    ],
+    [
+     "dbd-646883",
+     2
+    ],
+    [
+     "scout-b1-28",
+     2
+    ],
+    [
+     "scout-b11-231",
+     2
+    ]
+   ]
+  },
+  "district/chiayi-east.html": {
+   "area": [
+    "嘉義市",
+    "東區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "cy-scout-lead-1",
+     1
+    ],
+    [
+     "cy-scout-lead-25",
+     1
+    ],
+    [
+     "cy-scout-lead-26",
+     1
+    ],
+    [
+     "cy-scout-lead-28",
+     1
+    ],
+    [
+     "cy-scout-lead-40",
+     1
+    ],
+    [
+     "cy-scout-lead-5",
+     1
+    ]
+   ]
+  },
+  "district/chiayi-west.html": {
+   "area": [
+    "嘉義市",
+    "西區"
+   ],
+   "scope": "district",
+   "shops": [
+    [
+     "cy-scout-lead-1",
+     1
+    ],
+    [
+     "cy-scout-lead-25",
+     1
+    ],
+    [
+     "cy-scout-lead-26",
+     1
+    ],
+    [
+     "cy-scout-lead-28",
+     1
+    ],
+    [
+     "cy-scout-lead-5",
+     1
+    ]
+   ]
+  },
+  "district/datong.html": {
+   "area": [
+    "台北市",
+    "大同區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "dbd-250491",
+     5
+    ],
+    [
+     "dbd-172789",
+     3
+    ],
+    [
+     "cg-2",
+     2
+    ],
+    [
+     "cg-72",
+     2
+    ],
+    [
+     "dbd-314934",
+     2
+    ],
+    [
+     "dbd-646883",
+     2
+    ],
+    [
+     "scout-b1-28",
+     2
+    ],
+    [
+     "scout-b11-231",
+     2
+    ]
+   ]
+  },
+  "district/hualien-city.html": {
+   "area": [
+    "花蓮縣",
+    "花蓮市"
+   ],
+   "scope": "sitewide",
+   "shops": [
+    [
+     "tc-scout-lead-34",
+     12
+    ],
+    [
+     "dbd-250491",
+     5
+    ],
+    [
+     "eatogether-13",
+     5
+    ],
+    [
+     "kh-scout-lead-89",
+     5
+    ],
+    [
+     "nt-scout-lead-394",
+     5
+    ],
+    [
+     "nt-scout-lead-175",
+     4
+    ],
+    [
+     "nt-scout-lead-379",
+     4
+    ],
+    [
+     "dbd-172789",
+     3
+    ]
+   ]
+  },
+  "district/lingya.html": {
+   "area": [
+    "高雄市",
+    "苓雅區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "kh-scout-lead-89",
+     5
+    ],
+    [
+     "kh-scout-lead-49",
+     3
+    ],
+    [
+     "dbd-146772",
+     2
+    ],
+    [
+     "kh-scout-lead-79",
+     2
+    ],
+    [
+     "dbd-200006",
+     1
+    ],
+    [
+     "dbd-649845",
+     1
+    ],
+    [
+     "dominos-83117",
+     1
+    ],
+    [
+     "dominos-83164",
+     1
+    ]
+   ]
+  },
+  "district/lukang.html": {
+   "area": [
+    "彰化縣",
+    "鹿港鎮"
+   ],
+   "scope": "sitewide",
+   "shops": [
+    [
+     "tc-scout-lead-34",
+     12
+    ],
+    [
+     "dbd-250491",
+     5
+    ],
+    [
+     "eatogether-13",
+     5
+    ],
+    [
+     "kh-scout-lead-89",
+     5
+    ],
+    [
+     "nt-scout-lead-394",
+     5
+    ],
+    [
+     "nt-scout-lead-175",
+     4
+    ],
+    [
+     "nt-scout-lead-379",
+     4
+    ],
+    [
+     "dbd-172789",
+     3
+    ]
+   ]
+  },
+  "district/nantou-city.html": {
+   "area": [
+    "南投縣",
+    "南投市"
+   ],
+   "scope": "sitewide",
+   "shops": [
+    [
+     "tc-scout-lead-34",
+     12
+    ],
+    [
+     "dbd-250491",
+     5
+    ],
+    [
+     "eatogether-13",
+     5
+    ],
+    [
+     "kh-scout-lead-89",
+     5
+    ],
+    [
+     "nt-scout-lead-394",
+     5
+    ],
+    [
+     "nt-scout-lead-175",
+     4
+    ],
+    [
+     "nt-scout-lead-379",
+     4
+    ],
+    [
+     "dbd-172789",
+     3
+    ]
+   ]
+  },
+  "district/neihu.html": {
+   "area": [
+    "台北市",
+    "內湖區"
+   ],
+   "scope": "district",
+   "shops": [
+    [
+     "dbd-646883",
+     2
+    ],
+    [
+     "dbd-151154",
+     1
+    ],
+    [
+     "dbd-511342",
+     1
+    ],
+    [
+     "dbd-647208",
+     1
+    ],
+    [
+     "scout-b9-206",
+     1
+    ],
+    [
+     "scout-lead-287",
+     1
+    ],
+    [
+     "scout-lead-302",
+     1
+    ]
+   ]
+  },
+  "district/qianzhen.html": {
+   "area": [
+    "高雄市",
+    "前鎮區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "kh-scout-lead-89",
+     5
+    ],
+    [
+     "kh-scout-lead-49",
+     3
+    ],
+    [
+     "dbd-146772",
+     2
+    ],
+    [
+     "kh-scout-lead-79",
+     2
+    ],
+    [
+     "dbd-200006",
+     1
+    ],
+    [
+     "dbd-649845",
+     1
+    ],
+    [
+     "dominos-83117",
+     1
+    ],
+    [
+     "dominos-83164",
+     1
+    ]
+   ]
+  },
+  "district/songshan.html": {
+   "area": [
+    "台北市",
+    "松山區"
+   ],
+   "scope": "district",
+   "shops": [
+    [
+     "dbd-172789",
+     3
+    ],
+    [
+     "scout-b3-73",
+     2
+    ],
+    [
+     "dbd-114915",
+     1
+    ],
+    [
+     "dbd-311707",
+     1
+    ],
+    [
+     "kaifun-36",
+     1
+    ],
+    [
+     "scout-b3-67",
+     1
+    ]
+   ]
+  },
+  "district/tainan-south.html": {
+   "area": [
+    "台南市",
+    "南區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "tn-scout-lead-43",
+     3
+    ],
+    [
+     "tn-scout-lead-45",
+     2
+    ],
+    [
+     "tn-scout-lead-22",
+     1
+    ],
+    [
+     "tn-scout-lead-26",
+     1
+    ],
+    [
+     "tn-scout-lead-29",
+     1
+    ],
+    [
+     "tn-scout-lead-47",
+     1
+    ]
+   ]
+  },
+  "district/tucheng.html": {
+   "area": [
+    "新北市",
+    "土城區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "eatogether-13",
+     5
+    ],
+    [
+     "nt-scout-lead-394",
+     5
+    ],
+    [
+     "nt-scout-lead-175",
+     4
+    ],
+    [
+     "nt-scout-lead-379",
+     4
+    ],
+    [
+     "dbd-347548",
+     3
+    ],
+    [
+     "dominos-82917",
+     3
+    ],
+    [
+     "kaifun-19",
+     3
+    ],
+    [
+     "nt-scout-lead-419",
+     3
+    ]
+   ]
+  },
+  "district/xiangshan.html": {
+   "area": [
+    "新竹市",
+    "香山區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "dbd-391544",
+     2
+    ],
+    [
+     "hc-scout-lead-109",
+     1
+    ],
+    [
+     "hc-scout-lead-81",
+     1
+    ],
+    [
+     "tc-scout-lead-34",
+     12
+    ]
+   ]
+  },
+  "district/xinzhuang.html": {
+   "area": [
+    "新北市",
+    "新莊區"
+   ],
+   "scope": "district",
+   "shops": [
+    [
+     "dominos-82917",
+     3
+    ],
+    [
+     "nt-scout-lead-549",
+     3
+    ],
+    [
+     "nt-scout-lead-277",
+     2
+    ],
+    [
+     "kaifun-20",
+     1
+    ],
+    [
+     "nt-scout-lead-347",
+     1
+    ],
+    [
+     "nt-scout-lead-412",
+     1
+    ],
+    [
+     "nt-scout-lead-468",
+     1
+    ],
+    [
+     "nt-scout-lead-555",
+     1
+    ]
+   ]
+  },
+  "district/yilan-city.html": {
+   "area": [
+    "宜蘭縣",
+    "宜蘭市"
+   ],
+   "scope": "sitewide",
+   "shops": [
+    [
+     "tc-scout-lead-34",
+     12
+    ],
+    [
+     "dbd-250491",
+     5
+    ],
+    [
+     "eatogether-13",
+     5
+    ],
+    [
+     "kh-scout-lead-89",
+     5
+    ],
+    [
+     "nt-scout-lead-394",
+     5
+    ],
+    [
+     "nt-scout-lead-175",
+     4
+    ],
+    [
+     "nt-scout-lead-379",
+     4
+    ],
+    [
+     "dbd-172789",
+     3
+    ]
+   ]
+  },
+  "district/yonghe.html": {
+   "area": [
+    "新北市",
+    "永和區"
+   ],
+   "scope": "district",
+   "shops": [
+    [
+     "kaifun-4",
+     2
+    ],
+    [
+     "dicos-twd204",
+     1
+    ],
+    [
+     "siammore-9",
+     1
+    ],
+    [
+     "eatogether-13",
+     5
+    ]
+   ]
+  },
+  "district/zhongxi.html": {
+   "area": [
+    "台南市",
+    "中西區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "tn-scout-lead-43",
+     3
+    ],
+    [
+     "tn-scout-lead-45",
+     2
+    ],
+    [
+     "tn-scout-lead-22",
+     1
+    ],
+    [
+     "tn-scout-lead-26",
+     1
+    ],
+    [
+     "tn-scout-lead-29",
+     1
+    ],
+    [
+     "tn-scout-lead-47",
+     1
+    ]
+   ]
+  },
+  "district/zuoying.html": {
+   "area": [
+    "高雄市",
+    "左營區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "kh-scout-lead-89",
+     5
+    ],
+    [
+     "kh-scout-lead-49",
+     3
+    ],
+    [
+     "dbd-146772",
+     2
+    ],
+    [
+     "kh-scout-lead-79",
+     2
+    ],
+    [
+     "dbd-200006",
+     1
+    ],
+    [
+     "dbd-649845",
+     1
+    ],
+    [
+     "dominos-83117",
+     1
+    ],
+    [
+     "dominos-83164",
+     1
+    ]
+   ]
+  },
+  "guide/beitou-delivery.html": {
+   "area": [
+    "台北市",
+    "北投區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "dbd-250491",
+     5
+    ],
+    [
+     "dbd-172789",
+     3
+    ],
+    [
+     "cg-2",
+     2
+    ],
+    [
+     "cg-72",
+     2
+    ],
+    [
+     "dbd-314934",
+     2
+    ],
+    [
+     "dbd-646883",
+     2
+    ],
+    [
+     "scout-b1-28",
+     2
+    ],
+    [
+     "scout-b11-231",
+     2
+    ]
+   ]
+  },
+  "guide/datong-delivery.html": {
+   "area": [
+    "台北市",
+    "大同區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "dbd-250491",
+     5
+    ],
+    [
+     "dbd-172789",
+     3
+    ],
+    [
+     "cg-2",
+     2
+    ],
+    [
+     "cg-72",
+     2
+    ],
+    [
+     "dbd-314934",
+     2
+    ],
+    [
+     "dbd-646883",
+     2
+    ],
+    [
+     "scout-b1-28",
+     2
+    ],
+    [
+     "scout-b11-231",
+     2
+    ]
+   ]
+  },
+  "guide/lingya-delivery.html": {
+   "area": [
+    "高雄市",
+    "苓雅區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "kh-scout-lead-89",
+     5
+    ],
+    [
+     "kh-scout-lead-49",
+     3
+    ],
+    [
+     "dbd-146772",
+     2
+    ],
+    [
+     "kh-scout-lead-79",
+     2
+    ],
+    [
+     "dbd-200006",
+     1
+    ],
+    [
+     "dbd-649845",
+     1
+    ],
+    [
+     "dominos-83117",
+     1
+    ],
+    [
+     "dominos-83164",
+     1
+    ]
+   ]
+  },
+  "guide/neihu-delivery.html": {
+   "area": [
+    "台北市",
+    "內湖區"
+   ],
+   "scope": "district",
+   "shops": [
+    [
+     "dbd-646883",
+     2
+    ],
+    [
+     "dbd-151154",
+     1
+    ],
+    [
+     "dbd-511342",
+     1
+    ],
+    [
+     "dbd-647208",
+     1
+    ],
+    [
+     "scout-b9-206",
+     1
+    ],
+    [
+     "scout-lead-287",
+     1
+    ],
+    [
+     "scout-lead-302",
+     1
+    ]
+   ]
+  },
+  "guide/qianzhen-delivery.html": {
+   "area": [
+    "高雄市",
+    "前鎮區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "kh-scout-lead-89",
+     5
+    ],
+    [
+     "kh-scout-lead-49",
+     3
+    ],
+    [
+     "dbd-146772",
+     2
+    ],
+    [
+     "kh-scout-lead-79",
+     2
+    ],
+    [
+     "dbd-200006",
+     1
+    ],
+    [
+     "dbd-649845",
+     1
+    ],
+    [
+     "dominos-83117",
+     1
+    ],
+    [
+     "dominos-83164",
+     1
+    ]
+   ]
+  },
+  "guide/songshan-delivery.html": {
+   "area": [
+    "台北市",
+    "松山區"
+   ],
+   "scope": "district",
+   "shops": [
+    [
+     "dbd-172789",
+     3
+    ],
+    [
+     "scout-b3-73",
+     2
+    ],
+    [
+     "dbd-114915",
+     1
+    ],
+    [
+     "dbd-311707",
+     1
+    ],
+    [
+     "kaifun-36",
+     1
+    ],
+    [
+     "scout-b3-67",
+     1
+    ]
+   ]
+  },
+  "guide/tucheng-delivery.html": {
+   "area": [
+    "新北市",
+    "土城區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "eatogether-13",
+     5
+    ],
+    [
+     "nt-scout-lead-394",
+     5
+    ],
+    [
+     "nt-scout-lead-175",
+     4
+    ],
+    [
+     "nt-scout-lead-379",
+     4
+    ],
+    [
+     "dbd-347548",
+     3
+    ],
+    [
+     "dominos-82917",
+     3
+    ],
+    [
+     "kaifun-19",
+     3
+    ],
+    [
+     "nt-scout-lead-419",
+     3
+    ]
+   ]
+  },
+  "guide/xinzhuang-delivery.html": {
+   "area": [
+    "新北市",
+    "新莊區"
+   ],
+   "scope": "district",
+   "shops": [
+    [
+     "dominos-82917",
+     3
+    ],
+    [
+     "nt-scout-lead-549",
+     3
+    ],
+    [
+     "nt-scout-lead-277",
+     2
+    ],
+    [
+     "kaifun-20",
+     1
+    ],
+    [
+     "nt-scout-lead-347",
+     1
+    ],
+    [
+     "nt-scout-lead-412",
+     1
+    ],
+    [
+     "nt-scout-lead-468",
+     1
+    ],
+    [
+     "nt-scout-lead-555",
+     1
+    ]
+   ]
+  },
+  "guide/yonghe-delivery.html": {
+   "area": [
+    "新北市",
+    "永和區"
+   ],
+   "scope": "district",
+   "shops": [
+    [
+     "kaifun-4",
+     2
+    ],
+    [
+     "dicos-twd204",
+     1
+    ],
+    [
+     "siammore-9",
+     1
+    ],
+    [
+     "eatogether-13",
+     5
+    ]
+   ]
+  }
+ }
+}
