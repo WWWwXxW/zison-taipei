@@ -187719,7 +187719,7 @@
     "source": "d.ocard.co/theproteinbox/w0kM4K DOM 2026-09-22",
     "orderUrl": "https://d.ocard.co/theproteinbox/w0kM4K",
     "phone": "04-7238327",
-    "address": "常見地址中山路二段393號",
+    "address": "中山路二段393號",
     "menu": {
       "items": [
         {
@@ -530236,6 +530236,7 @@
     "name": "孫家食堂",
     "district": "信義區",
     "address": "松山路437號",
+    "hours": "週一至週六 11:00–14:00、17:00–20:00；週日公休",
     "cuisine": "便當、中式",
     "cuisineTags": [
       "便當",
@@ -546727,7 +546728,7 @@
     ],
     "phone": "04-2483-9908",
     "orderUrl": "https://dinbendon.net/do/idine?shop=126201",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送相關文字：「20個以上才可外送」；店家頁地址 台中市大里區日新路308號、電話 04-24839908, 04-22873469；店家資料最後更新 2026/05/08。下單前請先來電確認。",
+    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送相關文字：「20個以上才可外送」，同頁詳細說明另寫「30個以上才有送 訂購隔天餐點 當天訂購時間1:30點~5點再撥」，兩者不一致；店家頁地址 台中市大里區日新路308號、電話 04-24839908, 04-22873469；店家資料最後更新 2026/05/08。下單前請先來電確認。",
     "source": "https://dinbendon.net/do/idine?shop=126201；Checked: 2026-10-29",
     "checkedAt": "2026-10-29",
     "chain": false,
@@ -546736,7 +546737,7 @@
     "confidence": "medium",
     "deliveryMinType": "quantity",
     "deliveryMinValue": 20,
-    "deliveryMinLabel": "20個以上才可外送",
+    "deliveryMinLabel": "20–30個以上才外送，先電話確認",
     "city": "台中市",
     "orderChannel": "dinbendon",
     "menu": {
@@ -546779,7 +546780,7 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=126201",
     "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "20個以上才可外送"
+    "deliverySummary": "20個以上才可外送；另一則說明寫30個以上、需提前訂購，請先電話確認"
   },
   {
     "id": "dbd-607499",
@@ -606133,6 +606134,7 @@
     "name": "鍋倆好精緻鍋物",
     "district": "竹北市",
     "address": "華興街146號",
+    "hours": "10:00–22:00；週一、週二公休",
     "cuisine": "麵食、健康蔬食、東南亞",
     "cuisineTags": [
       "麵食",
