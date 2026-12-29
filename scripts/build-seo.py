@@ -463,6 +463,11 @@ def card_html(r: dict, prefix: str = "../") -> str:
         parts.append(f'<p class="addr">{escape_html(r["address"])}</p>')
     hours = public_hours(r.get("hours"))
     if hours:
+        # value may carry its own label (「外送時段：…」); avoid 「時段：外送時段：」 (same rule as app.js splitHoursLabel)
+        hm = re.match(r"^(外送|營業|供餐|取餐|自取|訂餐)?(時段|時間)\s*[：:]\s*", hours)
+        if hm and hours[hm.end():].strip():
+            kind = hm.group(1) or ""
+            hours = (kind + " " if kind and kind != "營業" else "") + hours[hm.end():]
         parts.append(f'<p class="hours">時段：{escape_html(hours)}</p>')
     parts.append(f'<div class="actions">{"".join(actions)}</div></article>')
     return "".join(parts)

@@ -220,6 +220,16 @@
     return primary.concat(secondary, tail).join('；');
   }
 
+  // Hours values like 「外送時段：週一…」 already carry their own label; split it off so cards don't read
+  // 「時段：外送時段：…」 and delivery-only hours are not presented as opening hours.
+  var HOURS_LABEL_RE = /^(外送|營業|供餐|取餐|自取|訂餐)?(時段|時間)\s*[：:]\s*/;
+  function splitHoursLabel(hs) {
+    var s = String(hs || '');
+    var m = HOURS_LABEL_RE.exec(s);
+    if (!m || !s.slice(m[0].length).trim()) return { kind: '', text: s };
+    return { kind: m[1] || '', text: s.slice(m[0].length) };
+  }
+
   function readerHours(text) {
     var t = String(text == null ? '' : text).trim().replace(/^hours\s+/i, '');
     if (blankish(t)) return '';
@@ -561,7 +571,7 @@
           channelChips(r) +
           (r.cuisine ? '<p class="cuisine-line">' + escapeHtml(r.cuisine) + '</p>' : '') +
           (function () { var addr = readerProse(r.address); return addr ? ('<p class="addr">' + escapeHtml(addr) + '</p>') : ''; })() +
-          (function () { var hs = readerHours(r.hours); return hs ? ('<p class="hours">時段：' + escapeHtml(hs) + '</p>') : ''; })() +
+          (function () { var hs = readerHours(r.hours); if (!hs) return ''; var sp = splitHoursLabel(hs); return '<p class="hours">時段：' + escapeHtml((sp.kind && sp.kind !== '營業' ? sp.kind + ' ' : '') + sp.text) + '</p>'; })() +
           (function () { var dc = deliveryChips(r).join(''); return dc ? ('<div class="delivery-conditions" aria-label="外送條件">' + dc + '</div>') : ''; })() +
           '<div class="actions">' + actions.join('') + '</div>' +
         '</div>' +
@@ -1286,7 +1296,7 @@
           row(r.officialUrl && groupMenuUrl(r.officialUrl) ? '菜單頁（第三方）' : '官網', r.officialUrl && r.officialUrl !== oh ? ('<a href="' + escapeHtml(r.officialUrl) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(linkLabel(r.officialUrl)) + '</a>') : null, true) +
           row(oh && groupMenuUrl(oh) ? '菜單頁（第三方）' : oh && bendonDaoUrl(oh) ? '訂餐平台' : (pickupOrder(r) && !isLineUrl(oh) ? '官方線上外帶' : '官方訂餐連結'), oh ? ('<a href="' + escapeHtml(oh) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(pickupOrder(r) && !isLineUrl(oh) ? linkLabel(oh).replace(/^店家菜單頁/, '官方線上外帶') : linkLabel(oh)) + '</a>') : null, true) +
           row('LINE', detailLineHtml(r), true) +
-          (function () { var hs = readerHours(r.hours) || null; return row(hs && !HOURS_RE.test(hs) ? '時段／預訂說明' : '營業時間', hs); })() +
+          (function () { var hs = readerHours(r.hours) || null; var sp = splitHoursLabel(hs); if (hs && sp.kind && sp.kind !== '營業') return row(sp.kind + '時段', sp.text); if (hs) hs = sp.text; return row(hs && !HOURS_RE.test(hs) ? '時段／預訂說明' : '營業時間', hs); })() +
           row('配送範圍說明', readerProse(r.range) || null) +
           row('免運門檻（參考）', freeText || null) +
           row('最後核對', r.checkedAt) +
