@@ -32,7 +32,7 @@ EXCLUDE = REPO / 'scripts' / 'popular_week_exclude.json'  # 照片不是餐點�
 MIN_LOCAL = 3
 MIN_CARDS = 4
 MAX_CARDS = 8
-STYLE_V = '20261229-popular'
+STYLE_V = '20261230-popular'
 
 START_MARKS = ('<!-- featured-slot:start -->', '<!-- popular-week:start -->')
 END_MARKS = ('<!-- featured-slot:end -->', '<!-- popular-week:end -->')

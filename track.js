@@ -33,7 +33,11 @@
    2026-11-30: clicks inside a 精選曝光 card ([data-featured] or .card-featured,
    usually also data-cta="featured") use order-featured-<id> / tel-featured-<id>
    / line-featured-<id>, not the shop's ordinary order-/tel-/line- events, plus
-   pos-order-featured / pos-tel-featured / pos-line-featured. */
+   pos-order-featured / pos-tel-featured / pos-line-featured.
+   2026-12-30: a click on a 「這週大家最常訂」 card (#popular-week a.pw-card, an
+   internal link to the shop page) sends pos-popular-<shopid> once per click.
+   It is a pos- event, so it is not part of the order+tel click-rate sum, and
+   it does not cancel navigation. Right-button auxclick is ignored. */
 (function () {
   if (window.zisongTrack) return;
   var DEFAULT_ENDPOINT = 'https://zisong.goatcounter.com/count';
@@ -189,6 +193,14 @@
         else pos(kind, where);
         return;
       }
+    }
+    // 2026-12-30: 「這週大家最常訂」 cards → pos-popular-<shopid> (pos- event only).
+    var pw = t.closest('a.pw-card');
+    if (pw && pw.closest('#popular-week')) {
+      if (e.type === 'auxclick' && e.button !== 1) return;
+      var pid = shopId(pw);
+      track(pid ? 'pos-popular-' + pid : 'pos-popular', page());
+      return;
     }
     // 2026-12-10 growth #2: links in the 「同區也能直接跟店家訂」 block. pos- events only
     // (not part of the order/tel click-rate sum).
