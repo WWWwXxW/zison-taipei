@@ -1168,3 +1168,5 @@ a.cta-tel{white-space:nowrap}
 .popular-week .pw-card span{padding:0 8px;font-size:12px;line-height:1.4;color:var(--muted,#796451)}
 @media(max-width:360px){.popular-week .pw-row>li{flex-basis:48%}}
 @media(min-width:760px){.popular-week .pw-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));overflow:visible}.popular-week .pw-row>li{max-width:none}}
+/* 2026-12-30: .prose a:not(.btn) underlined the popular-week cards */
+.prose .popular-week a.pw-card,.popular-week a.pw-card,.popular-week a.pw-card:hover{text-decoration:none}

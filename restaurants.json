@@ -4564,40 +4564,7 @@
     "imageCheckedAt": "2026-10-22",
     "deliverySummary": "滿 $1000 外送"
   },
-  {
-    "id": "cg-82",
-    "slug": "greedy-beagle-貪吃狗甜點-台北雙連店",
-    "name": "Greedy Beagle 貪吃狗甜點・台北雙連店",
-    "district": "中山區",
-    "address": "民生西路66巷15號1樓",
-    "cuisine": "西式料理",
-    "cuisineTags": [
-      "西式料理"
-    ],
-    "phone": "0900-480-856",
-    "orderUrl": "https://line.me/ti/p/@565cmfxs",
-    "lineUrl": "https://line.me/ti/p/@565cmfxs",
-    "lineId": "@565cmfxs",
-    "hours": "外送需提前3天預訂；可預訂送達13:00–15:30或17:00–20:00。",
-    "range": "店家沒寫配送範圍",
-    "terms": "外送範圍：店家沒寫配送範圍；請由官方LINE提供地址確認；起送：店家沒寫最低訂購與免運條件；請由官方LINE確認；LINE：https://line.me/ti/p/@565cmfxs；LINE ID：@565cmfxs",
-    "freeDeliveryThreshold": null,
-    "deliveryFee": null,
-    "evidence": "Google 地圖核對雙連店地址、電話、網站與官方LINE；分店Ocard頁明示外送需提前3天，可選13:00–15:30或17:00–20:00送達。",
-    "source": "https://order.ocard.co/；Checked: 2026-09-15；Batch: 20260915-0942",
-    "checkedAt": "2026-09-15",
-    "chain": false,
-    "featured": false,
-    "origin": "chatgpt",
-    "deliveryMinType": null,
-    "deliveryMinValue": null,
-    "deliveryMinLabel": null,
-    "city": "台北市",
-    "imageUrl": "https://zisong.tw/assets/shops/cg-82.webp",
-    "imageSource": "https://www.greedybeagle.com/",
-    "imageOriginal": "https://www.greedybeagle.com/_next/image?url=https%3A%2F%2Fcdn.showmore.cc%2Fshop%2FQVrJpq49mtZnpWWqm4e733.png&w=1920&q=75",
-    "imageCheckedAt": "2026-10-21"
-  },
+
   {
     "id": "cg-83",
     "slug": "彼得好咖啡-民生雙連門市",
@@ -122429,7 +122396,7 @@
     "hours": "約 11:30–23:59",
     "evidence": "iCHEF 店家提醒：點滿五鍋以上即可外送；外送路程以 5 公里 為限，消費滿一千以上以 8 公里 為限；單次外送上限約 15 鍋",
     "source": "iCHEF pt0MetJU",
-    "orderUrl": "https://shop.ichefpos.com/store/pt0MetJU/ordering",
+    "officialUrl": "https://shop.ichefpos.com/store/pt0MetJU/ordering",
     "phone": "02-2990-1230",
     "address": "中華路一段45巷1號",
     "city": "新北市",
@@ -134941,7 +134908,7 @@
     "deliveryMinLabel": "滿 $1000",
     "freeDeliveryThreshold": null,
     "deliveryFee": null,
-    "hours": "約 10:00–19:30",
+    "hours": "約 10:00–19:30；週日休",
     "evidence": "bendon-dao：「滿1000元可外送」；窩客島 店家資訊另述：「外送一公里300元」",
     "source": "bendon-dao 30658",
     "orderUrl": "https://bendon-dao.com/shops/30658",
@@ -182383,13 +182350,13 @@
     "featured": false,
     "origin": "scout",
     "confidence": "high",
-    "checkedAt": "2026-09-22",
-    "deliveryMinType": null,
-    "deliveryMinValue": null,
-    "deliveryMinLabel": null,
+    "checkedAt": "2026-12-30",
+    "deliveryMinType": "amount",
+    "deliveryMinValue": 500,
+    "deliveryMinLabel": "滿 $500",
     "freeDeliveryThreshold": null,
     "deliveryFee": null,
-    "evidence": "訂便當網簡介明示：「滿700$即可外送」（另卡 同址寫「湖口地區滿五百外送」）",
+    "evidence": "訂便當網店家頁（2026/11/24 更新）寫明：「湖口地區滿五百外送」",
     "source": "dinbendon Chrome 店卡",
     "phone": "0988-385-215",
     "address": "中美路110號",
@@ -182538,7 +182505,7 @@
     "menuSource": "https://www.dinbendon.net/do/idine?shop=528244",
     "menuCheckedAt": "2026-10-22",
     "officialUrl": "https://www.facebook.com/people/%E9%90%B5%E5%B1%8B%E6%B6%BC%E9%BA%B5%E6%B9%96%E5%8F%A3%E5%BA%97/100083339552116/",
-    "deliverySummary": "滿700$即可外送；湖口地區滿五百外送"
+    "deliverySummary": "湖口地區滿 $500 外送"
   },
   {
     "id": "hc-scout-lead-87",
@@ -187606,10 +187573,10 @@
     "freeDeliveryThreshold": null,
     "deliveryFee": null,
     "hours": "約 11:00–19:00；週日休（以現場為準）",
-    "evidence": "食記明示店家自送預訂：「訂購電話：04-7220911(外送服務請於11:00之前訂購)」",
+    "evidence": "食記明示店家自送預訂：「訂購電話：04-7220911(外送服務請於11:00之前訂購)」；店家官網（dashengfood.kanorio.com，2026）：地址彰化市南平街97號、電話04-722-0911",
     "source": "ants／lovetpe 食記；footinder",
     "phone": "04-722-0911",
-    "address": "舊址陳稜路65號"
+    "address": "南平街97號"
   },
   {
     "id": "ch-scout-lead-13",
@@ -188858,10 +188825,10 @@
     "deliveryMinLabel": null,
     "freeDeliveryThreshold": null,
     "deliveryFee": null,
-    "evidence": "整理引 2022 文明示：「員林市區訂滿300元且…距離店家3公里內…免費外送」",
+    "evidence": "整理引 2022 文明示：「員林市區訂滿300元且…距離店家3公里內…免費外送」；公司登記資料（companys.com.tw/87045026）：2023年9月地址由中山路2段562號變更為彰化縣員林市大同路1段282-1號，狀態核准設立",
     "source": "txg.lovetpe 員林燒臘彙整引 2022-04 文；footinder",
     "phone": "04-8383611",
-    "address": "現址常見寫大同路一段282-1號",
+    "address": "大同路一段282-1號",
     "imageUrl": "https://zisong.tw/assets/shops/ch-scout-lead-30.webp",
     "imageSource": "https://www.facebook.com/p/%E8%BE%B0%E9%BE%8D%E7%87%92%E8%87%98%E9%A4%90%E5%BB%B3-100064209185264",
     "imageOriginal": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.30808-1/361217413_654364863380481_1104843308036356220_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s720x720&_nc_cat=110&ccb=1-7&_nc_sid=3ab345&_nc_ohc=4mcy13O6WgsQ7kNvwHQ0iRz&_nc_oc=AdqxAk7_vpY9yjaj_78FlE7MkMu0E75ka20iEkPQQmkhUFYEra1W7GS1-3z9EitIaa2rjccLvCm7tdRQd860RTBD&_nc_zt=24&_nc_ht=scontent-sea5-1.xx&_nc_gid=NxCbIlcfsfZlF6uSZi_WCA&_nc_ss=7b20f&oh=00_AQNhUM1kDTOHrrRSfASAYycF5Q1jhDQ7BrqhigJD4FqrRw&oe=6ADE521E",
@@ -328817,7 +328784,7 @@
     "range": "限區外送（官網輸入地址後由系統分配門市）",
     "terms": "官網常見問題 Q4：「訂購可外送產品消費實際金額滿$399以上免收外送費」；外帶優惠僅限外帶。未滿 $399 的外送費官網未寫明。",
     "deliveryNote": "滿 $399 免外送費；未滿 $399 的外送費官網未寫明，請電話問門市",
-    "evidence": "達美樂官網尋找門市（dominos.com.tw/locate-us 與門市頁）列出本門市地址與電話；官網提供外送線上訂購 https://order.dominos.com.tw/delivery。門市頁電話未含區碼，本頁依門市所在縣市補上區碼。2026-12-25 查官網門市頁：週日營業至 21:00（本站原列 22:00，已更正）；當天門市頁週四顯示至 23:00，推測為 12/24 平安夜延長營業，本站週四仍列 10:55–21:00。",
+    "evidence": "達美樂官網尋找門市（dominos.com.tw/locate-us 與門市頁）列出本門市地址與電話；官網提供外送線上訂購 https://order.dominos.com.tw/delivery。門市頁電話未含區碼，本頁依門市所在縣市補上區碼。2026-12-25 查官網門市頁：週日營業至 21:00（本站原列 22:00，已更正）。",
     "source": "https://www.dominos.com.tw/store/TW-store-82998",
     "cuisine": "披薩",
     "cuisineTags": [
@@ -538142,7 +538109,7 @@
   {
     "id": "dbd-570156",
     "slug": "東夯肉販",
-    "name": "東夯肉販",
+    "name": "東夯肉飯",
     "district": "內湖區",
     "address": "瑞光路393巷8號1樓自由美食廣場11號櫃位",
     "cuisine": "便當、中式、日式",
@@ -538260,7 +538227,12 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=570156",
     "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "15個盒餐以上即可外送，外送盒餐不附湯；中午訂餐點請於上午11：00前來電"
+    "deliverySummary": "15個盒餐以上即可外送，外送盒餐不附湯；中午訂餐點請於上午11：00前來電",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-570156.webp",
+    "imageSource": "https://donghang.wixsite.com/donghang",
+    "imageOriginal": "https://static.wixstatic.com/media/4ad206_9a099d6b08b14b18bec49a5910d1e99a~mv2.jpg",
+    "imageCheckedAt": "2026-12-30",
+    "imageDish": "雞腿套餐"
   },
   {
     "id": "dbd-487301",
@@ -552796,148 +552768,7 @@
     "menuCheckedAt": "2026-10-29",
     "deliverySummary": "1公里內，滿300元可外送；1-3公里，滿600元可外送；3公里以上，滿1000元可外送"
   },
-  {
-    "id": "dbd-540468",
-    "slug": "柚菴燒-台中福雅店",
-    "name": "柚菴燒 台中福雅店",
-    "district": "西屯區",
-    "address": "福雅路115號",
-    "cuisine": "便當、日式",
-    "cuisineTags": [
-      "便當",
-      "日式"
-    ],
-    "phone": "04-2462-6522",
-    "orderUrl": "https://dinbendon.net/do/idine?shop=540468",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送相關文字：「六個外送，需要提前1天訂」；店家頁地址 台中市西屯區福雅路115號、電話 04-24626522；店家資料最後更新 2026/02/09。下單前請先來電確認。",
-    "source": "https://dinbendon.net/do/idine?shop=540468；Checked: 2026-10-29",
-    "checkedAt": "2026-10-29",
-    "chain": false,
-    "featured": false,
-    "origin": "dbd-daily-20261029",
-    "confidence": "medium",
-    "deliveryMinType": "quantity",
-    "deliveryMinValue": 6,
-    "deliveryMinLabel": "六個外送，需要提前1天訂",
-    "city": "台中市",
-    "orderChannel": "dinbendon",
-    "menu": {
-      "items": [
-        {
-          "name": "新蔬食菜飯(蛋素)",
-          "price": 90
-        },
-        {
-          "name": "松露鹽烤杏鮑菇(蛋素)",
-          "price": 110
-        },
-        {
-          "name": "田樂燒時令菜(蛋素)",
-          "price": 110
-        },
-        {
-          "name": "柚子味噌雞排",
-          "price": 110
-        },
-        {
-          "name": "日式蒸煮雞胸",
-          "price": 110
-        },
-        {
-          "name": "檸檬炙燒雞腿",
-          "price": 130
-        },
-        {
-          "name": "日式照燒雞腿",
-          "price": 130
-        },
-        {
-          "name": "柚子胡椒豬",
-          "price": 110
-        },
-        {
-          "name": "和風醬燒豬",
-          "price": 110
-        },
-        {
-          "name": "鹽燒松阪豬",
-          "price": 130
-        },
-        {
-          "name": "柚菴燒鯖魚",
-          "price": 130
-        },
-        {
-          "name": "甘露煮秋刀魚",
-          "price": 120
-        },
-        {
-          "name": "蒜香松露雞胸",
-          "price": 160
-        },
-        {
-          "name": "有馬山椒牛肉",
-          "price": 150
-        },
-        {
-          "name": "芥茉子櫻桃鴨胸",
-          "price": 150
-        },
-        {
-          "name": "精緻時令菜田樂燒",
-          "price": 230,
-          "category": "精緻飯盒"
-        },
-        {
-          "name": "精緻日式照燒雞腿",
-          "price": 230,
-          "category": "精緻飯盒"
-        },
-        {
-          "name": "精緻有馬山椒牛肉",
-          "price": 280,
-          "category": "精緻飯盒"
-        },
-        {
-          "name": "精緻蒲燒鰻魚",
-          "price": 320,
-          "category": "精緻飯盒"
-        },
-        {
-          "name": "味噌湯（單點／加購）",
-          "price": "20／10",
-          "category": "小食與湯品"
-        },
-        {
-          "name": "芙蓉茶碗蒸（單點／加購）",
-          "price": "40／35",
-          "category": "小食與湯品"
-        },
-        {
-          "name": "牛蒡養生雞湯（單點／加購）",
-          "price": "50／40",
-          "category": "小食與湯品"
-        },
-        {
-          "name": "換紫米",
-          "price": 10,
-          "category": "換購,請備註"
-        },
-        {
-          "name": "換松露飯",
-          "price": 40,
-          "category": "換購,請備註"
-        }
-      ],
-      "source": "https://dinbendon.net/do/idine?shop=540468",
-      "fetchedOn": "2026-10-29",
-      "total": 24,
-      "sourceUpdated": "2026-02-09"
-    },
-    "menuSource": "https://dinbendon.net/do/idine?shop=540468",
-    "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "六個外送，需要提前1天訂"
-  },
+
   {
     "id": "dbd-651309",
     "slug": "拾溫清爽中式便當-健康餐盒",
@@ -588273,98 +588104,114 @@
     "menu": {
       "items": [
         {
-          "name": "玫瑰油雞飯（白飯／五穀飯）",
-          "price": 120
-        },
-        {
-          "name": "金牌三寶飯（白飯／五穀飯）",
+          "name": "金牌三寶飯",
           "price": 130
         },
         {
-          "name": "明爐鴨腿飯（白飯／五穀飯）",
+          "name": "明爐鴨腿飯",
           "price": 150
         },
         {
-          "name": "至尊招牌飯（白飯／五穀飯）",
+          "name": "至尊招牌飯",
           "price": 150
         },
         {
-          "name": "御膳五寶飯（白飯／五穀飯）",
+          "name": "御膳五寶飯",
           "price": 170
         },
         {
-          "name": "脆皮燒肉飯（白飯／五穀飯）",
+          "name": "脆皮燒肉飯",
           "price": 120
         },
         {
-          "name": "廣東臘味飯（白飯／五穀飯）",
+          "name": "廣東臘味飯",
           "price": 130
         },
         {
-          "name": "脆皮燒鴨飯（白飯／五穀飯）",
+          "name": "脆皮燒鴨飯",
           "price": 120
         },
         {
-          "name": "蜜汁叉燒飯（白飯／五穀飯）",
+          "name": "蜜汁叉燒飯",
           "price": 120
         },
         {
-          "name": "玫瑰油雞腿飯（白飯／五穀飯）",
+          "name": "玫瑰油雞腿飯",
           "price": 130
         },
         {
-          "name": "燒鴨叉燒飯（白飯／五穀飯）",
+          "name": "燒鴨叉燒飯",
           "price": 120
         },
         {
-          "name": "燒鴨香腸飯（白飯／五穀飯）",
+          "name": "燒鴨香腸飯",
           "price": 120
         },
         {
-          "name": "燒鴨油雞飯（白飯／五穀飯）",
+          "name": "燒鴨油雞飯",
           "price": 120
         },
         {
-          "name": "燒鴨燒肉飯（白飯／五穀飯）",
+          "name": "燒鴨燒肉飯",
           "price": 120
         },
         {
-          "name": "油雞燒肉飯（白飯／五穀飯）",
+          "name": "油雞燒肉飯",
           "price": 120
         },
         {
-          "name": "油雞叉燒飯（白飯／五穀飯）",
+          "name": "油雞叉燒飯",
           "price": 120
         },
         {
-          "name": "油雞香腸飯（白飯／五穀飯）",
+          "name": "油雞香腸飯",
           "price": 120
         },
         {
-          "name": "叉燒香腸飯（白飯／五穀飯）",
+          "name": "叉燒香腸飯",
           "price": 120
         },
         {
-          "name": "燒肉叉燒飯（白飯／五穀飯）",
+          "name": "燒肉叉燒飯",
           "price": 120
         },
         {
-          "name": "燒肉香腸飯（白飯／五穀飯）",
+          "name": "燒肉香腸飯",
           "price": 120
         },
         {
-          "name": "蜜汁燒雞腿飯（白飯／五穀飯）",
+          "name": "蜜汁燒雞腿飯",
           "price": 130
+        },
+        {
+          "name": "玫瑰油雞飯",
+          "price": 120
+        },
+        {
+          "name": "蜜汁香腸飯",
+          "price": 120
+        },
+        {
+          "name": "老饕三燒飯(燒鴨.燒肉.叉燒)",
+          "price": 130
+        },
+        {
+          "name": "大三寶雞腿飯",
+          "price": 170
         }
       ],
-      "source": "https://dinbendon.net/do/idine?shop=302354",
-      "fetchedOn": "2026-10-31",
-      "total": 21,
-      "sourceUpdated": "2026-09-21"
+      "source": "https://yu-jia.com.tw/product.html",
+      "fetchedOn": "2026-12-30",
+      "total": 24
     },
-    "menuSource": "https://dinbendon.net/do/idine?shop=302354",
-    "menuCheckedAt": "2026-10-31",
-    "deliverySummary": "附近4個以上外送"
+    "menuSource": "https://yu-jia.com.tw/product.html",
+    "menuCheckedAt": "2026-12-30",
+    "deliverySummary": "附近4個以上外送",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-302354.webp",
+    "imageSource": "https://yu-jia.com.tw/product.html",
+    "imageOriginal": "https://yu-jia.com.tw/images/p01.png",
+    "imageCheckedAt": "2026-12-30",
+    "imageDish": "金牌三寶飯"
   },
   {
     "id": "dbd-565663",
@@ -611189,6 +611036,7 @@
     "name": "新市嘉昌雞肉飯",
     "district": "新市區",
     "address": "光華街175號",
+    "hours": "10:00–21:00",
     "cuisine": "雞肉飯、便當",
     "cuisineTags": [
       "雞肉飯",
@@ -639284,6 +639132,7 @@
     "name": "新竹果子家",
     "district": "東區",
     "address": "光復路一段89巷67號",
+    "hours": "週一至週六 11:00–19:00（售完提早打烊）",
     "cuisine": "小吃",
     "cuisineTags": [
       "小吃"

@@ -850,6 +850,10 @@
 
   /** Shops removed on 2026-10-22 (no verifiable source, or closed) -> their district listing. */
   var HIDDEN_SHOPS = {
+    /* 2026-12-30 pre-order-only — Ocard 公告「「外送」，請於3天前預訂」 */
+    'cg-82': 'guide/zhongshan-delivery.html',
+    /* 2026-12-30 pre-order-only — 訂便當網 shop=540468 公告「六個外送,需要提前1天訂」 */
+    'dbd-540468': 'district/xitun.html',
     /* 2026-12-23 pre-order-only — accuracy spot-check: 訂便當網 shop=467850 公告「20個以上，須前一天訂購」 */
     'nt-scout-lead-301': 'guide/tucheng-delivery.html',
     /* 2026-12-18 closed/moved — accuracy spot-check: 訂便當網 shop=62132 404, 原址光復路一段316號現為悟饕池上飯包新竹光復店 */
