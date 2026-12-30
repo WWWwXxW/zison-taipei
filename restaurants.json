@@ -122429,7 +122429,7 @@
     "hours": "約 11:30–23:59",
     "evidence": "iCHEF 店家提醒：點滿五鍋以上即可外送；外送路程以 5 公里 為限，消費滿一千以上以 8 公里 為限；單次外送上限約 15 鍋",
     "source": "iCHEF pt0MetJU",
-    "orderUrl": "https://shop.ichefpos.com/store/pt0MetJU/ordering",
+    "officialUrl": "https://shop.ichefpos.com/store/pt0MetJU/ordering",
     "phone": "02-2990-1230",
     "address": "中華路一段45巷1號",
     "city": "新北市",
@@ -187606,10 +187606,10 @@
     "freeDeliveryThreshold": null,
     "deliveryFee": null,
     "hours": "約 11:00–19:00；週日休（以現場為準）",
-    "evidence": "食記明示店家自送預訂：「訂購電話：04-7220911(外送服務請於11:00之前訂購)」",
+    "evidence": "食記明示店家自送預訂：「訂購電話：04-7220911(外送服務請於11:00之前訂購)」；店家官網（dashengfood.kanorio.com，2026）：地址彰化市南平街97號、電話04-722-0911",
     "source": "ants／lovetpe 食記；footinder",
     "phone": "04-722-0911",
-    "address": "舊址陳稜路65號"
+    "address": "南平街97號"
   },
   {
     "id": "ch-scout-lead-13",
@@ -538142,7 +538142,7 @@
   {
     "id": "dbd-570156",
     "slug": "東夯肉販",
-    "name": "東夯肉販",
+    "name": "東夯肉飯",
     "district": "內湖區",
     "address": "瑞光路393巷8號1樓自由美食廣場11號櫃位",
     "cuisine": "便當、中式、日式",
