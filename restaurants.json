@@ -538227,7 +538227,12 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=570156",
     "menuCheckedAt": "2026-10-29",
-    "deliverySummary": "15個盒餐以上即可外送，外送盒餐不附湯；中午訂餐點請於上午11：00前來電"
+    "deliverySummary": "15個盒餐以上即可外送，外送盒餐不附湯；中午訂餐點請於上午11：00前來電",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-570156.webp",
+    "imageSource": "https://donghang.wixsite.com/donghang",
+    "imageOriginal": "https://static.wixstatic.com/media/4ad206_9a099d6b08b14b18bec49a5910d1e99a~mv2.jpg",
+    "imageCheckedAt": "2026-12-30",
+    "imageDish": "雞腿套餐"
   },
   {
     "id": "dbd-487301",
@@ -588099,98 +588104,114 @@
     "menu": {
       "items": [
         {
-          "name": "玫瑰油雞飯（白飯／五穀飯）",
-          "price": 120
-        },
-        {
-          "name": "金牌三寶飯（白飯／五穀飯）",
+          "name": "金牌三寶飯",
           "price": 130
         },
         {
-          "name": "明爐鴨腿飯（白飯／五穀飯）",
+          "name": "明爐鴨腿飯",
           "price": 150
         },
         {
-          "name": "至尊招牌飯（白飯／五穀飯）",
+          "name": "至尊招牌飯",
           "price": 150
         },
         {
-          "name": "御膳五寶飯（白飯／五穀飯）",
+          "name": "御膳五寶飯",
           "price": 170
         },
         {
-          "name": "脆皮燒肉飯（白飯／五穀飯）",
+          "name": "脆皮燒肉飯",
           "price": 120
         },
         {
-          "name": "廣東臘味飯（白飯／五穀飯）",
+          "name": "廣東臘味飯",
           "price": 130
         },
         {
-          "name": "脆皮燒鴨飯（白飯／五穀飯）",
+          "name": "脆皮燒鴨飯",
           "price": 120
         },
         {
-          "name": "蜜汁叉燒飯（白飯／五穀飯）",
+          "name": "蜜汁叉燒飯",
           "price": 120
         },
         {
-          "name": "玫瑰油雞腿飯（白飯／五穀飯）",
+          "name": "玫瑰油雞腿飯",
           "price": 130
         },
         {
-          "name": "燒鴨叉燒飯（白飯／五穀飯）",
+          "name": "燒鴨叉燒飯",
           "price": 120
         },
         {
-          "name": "燒鴨香腸飯（白飯／五穀飯）",
+          "name": "燒鴨香腸飯",
           "price": 120
         },
         {
-          "name": "燒鴨油雞飯（白飯／五穀飯）",
+          "name": "燒鴨油雞飯",
           "price": 120
         },
         {
-          "name": "燒鴨燒肉飯（白飯／五穀飯）",
+          "name": "燒鴨燒肉飯",
           "price": 120
         },
         {
-          "name": "油雞燒肉飯（白飯／五穀飯）",
+          "name": "油雞燒肉飯",
           "price": 120
         },
         {
-          "name": "油雞叉燒飯（白飯／五穀飯）",
+          "name": "油雞叉燒飯",
           "price": 120
         },
         {
-          "name": "油雞香腸飯（白飯／五穀飯）",
+          "name": "油雞香腸飯",
           "price": 120
         },
         {
-          "name": "叉燒香腸飯（白飯／五穀飯）",
+          "name": "叉燒香腸飯",
           "price": 120
         },
         {
-          "name": "燒肉叉燒飯（白飯／五穀飯）",
+          "name": "燒肉叉燒飯",
           "price": 120
         },
         {
-          "name": "燒肉香腸飯（白飯／五穀飯）",
+          "name": "燒肉香腸飯",
           "price": 120
         },
         {
-          "name": "蜜汁燒雞腿飯（白飯／五穀飯）",
+          "name": "蜜汁燒雞腿飯",
           "price": 130
+        },
+        {
+          "name": "玫瑰油雞飯",
+          "price": 120
+        },
+        {
+          "name": "蜜汁香腸飯",
+          "price": 120
+        },
+        {
+          "name": "老饕三燒飯(燒鴨.燒肉.叉燒)",
+          "price": 130
+        },
+        {
+          "name": "大三寶雞腿飯",
+          "price": 170
         }
       ],
-      "source": "https://dinbendon.net/do/idine?shop=302354",
-      "fetchedOn": "2026-10-31",
-      "total": 21,
-      "sourceUpdated": "2026-09-21"
+      "source": "https://yu-jia.com.tw/product.html",
+      "fetchedOn": "2026-12-30",
+      "total": 24
     },
-    "menuSource": "https://dinbendon.net/do/idine?shop=302354",
-    "menuCheckedAt": "2026-10-31",
-    "deliverySummary": "附近4個以上外送"
+    "menuSource": "https://yu-jia.com.tw/product.html",
+    "menuCheckedAt": "2026-12-30",
+    "deliverySummary": "附近4個以上外送",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-302354.webp",
+    "imageSource": "https://yu-jia.com.tw/product.html",
+    "imageOriginal": "https://yu-jia.com.tw/images/p01.png",
+    "imageCheckedAt": "2026-12-30",
+    "imageDish": "金牌三寶飯"
   },
   {
     "id": "dbd-565663",
