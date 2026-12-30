@@ -48421,14 +48421,14 @@
     "origin": "scout",
     "confidence": "high",
     "hours": "約 11:00–20:00",
-    "evidence": "訂便當網公用店家明示「5個外送」；崇仁路一段38號",
+    "evidence": "2026-12-30 讀者通報更正：十個才可外送（使用者回報，請電話確認）；原訂便當網公用店家（最後修改 2025/03/26）寫「5個外送」；崇仁路一段38號",
     "source": "dinbendon shop=466751; LINE熱點／twagoda 交叉電話",
-    "checkedAt": "2026-09-21",
+    "checkedAt": "2026-12-31",
     "phone": "02-2892-6523",
     "address": "崇仁路一段38號",
     "deliveryMinType": "count",
-    "deliveryMinValue": 5,
-    "deliveryMinLabel": "滿 5 個",
+    "deliveryMinValue": 10,
+    "deliveryMinLabel": "滿 10 個",
     "city": "台北市",
     "menu": {
       "items": [
@@ -48510,7 +48510,7 @@
     "menuSource": "https://www.dinbendon.net/do/idine?shop=466751",
     "menuCheckedAt": "2026-10-22",
     "officialUrl": "https://www.dinbendon.net/do/idine?shop=466751",
-    "deliverySummary": "5 個以上就外送"
+    "deliverySummary": "10 個以上就外送"
   },
   {
     "id": "scout-b7-161",
