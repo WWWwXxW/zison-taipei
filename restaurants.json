@@ -19306,12 +19306,12 @@
     "orderUrl": "https://taiwanyansuji.oddle.me",
     "hours": "每日 11:30–19:30",
     "range": "由官方Oddle依送達地址判定",
-    "terms": "外送範圍：由官方Oddle依送達地址判定；起送：NT$500；最低運費：NT$100；最高運費：NT$250；運費：NT$100",
+    "terms": "外送範圍：由官方Oddle依送達地址判定；起送：NT$500；運費：NT$30 起（官方訂購須知「運費30元起，實際金額請依系統判定為準」）",
     "freeDeliveryThreshold": null,
-    "deliveryFee": 100,
-    "evidence": "Oddle 外送目錄與店家頁 https://tw-eats.oddle.me/menus/taiwan-yansuji 列出台北市地址並開放外送；官方店舖連結 https://taiwanyansuji.oddle.me。",
+    "deliveryFee": 30,
+    "evidence": "Oddle 外送目錄與店家頁 https://tw-eats.oddle.me/menus/taiwan-yansuji 列出台北市地址並開放外送；官方店舖連結 https://taiwanyansuji.oddle.me。；2026-12-31 核對官方 Oddle 訂購須知：運費30元起，實際金額依系統判定",
     "source": "https://taiwanyansuji.oddle.me；Discover: https://tw-eats.oddle.me/menus/taiwan-yansuji；Checked: 2026-09-21；Batch: oddle-discover-20260921",
-    "checkedAt": "2026-09-21",
+    "checkedAt": "2026-12-31",
     "chain": false,
     "featured": false,
     "origin": "scout",
@@ -127772,16 +127772,16 @@
     "featured": false,
     "origin": "scout",
     "confidence": "high",
-    "checkedAt": "2026-09-22",
+    "checkedAt": "2026-12-31",
     "deliveryMinType": null,
     "deliveryMinValue": null,
     "deliveryMinLabel": null,
     "freeDeliveryThreshold": null,
     "deliveryFee": null,
     "hours": "約 15:00–00:00；週一公休",
-    "evidence": "iCHEF 線上點餐公開品項／說明：「外送(兩公里內200元可外送)」；備註句：「兩公里內兩百元即可外送，每超過1公里需加點商品100元。以此類推!」",
+    "evidence": "iCHEF 線上點餐公開品項／說明：「外送(兩公里內200元可外送)」；備註句：「兩公里內兩百元即可外送，每超過1公里需加點商品100元。以此類推!」；2026-12-31 核對：iCHEF 頁面改為「僅供瀏覽菜單」，請打電話訂",
     "source": "iCHEF yTsnYP9s；safood",
-    "orderUrl": "https://shop.ichefpos.com/store/yTsnYP9s/ordering",
+    "officialUrl": "https://shop.ichefpos.com/store/yTsnYP9s/ordering",
     "phone": "0900-202-468",
     "address": "北區健行路468號",
     "imageUrl": "https://zisong.tw/assets/shops/tc-scout-lead-21.webp",
@@ -145675,14 +145675,14 @@
     "featured": false,
     "origin": "scout",
     "confidence": "high",
-    "checkedAt": "2026-09-22",
+    "checkedAt": "2026-12-31",
     "deliveryMinType": "amount",
     "deliveryMinValue": 500,
-    "deliveryMinLabel": "滿 $500",
+    "deliveryMinLabel": "滿 $500–800",
     "freeDeliveryThreshold": null,
     "deliveryFee": null,
     "hours": "店家沒寫，請電話問店家",
-    "evidence": "訂便當網頁／說明：「南屯店($500外送)」",
+    "evidence": "訂便當網店家頁（共用頁，最後更新 2026/11/17）同頁寫法不一：說明「南屯店($500外送)」、電話欄「04-23873533($600外送)」、公告「南屯店800 外送」；下單前請先來電確認門檻（2026-12-31 核對）",
     "source": "dinbendon shop=228788；txg.twagoda",
     "orderUrl": "https://www.dinbendon.net/do/idine?shop=228788",
     "phone": "04-2387-3533",
@@ -145847,7 +145847,7 @@
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=228788",
     "menuCheckedAt": "2026-10-22",
-    "deliverySummary": "滿 $500 外送"
+    "deliverySummary": "滿 $500–800 外送（店家頁寫 $500／$600／$800，先電話確認）"
   },
   {
     "id": "kh-scout-lead-1",
@@ -174412,7 +174412,251 @@
     "source": "y00.tw/flyin-bento 2022-02",
     "phone": "03-6681205",
     "address": "勝利一路85號1樓",
-    "deliverySummary": "滿 $400 外送"
+    "deliverySummary": "滿 $400 外送",
+    "imageUrl": "https://zisong.tw/assets/shops/hc-scout-lead-16.webp",
+    "imageSource": "https://www.fly-into-the-kitchen.com/",
+    "imageOriginal": "https://www.fly-into-the-kitchen.com/archive/image/article3/index/pro3.jpg",
+    "imageCheckedAt": "2026-12-31",
+    "imageDish": "西班牙煙燻去骨雞腿餐盒",
+    "menu": {
+      "items": [
+        {
+          "name": "海陸豪華寶盒",
+          "price": 509,
+          "category": "雙拼系列"
+        },
+        {
+          "name": "非晉經典雙拼(雞腿+松阪豬)",
+          "price": 409,
+          "category": "雙拼系列"
+        },
+        {
+          "name": "檸香鯖魚去骨雞腿",
+          "price": 399,
+          "category": "雙拼系列"
+        },
+        {
+          "name": "非晉人氣雙拼(雞腿+板腱牛)",
+          "price": 369,
+          "category": "雙拼系列"
+        },
+        {
+          "name": "雙拼蒸烤雞腿烤蝦",
+          "price": 319,
+          "category": "雙拼系列"
+        },
+        {
+          "name": "低脂雙拼(雞胸+杏鮑菇)",
+          "price": 269,
+          "category": "雙拼系列"
+        },
+        {
+          "name": "香烤菲力牛",
+          "price": 309,
+          "category": "主食系列"
+        },
+        {
+          "name": "芥末椒鹽大鮭魚",
+          "price": 309,
+          "category": "主食系列"
+        },
+        {
+          "name": "檸香金目鱸魚",
+          "price": 309,
+          "category": "主食系列"
+        },
+        {
+          "name": "芥末椒鹽烤松阪豬",
+          "price": 299,
+          "category": "主食系列"
+        },
+        {
+          "name": "芥末椒鹽烤蝦",
+          "price": 279,
+          "category": "主食系列"
+        },
+        {
+          "name": "板腱牛佐法式油封蒜頭",
+          "price": 279,
+          "category": "主食系列"
+        },
+        {
+          "name": "檸香鯖魚",
+          "price": 279,
+          "category": "主食系列"
+        },
+        {
+          "name": "芥末椒鹽鮭魚(半)",
+          "price": 259,
+          "category": "主食系列"
+        },
+        {
+          "name": "西班牙煙燻去骨雞腿",
+          "price": 239,
+          "category": "主食系列"
+        },
+        {
+          "name": "舒肥原味雞胸",
+          "price": 209,
+          "category": "主食系列"
+        },
+        {
+          "name": "義式杏鮑菇",
+          "price": 179,
+          "category": "主食系列"
+        },
+        {
+          "name": "地瓜低脂(不含紫米飯)",
+          "price": 125,
+          "category": "主食系列"
+        },
+        {
+          "name": "豬多多芥末椒鹽松阪豬餐盒",
+          "price": 449,
+          "category": "肉多多系列"
+        },
+        {
+          "name": "蝦多多芥末椒鹽大蝦餐盒",
+          "price": 419,
+          "category": "肉多多系列"
+        },
+        {
+          "name": "牛多多板腱牛佐法式油封蒜頭",
+          "price": 419,
+          "category": "肉多多系列"
+        },
+        {
+          "name": "左腳右腳去骨雞腿餐盒",
+          "price": 339,
+          "category": "肉多多系列"
+        },
+        {
+          "name": "雞多多舒肥雞胸餐盒",
+          "price": 279,
+          "category": "肉多多系列"
+        },
+        {
+          "name": "菇多多杏鮑菇餐盒",
+          "price": 229,
+          "category": "肉多多系列"
+        },
+        {
+          "name": "海陸豪華義大利麵",
+          "price": 539,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "非晉經典雙拼義大利麵",
+          "price": 439,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "非晉人氣雙拼義大利麵",
+          "price": 399,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "雞腿烤蝦義大利麵",
+          "price": 349,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "香烤椒鹽鮭魚義大利麵",
+          "price": 339,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "香烤菲力牛義大利麵",
+          "price": 339,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "檸香鱸魚義大利麵",
+          "price": 339,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "香烤椒鹽松阪豬義大利麵",
+          "price": 329,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "椒鹽烤蝦義大利麵",
+          "price": 309,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "板腱牛佐法式油封蒜頭義大利麵",
+          "price": 309,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "檸香鯖魚義大利麵",
+          "price": 309,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "低脂雙拼義大利麵",
+          "price": 299,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "西班牙烤雞腿義大利麵",
+          "price": 269,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "舒肥雞胸義大利麵",
+          "price": 239,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "香烤義式杏鮑菇義大利麵",
+          "price": 209,
+          "category": "PASTA 系列"
+        },
+        {
+          "name": "冰檸蘋果芭樂原汁",
+          "price": 149,
+          "category": "現打果汁"
+        },
+        {
+          "name": "招牌蔬果原汁",
+          "price": 139,
+          "category": "現打果汁"
+        },
+        {
+          "name": "超濃芭樂原汁",
+          "price": 129,
+          "category": "現打果汁"
+        },
+        {
+          "name": "胡蘿蔔原汁",
+          "price": 129,
+          "category": "現打果汁"
+        },
+        {
+          "name": "主廚南瓜濃湯",
+          "price": 99,
+          "category": "茶類・濃湯"
+        },
+        {
+          "name": "南非國寶茶",
+          "price": 50,
+          "category": "茶類・濃湯"
+        },
+        {
+          "name": "玫瑰綠茶",
+          "price": 50,
+          "category": "茶類・濃湯"
+        }
+      ],
+      "source": "https://www.fly-into-the-kitchen.com/article_d.php?lang=tw&tb=9&id=171",
+      "fetchedOn": "2026-12-31",
+      "total": 46
+    },
+    "menuSource": "https://www.fly-into-the-kitchen.com/article_d.php?lang=tw&tb=9&id=171",
+    "menuCheckedAt": "2026-12-31"
   },
   {
     "id": "hc-scout-lead-17",
@@ -181280,7 +181524,12 @@
       "source": "https://www.dinbendon.net/do/idine?shop=329944"
     },
     "menuSource": "https://www.dinbendon.net/do/idine?shop=329944",
-    "deliverySummary": "滿 $500 外送"
+    "deliverySummary": "滿 $500 外送",
+    "imageUrl": "https://zisong.tw/assets/shops/hc-scout-lead-75.webp",
+    "imageSource": "https://www.diyishun.com.tw/products",
+    "imageOriginal": "https://www.diyishun.com.tw/upload/products_list_pic/twL_products_26K13_veJzjgZdHS.png",
+    "imageCheckedAt": "2026-12-31",
+    "imageDish": "赤肉焿"
   },
   {
     "id": "hc-scout-lead-76",
@@ -604752,7 +605001,12 @@
     },
     "menuSource": "https://dinbendon.net/do/idine?shop=596218",
     "menuCheckedAt": "2026-10-31",
-    "deliverySummary": "台元園區300元以上外送"
+    "deliverySummary": "台元園區300元以上外送",
+    "imageUrl": "https://zisong.tw/assets/shops/dbd-596218.webp",
+    "imageSource": "https://www.diyishun.com.tw/products",
+    "imageOriginal": "https://www.diyishun.com.tw/upload/products_list_pic/twL_products_26K13_veJzjgZdHS.png",
+    "imageCheckedAt": "2026-12-31",
+    "imageDish": "赤肉焿"
   },
   {
     "id": "dbd-563355",
