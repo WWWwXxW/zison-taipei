@@ -1,7 +1,7 @@
 {
  "period": [
-  "2026-12-23",
-  "2026-12-29"
+  "2026-12-24",
+  "2026-12-30"
  ],
  "pages": {
   "district/beitou.html": {
@@ -45,11 +45,28 @@
      1
     ],
     [
-     "cy-scout-lead-25",
+     "cy-scout-lead-28",
      1
     ],
     [
-     "cy-scout-lead-26",
+     "cy-scout-lead-40",
+     1
+    ],
+    [
+     "tc-scout-lead-34",
+     11
+    ]
+   ]
+  },
+  "district/chiayi-west.html": {
+   "area": [
+    "嘉義市",
+    "西區"
+   ],
+   "scope": "city",
+   "shops": [
+    [
+     "cy-scout-lead-1",
      1
     ],
     [
@@ -61,37 +78,8 @@
      1
     ],
     [
-     "cy-scout-lead-5",
-     1
-    ]
-   ]
-  },
-  "district/chiayi-west.html": {
-   "area": [
-    "嘉義市",
-    "西區"
-   ],
-   "scope": "district",
-   "shops": [
-    [
-     "cy-scout-lead-1",
-     1
-    ],
-    [
-     "cy-scout-lead-25",
-     1
-    ],
-    [
-     "cy-scout-lead-26",
-     1
-    ],
-    [
-     "cy-scout-lead-28",
-     1
-    ],
-    [
-     "cy-scout-lead-5",
-     1
+     "tc-scout-lead-34",
+     11
     ]
    ]
   },
@@ -103,7 +91,7 @@
    "scope": "city",
    "shops": [
     [
-     "dbd-250491",
+     "scout-lead-352",
      4
     ],
     [
@@ -111,19 +99,15 @@
      3
     ],
     [
+     "scout-b5-195",
+     3
+    ],
+    [
      "scout-lead-340",
      3
     ],
     [
-     "scout-lead-352",
-     3
-    ],
-    [
-     "dbd-172789",
-     2
-    ],
-    [
-     "dbd-314934",
+     "dbd-250491",
      2
     ],
     [
@@ -132,6 +116,10 @@
     ],
     [
      "dbd-646883",
+     2
+    ],
+    [
+     "scout-b10-221",
      2
     ]
    ]
@@ -145,30 +133,30 @@
    "shops": [
     [
      "tc-scout-lead-34",
-     12
+     11
     ],
     [
-     "kh-scout-lead-89",
-     6
-    ],
-    [
-     "nt-scout-lead-394",
+     "dbd-649845",
      5
     ],
     [
-     "dbd-250491",
+     "kh-scout-lead-89",
+     5
+    ],
+    [
+     "hc-scout-lead-87",
      4
     ],
     [
-     "eatogether-13",
+     "nt-scout-lead-394",
+     4
+    ],
+    [
+     "scout-lead-352",
      4
     ],
     [
      "dbd-347548",
-     3
-    ],
-    [
-     "dbd-649845",
      3
     ],
     [
@@ -185,12 +173,12 @@
    "scope": "city",
    "shops": [
     [
-     "kh-scout-lead-89",
-     6
+     "dbd-649845",
+     5
     ],
     [
-     "dbd-649845",
-     3
+     "kh-scout-lead-89",
+     5
     ],
     [
      "dbd-146772",
@@ -234,12 +222,16 @@
      1
     ],
     [
-     "ch-scout-lead-6",
+     "ch-scout-lead-2",
      1
     ],
     [
-     "tc-scout-lead-34",
-     12
+     "ch-scout-lead-20",
+     1
+    ],
+    [
+     "ch-scout-lead-6",
+     1
     ]
    ]
   },
@@ -252,30 +244,30 @@
    "shops": [
     [
      "tc-scout-lead-34",
-     12
+     11
     ],
     [
-     "kh-scout-lead-89",
-     6
-    ],
-    [
-     "nt-scout-lead-394",
+     "dbd-649845",
      5
     ],
     [
-     "dbd-250491",
+     "kh-scout-lead-89",
+     5
+    ],
+    [
+     "hc-scout-lead-87",
      4
     ],
     [
-     "eatogether-13",
+     "nt-scout-lead-394",
+     4
+    ],
+    [
+     "scout-lead-352",
      4
     ],
     [
      "dbd-347548",
-     3
-    ],
-    [
-     "dbd-649845",
      3
     ],
     [
@@ -329,12 +321,12 @@
    "scope": "city",
    "shops": [
     [
-     "kh-scout-lead-89",
-     6
+     "dbd-649845",
+     5
     ],
     [
-     "dbd-649845",
-     3
+     "kh-scout-lead-89",
+     5
     ],
     [
      "dbd-146772",
@@ -371,7 +363,7 @@
    "shops": [
     [
      "dbd-172789",
-     2
+     1
     ],
     [
      "dbd-311707",
@@ -407,6 +399,14 @@
      1
     ],
     [
+     "kfc-twi150",
+     1
+    ],
+    [
+     "tn-scout-lead-101",
+     1
+    ],
+    [
      "tn-scout-lead-22",
      1
     ],
@@ -419,11 +419,11 @@
      1
     ],
     [
-     "tn-scout-lead-45",
+     "tn-scout-lead-59",
      1
     ],
     [
-     "tn-scout-lead-47",
+     "tn-scout-lead-71",
      1
     ]
    ]
@@ -437,10 +437,6 @@
    "shops": [
     [
      "nt-scout-lead-394",
-     5
-    ],
-    [
-     "eatogether-13",
      4
     ],
     [
@@ -452,7 +448,7 @@
      3
     ],
     [
-     "nt-scout-lead-175",
+     "kaifun-22",
      3
     ],
     [
@@ -460,11 +456,15 @@
      3
     ],
     [
+     "eatogether-13",
+     2
+    ],
+    [
      "kaifun-19",
      2
     ],
     [
-     "kaifun-22",
+     "kaifun-4",
      2
     ]
    ]
@@ -474,39 +474,23 @@
     "新竹市",
     "香山區"
    ],
-   "scope": "sitewide",
+   "scope": "city",
    "shops": [
     [
+     "dbd-84375",
+     2
+    ],
+    [
+     "hc-scout-lead-109",
+     1
+    ],
+    [
+     "hc-scout-lead-81",
+     1
+    ],
+    [
      "tc-scout-lead-34",
-     12
-    ],
-    [
-     "kh-scout-lead-89",
-     6
-    ],
-    [
-     "nt-scout-lead-394",
-     5
-    ],
-    [
-     "dbd-250491",
-     4
-    ],
-    [
-     "eatogether-13",
-     4
-    ],
-    [
-     "dbd-347548",
-     3
-    ],
-    [
-     "dbd-649845",
-     3
-    ],
-    [
-     "dominos-82917",
-     3
+     11
     ]
    ]
   },
@@ -526,7 +510,7 @@
      3
     ],
     [
-     "nt-scout-lead-277",
+     "nt-scout-lead-227",
      2
     ],
     [
@@ -534,7 +518,7 @@
      1
     ],
     [
-     "nt-scout-lead-227",
+     "nt-scout-lead-277",
      1
     ],
     [
@@ -572,7 +556,7 @@
     ],
     [
      "tc-scout-lead-34",
-     12
+     11
     ]
    ]
   },
@@ -597,7 +581,7 @@
     ],
     [
      "nt-scout-lead-394",
-     5
+     4
     ]
    ]
   },
@@ -613,6 +597,14 @@
      1
     ],
     [
+     "kfc-twi150",
+     1
+    ],
+    [
+     "tn-scout-lead-101",
+     1
+    ],
+    [
      "tn-scout-lead-22",
      1
     ],
@@ -625,11 +617,11 @@
      1
     ],
     [
-     "tn-scout-lead-45",
+     "tn-scout-lead-59",
      1
     ],
     [
-     "tn-scout-lead-47",
+     "tn-scout-lead-71",
      1
     ]
    ]
@@ -642,12 +634,12 @@
    "scope": "city",
    "shops": [
     [
-     "kh-scout-lead-89",
-     6
+     "dbd-649845",
+     5
     ],
     [
-     "dbd-649845",
-     3
+     "kh-scout-lead-89",
+     5
     ],
     [
      "dbd-146772",
@@ -712,7 +704,7 @@
    "scope": "city",
    "shops": [
     [
-     "dbd-250491",
+     "scout-lead-352",
      4
     ],
     [
@@ -720,19 +712,15 @@
      3
     ],
     [
+     "scout-b5-195",
+     3
+    ],
+    [
      "scout-lead-340",
      3
     ],
     [
-     "scout-lead-352",
-     3
-    ],
-    [
-     "dbd-172789",
-     2
-    ],
-    [
-     "dbd-314934",
+     "dbd-250491",
      2
     ],
     [
@@ -741,6 +729,10 @@
     ],
     [
      "dbd-646883",
+     2
+    ],
+    [
+     "scout-b10-221",
      2
     ]
    ]
@@ -753,12 +745,12 @@
    "scope": "city",
    "shops": [
     [
-     "kh-scout-lead-89",
-     6
+     "dbd-649845",
+     5
     ],
     [
-     "dbd-649845",
-     3
+     "kh-scout-lead-89",
+     5
     ],
     [
      "dbd-146772",
@@ -831,12 +823,12 @@
    "scope": "city",
    "shops": [
     [
-     "kh-scout-lead-89",
-     6
+     "dbd-649845",
+     5
     ],
     [
-     "dbd-649845",
-     3
+     "kh-scout-lead-89",
+     5
     ],
     [
      "dbd-146772",
@@ -873,7 +865,7 @@
    "shops": [
     [
      "dbd-172789",
-     2
+     1
     ],
     [
      "dbd-311707",
@@ -906,10 +898,6 @@
    "shops": [
     [
      "nt-scout-lead-394",
-     5
-    ],
-    [
-     "eatogether-13",
      4
     ],
     [
@@ -921,7 +909,7 @@
      3
     ],
     [
-     "nt-scout-lead-175",
+     "kaifun-22",
      3
     ],
     [
@@ -929,11 +917,15 @@
      3
     ],
     [
+     "eatogether-13",
+     2
+    ],
+    [
      "kaifun-19",
      2
     ],
     [
-     "kaifun-22",
+     "kaifun-4",
      2
     ]
    ]
@@ -954,7 +946,7 @@
      3
     ],
     [
-     "nt-scout-lead-277",
+     "nt-scout-lead-227",
      2
     ],
     [
@@ -962,7 +954,7 @@
      1
     ],
     [
-     "nt-scout-lead-227",
+     "nt-scout-lead-277",
      1
     ],
     [
@@ -1000,7 +992,7 @@
     ],
     [
      "nt-scout-lead-394",
-     5
+     4
     ]
    ]
   }
