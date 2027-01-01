@@ -71436,7 +71436,11 @@
     "address": "中正路889-2號",
     "hours": "外送：週二–五 18:00–22:00（官方 Oddle 外送時段）",
     "city": "新北市",
-    "imageUrl": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/A1bc93b.jpg",
+    "imageUrl": "https://zisong.tw/assets/shops/nt-scout-lead-31.webp",
+    "imageSource": "https://hengigi.oddle.me/zh_TW",
+    "imageOriginal": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/b22712.jpg",
+    "imageCheckedAt": "2027-01-01",
+    "imageDish": "韓式一隻雞鍋（招牌原味）",
     "menu": {
       "items": [
         {
