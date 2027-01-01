@@ -71423,19 +71423,24 @@
     "featured": false,
     "origin": "scout",
     "confidence": "high",
-    "checkedAt": "2026-09-22",
+    "checkedAt": "2027-01-01",
     "deliveryMinType": "amount",
     "deliveryMinValue": 500,
     "deliveryMinLabel": "滿 $500 外送",
     "freeDeliveryThreshold": null,
     "deliveryFee": null,
-    "evidence": "官方 Oddle；開放外送",
+    "evidence": "官方 Oddle；開放外送 2027-01-01 核對官方 Oddle 店面資訊：外送營業時間星期二至星期五 18:00–22:00；地址、電話與本站一致。",
     "source": "hengigi.oddle.me",
     "orderUrl": "https://hengigi.oddle.me/zh_TW/stores",
     "phone": "02-2901-0899",
     "address": "中正路889-2號",
+    "hours": "外送：週二–五 18:00–22:00（官方 Oddle 外送時段）",
     "city": "新北市",
-    "imageUrl": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/A1bc93b.jpg",
+    "imageUrl": "https://zisong.tw/assets/shops/nt-scout-lead-31.webp",
+    "imageSource": "https://hengigi.oddle.me/zh_TW",
+    "imageOriginal": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/b22712.jpg",
+    "imageCheckedAt": "2027-01-01",
+    "imageDish": "韓式一隻雞鍋（招牌原味）",
     "menu": {
       "items": [
         {
@@ -504933,6 +504938,7 @@
     "name": "喜多園壽司(自由二路)",
     "district": "左營區",
     "address": "自由二路114號",
+    "hours": "週一公休",
     "cuisine": "壽司、便當、麵食",
     "cuisineTags": [
       "壽司",
@@ -504941,9 +504947,9 @@
     ],
     "phone": "07-557-3377",
     "orderUrl": "https://dinbendon.net/do/idine?shop=379194",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送條件：「滿500元外送；週一公休」；店家頁地址 高雄市左營區自由二路114號、電話 07-5573377, 07-5582166；店家資料最後更新 2025/08/22。下單前請先來電確認。",
+    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送條件：「滿500元外送；週一公休」；店家頁地址 高雄市左營區自由二路114號、電話 07-5573377, 07-5582166；店家資料最後更新 2025/08/22。下單前請先來電確認。 2027-01-01 核對訂便當網店家頁（2025/08/22 更新）：「周一公休」。",
     "source": "https://dinbendon.net/do/idine?shop=379194；Checked: 2026-10-27",
-    "checkedAt": "2026-10-27",
+    "checkedAt": "2027-01-01",
     "chain": false,
     "featured": false,
     "origin": "dbd-daily-20261027",
@@ -565793,303 +565799,7 @@
     "menuCheckedAt": "2026-10-30",
     "deliverySummary": "外送請先「來電」預約，由人員協助安排（外送條件請電話問店家）"
   },
-  {
-    "id": "dbd-590020",
-    "slug": "大慶麵店-復興店",
-    "name": "大慶麵店(復興店)",
-    "district": "東區",
-    "address": "復興路四段181號",
-    "cuisine": "麵食、便當",
-    "cuisineTags": [
-      "麵食",
-      "便當"
-    ],
-    "phone": "04-2224-0939",
-    "orderUrl": "https://dinbendon.net/do/idine?shop=590020",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送相關文字：「店家11點營業，最快12:30才能外送」；店家頁地址 台中市東區復興路四段181號、電話 04 2224 0939；店家資料最後更新 2025/03/13。下單前請先來電確認。",
-    "source": "https://dinbendon.net/do/idine?shop=590020；Checked: 2026-10-30",
-    "checkedAt": "2026-10-30",
-    "chain": false,
-    "featured": false,
-    "origin": "dbd-daily-20261030",
-    "confidence": "medium",
-    "deliveryMinType": null,
-    "deliveryMinValue": null,
-    "deliveryMinLabel": null,
-    "city": "台中市",
-    "orderChannel": "dinbendon",
-    "menu": {
-      "items": [
-        {
-          "name": "超人氣什錦麵",
-          "price": 140,
-          "category": "湯麵類"
-        },
-        {
-          "name": "泡菜肉片麵",
-          "price": 110,
-          "category": "湯麵類"
-        },
-        {
-          "name": "蚌麵",
-          "price": 110,
-          "category": "湯麵類"
-        },
-        {
-          "name": "豬肝麵（小／大）",
-          "price": "85／110",
-          "category": "湯麵類"
-        },
-        {
-          "name": "酸菜白肉麵（小／大）",
-          "price": "85／110",
-          "category": "湯麵類"
-        },
-        {
-          "name": "餛飩湯麵（小／大）",
-          "price": "85／110",
-          "category": "湯麵類"
-        },
-        {
-          "name": "湯擔仔麵（小／大）",
-          "price": "55／80",
-          "category": "湯麵類"
-        },
-        {
-          "name": "手工湯意麵（小／大）",
-          "price": "55／80",
-          "category": "湯麵類"
-        },
-        {
-          "name": "湯 陽春細麵（小／大）",
-          "price": "55／80",
-          "category": "湯麵類"
-        },
-        {
-          "name": "湯 陽春寬麵（小／大）",
-          "price": "55／80",
-          "category": "湯麵類"
-        },
-        {
-          "name": "湯粿仔條（小／大）",
-          "price": "55／80",
-          "category": "湯麵類"
-        },
-        {
-          "name": "湯米粉（小／大）",
-          "price": "55／80",
-          "category": "湯麵類"
-        },
-        {
-          "name": "乾擔仔麵（小／大）",
-          "price": "55／80",
-          "category": "乾麵類"
-        },
-        {
-          "name": "手工乾意麵（小／大）",
-          "price": "55／80",
-          "category": "乾麵類"
-        },
-        {
-          "name": "乾 陽春細麵（小／大）",
-          "price": "55／80",
-          "category": "乾麵類"
-        },
-        {
-          "name": "乾 陽春寬麵（小／大）",
-          "price": "55／80",
-          "category": "乾麵類"
-        },
-        {
-          "name": "乾粿仔條（小／大）",
-          "price": "55／80",
-          "category": "乾麵類"
-        },
-        {
-          "name": "麻醬麵（小／大）",
-          "price": "55／80",
-          "category": "乾麵類"
-        },
-        {
-          "name": "乾米粉（小／大）",
-          "price": "55／80",
-          "category": "乾麵類"
-        },
-        {
-          "name": "肉燥麻醬麵（小／大）",
-          "price": "65／90",
-          "category": "乾麵類"
-        },
-        {
-          "name": "辣椒細麵（小／大）",
-          "price": "60／85",
-          "category": "乾麵類"
-        },
-        {
-          "name": "醡醬細麵（小／大）",
-          "price": "60／85",
-          "category": "乾麵類"
-        },
-        {
-          "name": "乾餛飩麵（小／大）",
-          "price": "85／110",
-          "category": "乾麵類"
-        },
-        {
-          "name": "辣椒拉麵（小／大）",
-          "price": "70／95",
-          "category": "乾麵類"
-        },
-        {
-          "name": "醡醬拉麵（小／大）",
-          "price": "70／95",
-          "category": "乾麵類"
-        },
-        {
-          "name": "特製醡麻麵（小／大）",
-          "price": "75／100",
-          "category": "乾麵類"
-        },
-        {
-          "name": "特製辣麻麵（小／大）",
-          "price": "75／100",
-          "category": "乾麵類"
-        },
-        {
-          "name": "手工香菇貢丸湯",
-          "price": 35,
-          "category": "湯類"
-        },
-        {
-          "name": "手工旗魚丸湯",
-          "price": 35,
-          "category": "湯類"
-        },
-        {
-          "name": "青菜豆腐湯",
-          "price": 30,
-          "category": "湯類"
-        },
-        {
-          "name": "青菜蛋花湯",
-          "price": 35,
-          "category": "湯類"
-        },
-        {
-          "name": "餛飩湯",
-          "price": 55,
-          "category": "湯類"
-        },
-        {
-          "name": "隔間肉湯",
-          "price": 50,
-          "category": "湯類"
-        },
-        {
-          "name": "豬肝湯",
-          "price": 45,
-          "category": "湯類"
-        },
-        {
-          "name": "蛤仔湯",
-          "price": 50,
-          "category": "湯類"
-        },
-        {
-          "name": "魯肉飯",
-          "price": 35,
-          "category": "其他"
-        },
-        {
-          "name": "旗魚鬆魯肉飯",
-          "price": 50,
-          "category": "其他"
-        },
-        {
-          "name": "白飯",
-          "price": 15,
-          "category": "其他"
-        },
-        {
-          "name": "魯 鴨蛋",
-          "price": 20,
-          "category": "小菜類"
-        },
-        {
-          "name": "魯 貢丸(2粒)",
-          "price": 25,
-          "category": "小菜類"
-        },
-        {
-          "name": "燙青菜(時菜)",
-          "price": 40,
-          "category": "小菜類"
-        },
-        {
-          "name": "燙豆芽菜",
-          "price": 35,
-          "category": "小菜類"
-        },
-        {
-          "name": "紅油炒手(辣)",
-          "price": 70,
-          "category": "小菜類"
-        },
-        {
-          "name": "乾隔間肉",
-          "price": 70,
-          "category": "小菜類"
-        },
-        {
-          "name": "蒜泥白肉",
-          "price": 70,
-          "category": "小菜類"
-        },
-        {
-          "name": "麻辣鴨血",
-          "price": 50,
-          "category": "小菜類"
-        },
-        {
-          "name": "麻辣臭豆腐",
-          "price": 50,
-          "category": "小菜類"
-        },
-        {
-          "name": "麻辣綜合",
-          "price": 50,
-          "category": "小菜類"
-        },
-        {
-          "name": "招牌皮蛋豆腐",
-          "price": 45,
-          "category": "小菜類"
-        },
-        {
-          "name": "辣椒皮蛋豆腐",
-          "price": 45,
-          "category": "小菜類"
-        },
-        {
-          "name": "涼拌豬肝",
-          "price": 50,
-          "category": "小菜類"
-        },
-        {
-          "name": "老油條",
-          "price": 25,
-          "category": "小菜類"
-        }
-      ],
-      "source": "https://dinbendon.net/do/idine?shop=590020",
-      "fetchedOn": "2026-10-30",
-      "total": 52,
-      "sourceUpdated": "2025-03-13"
-    },
-    "menuSource": "https://dinbendon.net/do/idine?shop=590020",
-    "menuCheckedAt": "2026-10-30",
-    "deliverySummary": "店家11點營業，最快12:30才能外送（外送條件請電話問店家）"
-  },
+
   {
     "id": "dbd-334983",
     "slug": "台北太祖魷魚羹-中美店",
@@ -584624,6 +584334,7 @@
     "name": "小滿食光 SunnyBox",
     "district": "三民區",
     "address": "山東街166號1樓",
+    "hours": "每週二及國定假日公休；週六日僅接團訂外送",
     "cuisine": "健康蔬食、便當",
     "cuisineTags": [
       "健康蔬食",
@@ -584631,9 +584342,9 @@
     ],
     "phone": "0968-627-065",
     "orderUrl": "https://dinbendon.net/do/idine?shop=649845",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送相關文字：「3公里內5個以上即可外送；3-5公里10個以上即可外送（以Google地圖為準）」；店家頁地址 高雄市三民區山東街166號1樓、電話 0968-627-065 ( 快一點線上點餐 LINE好友@233fmjgk )；店家資料最後更新 2026/10/13。下單前請先來電確認。",
+    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送相關文字：「3公里內5個以上即可外送；3-5公里10個以上即可外送（以Google地圖為準）」；店家頁地址 高雄市三民區山東街166號1樓、電話 0968-627-065 ( 快一點線上點餐 LINE好友@233fmjgk )；店家資料最後更新 2026/10/13。下單前請先來電確認。 2027-01-01 核對訂便當網店家公告（2026/11/04 更新）：「每周二及國定假日固定公休（每週六日僅提供團訂外送服務）」。",
     "source": "https://dinbendon.net/do/idine?shop=649845；Checked: 2026-10-30",
-    "checkedAt": "2026-10-30",
+    "checkedAt": "2027-01-01",
     "chain": false,
     "featured": false,
     "origin": "dbd-daily-20261030",
@@ -638782,6 +638493,7 @@
     "name": "探吉飯包(北大路)",
     "district": "北區",
     "address": "北大路462號",
+    "hours": "週一–五 10:30–13:30、16:30–19:30；週六日休息",
     "cuisine": "便當、中式",
     "cuisineTags": [
       "便當",
@@ -638789,9 +638501,9 @@
     ],
     "phone": "03-525-5222",
     "orderUrl": "https://dinbendon.net/do/idine?shop=553618",
-    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送相關文字：「20個可以外送」；店家頁地址 新竹市北區北大路462號、電話 03-5255222；店家資料最後更新 2026/05/08。下單前請先來電確認。",
+    "evidence": "訂便當網公開店家頁（共用頁，可能由團購使用者維護）外送相關文字：「20個可以外送」；店家頁地址 新竹市北區北大路462號、電話 03-5255222；店家資料最後更新 2026/05/08。下單前請先來電確認。 2027-01-01 核對訂便當網店家頁（2026/05/08 更新）：營業時間「週一~五：10:30-13:30，16:30-19:30。週六、日休息」。",
     "source": "https://dinbendon.net/do/idine?shop=553618；Checked: 2026-11-02",
-    "checkedAt": "2026-11-02",
+    "checkedAt": "2027-01-01",
     "chain": false,
     "featured": false,
     "origin": "dbd-daily-20261102",

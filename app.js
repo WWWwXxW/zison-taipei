@@ -850,6 +850,8 @@
 
   /** Shops removed on 2026-10-22 (no verifiable source, or closed) -> their district listing. */
   var HIDDEN_SHOPS = {
+    /* 2027-01-01 pre-order-only — 訂便當網 shop=590020 公告「需配合店家早一天訂」 */
+    'dbd-590020': 'district/taichung-east.html',
     /* 2026-12-30 pre-order-only — Ocard 公告「「外送」，請於3天前預訂」 */
     'cg-82': 'guide/zhongshan-delivery.html',
     /* 2026-12-30 pre-order-only — 訂便當網 shop=540468 公告「六個外送,需要提前1天訂」 */
