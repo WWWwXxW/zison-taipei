@@ -16727,7 +16727,11 @@
     "deliveryMinValue": 399,
     "deliveryMinLabel": "滿 $399 外送",
     "city": "台北市",
-    "imageUrl": "https://ucarecdn.com/493b3876-11ec-4ab5-9702-5ae3194ffc83/",
+    "imageUrl": "https://zisong.tw/assets/shops/scout-b4-91.webp",
+    "imageSource": "https://rollspresso.oddle.me/zh_TW",
+    "imageOriginal": "https://ucarecdn.com/493b3876-11ec-4ab5-9702-5ae3194ffc83/",
+    "imageCheckedAt": "2027-01-02",
+    "imageDish": "【餐盤】喀義捲Roll Brunch",
     "menu": {
       "items": [
         {
@@ -17210,7 +17214,11 @@
     "deliveryMinValue": 250,
     "deliveryMinLabel": "滿 $250 外送",
     "city": "台北市",
-    "imageUrl": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/36043e.jpg",
+    "imageUrl": "https://zisong.tw/assets/shops/scout-b4-94.webp",
+    "imageSource": "https://sugarmiss.oddle.me/zh_TW",
+    "imageOriginal": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/36043e.jpg",
+    "imageCheckedAt": "2027-01-02",
+    "imageDish": "黑白大理石乳酪蛋糕",
     "menu": {
       "items": [
         {
@@ -27119,7 +27127,11 @@
     "deliveryMinValue": 800,
     "deliveryMinLabel": "滿 $800",
     "city": "台北市",
-    "imageUrl": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/BellPepper346a04_1643361471387.jpg",
+    "imageUrl": "https://zisong.tw/assets/shops/scout-b5-159.webp",
+    "imageSource": "https://haloapoke.oddle.me",
+    "imageOriginal": "https://ucarecdn.com/4b1d7302-c896-478b-a78f-4c71dded8ac9/",
+    "imageCheckedAt": "2027-01-02",
+    "imageDish": "好滿足POKE（牛肉、雞胸肉）",
     "menu": {
       "items": [
         {
@@ -27188,10 +27200,7 @@
     },
     "menuSource": "https://haloapoke.oddle.me",
     "menuCheckedAt": "2026-10-22",
-    "deliverySummary": "滿 $800 外送",
-    "imageSource": "https://haloapoke.oddle.me",
-    "imageOriginal": "https://s3-ap-southeast-1.amazonaws.com/v3-live.image.oddle.me/product/BellPepper346a04_1643361471387.jpg",
-    "imageCheckedAt": "2026-12-23"
+    "deliverySummary": "滿 $800 外送"
   },
   {
     "id": "scout-b5-160",
